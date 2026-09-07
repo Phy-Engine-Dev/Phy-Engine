@@ -104,7 +104,12 @@ endmodule
     ::phy_engine::verilog::digital::pe_synth_options opt{
         .allow_inout = false,
         .allow_multi_driver = false,
-        .opt_level = 4,
+        // FSM don't-care minimization is a binary truth-table transform.  O4
+        // deliberately skips the non-CUDA QM path, so exercise the supported
+        // O3 contract with binary inputs instead of asking an inactive pass to
+        // change the netlist.
+        .assume_binary_inputs = true,
+        .opt_level = 3,
     };
     opt.infer_dc_from_fsm = infer_dc;
 

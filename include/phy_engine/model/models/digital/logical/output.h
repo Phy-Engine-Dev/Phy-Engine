@@ -1,4 +1,5 @@
 #pragma once
+#include <cmath>
 #include <fast_io/fast_io_dsal/string_view.h>
 #include "../../../../circuits/digital/update_table.h"
 #include "../../../model_refs/base.h"
@@ -34,7 +35,15 @@ namespace phy_engine::model
     inline constexpr bool
         set_attribute_define(::phy_engine::model::model_reserve_type_t<OUTPUT>, OUTPUT& clip, ::std::size_t n, ::phy_engine::model::variant vi) noexcept
     {
-        return false;
+        if(vi.type != ::phy_engine::model::variant_type::d || !::std::isfinite(vi.d)) { return false; }
+        switch(n)
+        {
+            case 1: clip.Ll = vi.d; return true;
+            case 2: clip.Hl = vi.d; return true;
+            case 3: if(vi.d < 0.0) return false; clip.Tsu = vi.d; return true;
+            case 4: if(vi.d < 0.0) return false; clip.Th = vi.d; return true;
+            default: return false;
+        }
     }
 
     static_assert(::phy_engine::model::defines::has_set_attribute<OUTPUT>);
@@ -48,6 +57,10 @@ namespace phy_engine::model
             {
                 return {.digital{clip.inputA}, .type{::phy_engine::model::variant_type::digital}};
             }
+            case 1: return {.d{clip.Ll}, .type{::phy_engine::model::variant_type::d}};
+            case 2: return {.d{clip.Hl}, .type{::phy_engine::model::variant_type::d}};
+            case 3: return {.d{clip.Tsu}, .type{::phy_engine::model::variant_type::d}};
+            case 4: return {.d{clip.Th}, .type{::phy_engine::model::variant_type::d}};
             default:
             {
                 return {};
@@ -66,6 +79,10 @@ namespace phy_engine::model
             {
                 return {u8"value"};
             }
+            case 1: return u8"Ll";
+            case 2: return u8"Hl";
+            case 3: return u8"Tsu";
+            case 4: return u8"Th";
             default:
             {
                 return {};
@@ -177,6 +194,7 @@ namespace phy_engine::model
                 case ::phy_engine::model::digital_node_statement_t::high_impedence_state: break;
                 default: ::fast_io::unreachable();
             }
+
         }
         else
         {

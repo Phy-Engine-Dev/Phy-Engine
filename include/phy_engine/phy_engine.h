@@ -20,6 +20,10 @@
 
 // controller
 #include "model/models/controller/switch.h"
+#include "model/models/controller/rated_protection.h"
+#include "model/models/controller/ne555_timer.h"
+#include "model/models/controller/spark_gap.h"
+#include "model/models/controller/dc_motor.h"
 
 // non-linear
 #include "model/models/non-linear/PN_junction.h"

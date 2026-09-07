@@ -424,7 +424,11 @@ namespace phy_engine::model
             {
                 if constexpr(::phy_engine::model::defines::is_valid_digital_model<mod>)
                 {
-                    return update_digital_clk_define(::phy_engine::model::model_reserve_type<rcvmod_type>, m, table, tr_duration, method);
+                    auto result{update_digital_clk_define(
+                        ::phy_engine::model::model_reserve_type<rcvmod_type>,
+                        m, table, tr_duration, method)};
+                    if(result.need_to_operate_analog_node) { result.driver = this; }
+                    return result;
                 }
                 else
                 {

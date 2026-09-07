@@ -24,5 +24,10 @@ namespace phy_engine::digital
     {
         double voltage{};
         ::phy_engine::model::node_t* need_to_operate_analog_node{};
+        // Stable identity of the emitting model wrapper. A combinational
+        // model may be revisited more than once during one settled tick; its
+        // last value replaces its own earlier value, while two distinct
+        // drivers on the same analog node remain a real contention error.
+        void const* driver{};
     };
 }  // namespace phy_engine::digital

@@ -11,6 +11,7 @@
 #include <filesystem>
 #include <fstream>
 #include <iomanip>
+#include <limits>
 #include <optional>
 #include <random>
 #include <sstream>
@@ -24,6 +25,7 @@
 namespace phy_engine::phy_lab_wrapper
 {
 using json = nlohmann::json;
+inline constexpr double plsav_max_power_w = static_cast<double>((std::numeric_limits<float>::max)());
 
 struct position
 {
@@ -537,6 +539,26 @@ public:
             // Common PL property set: resistance + lock flag.
             props = json{{"电阻", 1000.0}, {"锁定", 1.0}};
             stats = json{{"电流", 0.0}, {"电压", 0.0}, {"功率", 0.0}};
+        }
+        else if (mid == "Battery Source")
+        {
+            // PhysicsLab treats a missing maximum-power field as zero, so an
+            // ideal source exported by PE would be broken as soon as it was
+            // loaded. Infinity is not JSON and nlohmann serializes non-finite
+            // values as null. PhysicsLab properties are float32-valued, so use
+            // the largest finite value that survives its parser.
+            props = json{{"最大功率", plsav_max_power_w}, {"电压", 1.5}, {"内阻", 0.0}, {"锁定", 1.0}};
+            stats = json{{"电流", 0.0}, {"功率", 0.0}, {"电压", 0.0}};
+        }
+        else if (mid == "Transistor")
+        {
+            props = json{{"PNP", 1.0}, {"放大系数", 100.0}, {"最大功率", plsav_max_power_w}, {"锁定", 1.0}};
+            stats = json{{"电压BC", 0.0}, {"电压BE", 0.0}, {"电压CE", 0.0}, {"功率", 0.0}};
+        }
+        else if (mid == "N-MOSFET" || mid == "P-MOSFET")
+        {
+            props = json{{"PNP", 1.0}, {"放大系数", 0.027}, {"阈值电压", 1.5}, {"最大功率", plsav_max_power_w}, {"锁定", 1.0}};
+            stats = json{{"电压GS", 0.0}, {"电压", 0.0}, {"电流", 0.0}, {"功率", 0.0}, {"状态", mid == "P-MOSFET" ? 1.0 : 0.0}};
         }
         else if (mid == "Logic Output")
         {

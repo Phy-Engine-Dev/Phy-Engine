@@ -70,6 +70,13 @@ extern "C"
         PHY_ENGINE_E_SQUARE = 21,    // properties: Vh,Vl,freq(Hz),duty,phase(rad)
         PHY_ENGINE_E_PULSE = 22,     // properties: Vh,Vl,freq(Hz),duty,phase(rad),tr,tf
         PHY_ENGINE_E_TRIANGLE = 23,  // properties: Vh,Vl,freq(Hz),phase(rad)
+        PHY_ENGINE_E_RATED_PROTECTION = 29, // properties: Ron,Roff,Imax,Vmax,Pmax,initial_broken(0/1),TambC,TratingC,TtripC,RthK/W,CthJ/K
+        PHY_ENGINE_E_NE555_TIMER = 30, // properties: low,high,Rout,Rdis_on,Rdis_off,internal_ctrl,internal_reset
+        PHY_ENGINE_E_SPARK_GAP = 31, // properties: Vbreakdown,Rarc,Ihold,Roff,initial_conducting(0/1)
+        PHY_ENGINE_E_DC_MOTOR = 32, // properties: R,L,Kt,J,Tload,Ke,B,omega0
+        // Backward-compatible extension of code 12 with explicit closed
+        // contact resistance; properties: cut_through (0/1), R_on.
+        PHY_ENGINE_E_SWITCH_SPST_RESISTIVE = 33,
 
         // Additional non-linear devices
         PHY_ENGINE_E_BJT_NPN = 50,  // properties: Is,N,BetaF,Temp,Area
@@ -163,6 +170,30 @@ extern "C"
     int circuit_set_model_double_by_name(void* circuit_ptr, size_t vec_pos, size_t chunk_pos, char const* name, size_t name_size, double value);
     int circuit_analyze(void* circuit_ptr);
     int circuit_digital_clk(void* circuit_ptr);
+
+    // Controlled transient ABI v1. The control callback runs before every
+    // physical TR solve and receives its target time plus one-based step.
+    // Returning nonzero aborts before that solve with rc=9. The trace callback
+    // remains post-solve and follows sample_every (0 with a null trace callback
+    // records no samples).
+    typedef int (*phy_engine_circuit_trace_callback)(void*, double, size_t);
+    typedef int (*phy_engine_circuit_control_callback)(void*, double, size_t);
+    int circuit_transient_control_version(void);
+    int circuit_run_transient_trace_controlled(
+        void* circuit_ptr,
+        double step,
+        double stop,
+        size_t max_steps,
+        size_t sample_every,
+        size_t digital_steps_per_tr_step,
+        phy_engine_circuit_trace_callback trace_callback,
+        void* trace_user,
+        phy_engine_circuit_control_callback control_callback,
+        void* control_user,
+        double* actual_stop,
+        size_t* actual_steps,
+        size_t* actual_samples,
+        size_t* actual_digital_steps);
 
     // Sample the current state without running `analyze()`.
     // Output arrays are in component order (same order as `vec_pos/chunk_pos`).

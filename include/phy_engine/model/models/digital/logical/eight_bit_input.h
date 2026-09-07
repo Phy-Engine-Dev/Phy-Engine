@@ -41,6 +41,14 @@ namespace phy_engine::model
                 clip.value = static_cast<::std::uint8_t>(vi.ui8);
                 return true;
             }
+            case 1:
+                if(vi.type != ::phy_engine::model::variant_type::d) [[unlikely]] { return false; }
+                clip.Ll = vi.d;
+                return true;
+            case 2:
+                if(vi.type != ::phy_engine::model::variant_type::d) [[unlikely]] { return false; }
+                clip.Hl = vi.d;
+                return true;
             default: return false;
         }
     }
@@ -53,6 +61,8 @@ namespace phy_engine::model
         switch(n)
         {
             case 0: return {.ui8{clip.value}, .type{::phy_engine::model::variant_type::ui8}};
+            case 1: return {.d{clip.Ll}, .type{::phy_engine::model::variant_type::d}};
+            case 2: return {.d{clip.Hl}, .type{::phy_engine::model::variant_type::d}};
             default: return {};
         }
     }
@@ -64,6 +74,8 @@ namespace phy_engine::model
         switch(n)
         {
             case 0: return {u8"value"};
+            case 1: return {u8"Ll"};
+            case 2: return {u8"Hl"};
             default: return {};
         }
     }
@@ -115,4 +127,3 @@ namespace phy_engine::model
 
     static_assert(::phy_engine::model::defines::can_generate_pin_view<EIGHT_BIT_INPUT>);
 }  // namespace phy_engine::model
-

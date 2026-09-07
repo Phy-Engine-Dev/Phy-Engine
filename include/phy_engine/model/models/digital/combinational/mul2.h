@@ -42,10 +42,17 @@ namespace phy_engine::model
         auto const p2{clip.pins[6].nodes};
         auto const p3{clip.pins[7].nodes};
 
-        if(a0 && a1 && b0 && b1 && p0 && p1 && p2 && p3) [[likely]]
+        // PhysicsLab treats an open multiplier input as a low bit and permits
+        // any subset of product bits to be consumed.  Requiring all eight
+        // pins to be wired made this common AND/partial-product idiom inert.
+        if(p0 || p1 || p2 || p3) [[likely]]
         {
             auto read_dn = [&](::phy_engine::model::node_t* n) constexpr noexcept
             {
+                if(n == nullptr)
+                {
+                    return ::phy_engine::model::digital_node_statement_t::false_state;
+                }
                 if(n->num_of_analog_node == 0)
                 {
                     auto const s{n->node_information.dn.state};
@@ -99,6 +106,11 @@ namespace phy_engine::model
             {
                 auto const v{vals[i]};
                 auto* const n{outs[i]};
+                if(n == nullptr)
+                {
+                    clip.last_p[i] = v;
+                    continue;
+                }
                 if(n->num_of_analog_node == 0)
                 {
                     if(clip.last_p[i] != v)
@@ -131,4 +143,3 @@ namespace phy_engine::model
 
     static_assert(::phy_engine::model::defines::can_generate_pin_view<MUL2>);
 }  // namespace phy_engine::model
-

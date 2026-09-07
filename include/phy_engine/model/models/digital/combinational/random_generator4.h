@@ -57,6 +57,18 @@ namespace phy_engine::model
                 clip.unknown = vi.boolean;
                 return true;
             }
+            case 2:
+            {
+                if(vi.type != ::phy_engine::model::variant_type::d) [[unlikely]] { return false; }
+                clip.Ll = vi.d;
+                return true;
+            }
+            case 3:
+            {
+                if(vi.type != ::phy_engine::model::variant_type::d) [[unlikely]] { return false; }
+                clip.Hl = vi.d;
+                return true;
+            }
             default: return false;
         }
     }
@@ -70,6 +82,8 @@ namespace phy_engine::model
         {
             case 0: return {.ui8{static_cast<::std::uint_least8_t>(clip.state & 0x0F)}, .type{::phy_engine::model::variant_type::ui8}};
             case 1: return {.boolean{clip.unknown}, .type{::phy_engine::model::variant_type::boolean}};
+            case 2: return {.d{clip.Ll}, .type{::phy_engine::model::variant_type::d}};
+            case 3: return {.d{clip.Hl}, .type{::phy_engine::model::variant_type::d}};
             default: return {};
         }
     }
@@ -82,6 +96,8 @@ namespace phy_engine::model
         {
             case 0: return {u8"state"};
             case 1: return {u8"unknown"};
+            case 2: return {u8"Ll"};
+            case 3: return {u8"Hl"};
             default: return {};
         }
     }

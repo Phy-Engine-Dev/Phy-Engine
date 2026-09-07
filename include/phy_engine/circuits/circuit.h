@@ -486,7 +486,16 @@ namespace phy_engine
                     {
                         if(!c->pins.empty())  // digital
                         {
-                            if(!has_prepare) [[unlikely]] { c->node_information.dn.state = ::phy_engine::model::digital_node_statement_t::X; }
+                            if(!has_prepare) [[unlikely]]
+                            {
+                                c->node_information.dn.state = ::phy_engine::model::digital_node_statement_t::X;
+                                // Run every connected table-driven digital
+                                // model at least once. Otherwise a stateful
+                                // model whose clock driver starts and remains X
+                                // never receives a node-change event, leaving
+                                // its valid saved/seeded outputs incorrectly X.
+                                digital_update_tables.tables.emplace(c);
+                            }
                         }
                     }
                     else
@@ -1013,8 +1022,9 @@ namespace phy_engine
 
             // setup digital
             ::std::size_t digital_branch_counter{};
-            for(auto const [v, n]: digital_out)
+            for(auto const [v, n, driver]: digital_out)
             {
+                (void)driver;
                 auto const k{digital_branch_counter++};
                 mna.B_ref(n->node_index, k) = 1.0;
                 mna.C_ref(k, n->node_index) = 1.0;

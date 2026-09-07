@@ -1,4 +1,5 @@
 #pragma once
+#include <cmath>
 #include <fast_io/fast_io_dsal/string_view.h>
 #include "../../model_refs/base.h"
 
@@ -13,6 +14,10 @@ namespace phy_engine::model
         inline static constexpr ::fast_io::u8string_view identification_name{u8"switch"};
 
         bool cut_through{};
+        // Closed-contact resistance.  Zero preserves the ideal native switch;
+        // importers can request a finite contact for source formats whose
+        // switches are deliberately non-ideal.
+        double r_closed{};
         ::phy_engine::model::pin pins[2]{{{u8"A"}}, {{u8"B"}}};
         ::phy_engine::model::branch branches{};
     };
@@ -31,6 +36,13 @@ namespace phy_engine::model
                 // Set single_pole_switch value
                 if(vi.type != ::phy_engine::model::variant_type::boolean) [[unlikely]] { return false; }
                 sps.cut_through = vi.boolean;
+                return true;
+            }
+            case 1:
+            {
+                if(vi.type != ::phy_engine::model::variant_type::d ||
+                   !::std::isfinite(vi.d) || vi.d < 0.0) [[unlikely]] { return false; }
+                sps.r_closed = vi.d;
                 return true;
             }
             default:
@@ -53,6 +65,10 @@ namespace phy_engine::model
                 // Get single_pole_switch value
                 return {.boolean = sps.cut_through, .type = ::phy_engine::model::variant_type::boolean};
             }
+            case 1:
+            {
+                return {.d = sps.r_closed, .type = ::phy_engine::model::variant_type::d};
+            }
             default:
             {
                 return {};
@@ -72,6 +88,10 @@ namespace phy_engine::model
                 // single_pole_switch
                 return {u8"Cut Through"};
             }
+            case 1:
+            {
+                return {u8"R_on"};
+            }
             default:
             {
                 return {};
@@ -90,7 +110,7 @@ namespace phy_engine::model
         if(node_0 && node_1) [[likely]]
         {
             // Model as a variable resistance to avoid singular matrices when open.
-            double const r_contact{sps.cut_through ? 0.0 : mna.r_open};
+            double const r_contact{sps.cut_through ? sps.r_closed : mna.r_open};
 
             auto const k{sps.branches.index};
             mna.B_ref(node_0->node_index, k) = 1.0;

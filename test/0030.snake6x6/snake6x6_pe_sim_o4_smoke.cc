@@ -180,6 +180,7 @@ int main()
     opt.qm_max_vars = 0;
     opt.resub_max_vars = 0;
     opt.sweep_max_vars = 0;
+    opt.rewrite_max_candidates = 1;
     // Keep O4 but avoid complex transforms that can create hard-to-debug Xs in simulation.
     opt.techmap_enable = false;
     opt.decompose_large_functions = false;
@@ -205,13 +206,20 @@ int main()
                                             : ::phy_engine::model::digital_node_statement_t::false_state));
     };
 
+    auto settle = [&] {
+        // digital_clk() is one propagation round, not an implicit unbounded
+        // combinational fixpoint.  Large synthesized designs must request a
+        // propagation budget just like the public TR bridge does.
+        for(std::size_t i{}; i < 32u; ++i) { c.digital_clk(); }
+    };
+
     auto tick = [&] {
         set_in(in_clk, false);
-        c.digital_clk();
+        settle();
         set_in(in_clk, true);
-        c.digital_clk();
+        settle();
         set_in(in_clk, false);
-        c.digital_clk();
+        settle();
     };
 
     auto read_port_bit = [&](std::size_t pi) -> std::optional<bool> {

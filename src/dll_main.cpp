@@ -11,9 +11,16 @@
 #include <phy_engine/model/models/linear/transformer_center_tap.h>
 #include <phy_engine/model/models/linear/coupled_inductors.h>
 #include <phy_engine/model/models/linear/op_amp.h>
+#include <phy_engine/model/models/linear/voltage_meter.h>
 
 #include <phy_engine/model/models/controller/relay.h>
 #include <phy_engine/model/models/controller/comparator.h>
+#include <phy_engine/model/models/controller/clamped_op_amp.h>
+#include <phy_engine/model/models/controller/analog_schmitt.h>
+#include <phy_engine/model/models/controller/relay_current_spdt.h>
+#include <phy_engine/model/models/controller/rated_protection.h>
+#include <phy_engine/model/models/controller/spark_gap.h>
+#include <phy_engine/model/models/controller/dc_motor.h>
 
 #include <phy_engine/model/models/generator/sawtooth.h>
 #include <phy_engine/model/models/generator/square.h>
@@ -412,9 +419,18 @@ void build_netlist_from_wires(phy_engine::netlist::netlist& nl,
             return add_model(nl, ::phy_engine::model::CCVS{.m_r = *((*curr_prop_ptr)++)});
         case 12:
         {
-            // single pole switch: 0/1
+            // Legacy single pole switch: 0/1, ideal closed contact.
             double const v = *((*curr_prop_ptr)++);
             return add_model(nl, ::phy_engine::model::single_pole_switch{.cut_through = (v != 0.0)});
+        }
+        case 33:
+        {
+            // Single pole switch with explicit closed-contact resistance.
+            double const v = *((*curr_prop_ptr)++);
+            double const r_closed = *((*curr_prop_ptr)++);
+            if(!::std::isfinite(r_closed) || r_closed < 0.0) return {};
+            return add_model(nl, ::phy_engine::model::single_pole_switch{
+                .cut_through = (v != 0.0), .r_closed = r_closed});
         }
         case 13:
         {
@@ -514,6 +530,122 @@ void build_netlist_from_wires(phy_engine::netlist::netlist& nl,
             g.freq = *((*curr_prop_ptr)++);
             g.phase = *((*curr_prop_ptr)++);
             return add_model(nl, ::std::move(g));
+        }
+        case 24:
+        {
+            ::phy_engine::model::clamped_op_amp a{};
+            a.mu = *((*curr_prop_ptr)++);
+            a.Vmin = *((*curr_prop_ptr)++);
+            a.Vmax = *((*curr_prop_ptr)++);
+            if(!prepare_foundation_define(
+                ::phy_engine::model::model_reserve_type_t<::phy_engine::model::clamped_op_amp>{}, a)) return {};
+            return add_model(nl, ::std::move(a));
+        }
+        case 25:
+        {
+            ::phy_engine::model::voltage_meter meter{.Rinput = *((*curr_prop_ptr)++)};
+            if(!prepare_foundation_define(
+                ::phy_engine::model::model_reserve_type_t<::phy_engine::model::voltage_meter>{}, meter)) return {};
+            return add_model(nl, ::std::move(meter));
+        }
+        case 26:
+        {
+            ::phy_engine::model::analog_schmitt trigger{};
+            trigger.Vth_low = *((*curr_prop_ptr)++);
+            trigger.Vth_high = *((*curr_prop_ptr)++);
+            double const inverted = *((*curr_prop_ptr)++);
+            trigger.inverted = inverted != 0;
+            trigger.Ll = *((*curr_prop_ptr)++);
+            trigger.Hl = *((*curr_prop_ptr)++);
+            trigger.slew_v_per_s = *((*curr_prop_ptr)++);
+            if((inverted != 0 && inverted != 1) || !prepare_foundation_define(
+                ::phy_engine::model::model_reserve_type_t<::phy_engine::model::analog_schmitt>{}, trigger)) return {};
+            return add_model(nl, ::std::move(trigger));
+        }
+        case 27:
+        {
+            ::phy_engine::model::triangle_gen g{};
+            g.Vh = *((*curr_prop_ptr)++);
+            g.Vl = *((*curr_prop_ptr)++);
+            g.freq = *((*curr_prop_ptr)++);
+            g.phase = *((*curr_prop_ptr)++);
+            g.duty = *((*curr_prop_ptr)++);
+            g.series_resistance = *((*curr_prop_ptr)++);
+            if(!prepare_foundation_define(
+                ::phy_engine::model::model_reserve_type_t<::phy_engine::model::triangle_gen>{}, g)) return {};
+            return add_model(nl, ::std::move(g));
+        }
+        case 28:
+        {
+            ::phy_engine::model::relay_current_spdt relay{};
+            for(::std::size_t index{}; index != 9; ++index)
+            {
+                double const value = *((*curr_prop_ptr)++);
+                if(!set_attribute_define(
+                    ::phy_engine::model::model_reserve_type_t<::phy_engine::model::relay_current_spdt>{},
+                    relay, index, {.d{value}, .type{::phy_engine::model::variant_type::d}})) return {};
+            }
+            if(!relay.valid()) return {};
+            return add_model(nl, ::std::move(relay));
+        }
+        case 29:
+        {
+            ::phy_engine::model::rated_protection protection{};
+            protection.Ron = *((*curr_prop_ptr)++);
+            protection.Roff = *((*curr_prop_ptr)++);
+            protection.Imax = *((*curr_prop_ptr)++);
+            protection.Vmax = *((*curr_prop_ptr)++);
+            protection.Pmax = *((*curr_prop_ptr)++);
+            double const initial_broken = *((*curr_prop_ptr)++);
+            if(initial_broken != 0.0 && initial_broken != 1.0) return {};
+            protection.initial_broken = initial_broken != 0.0;
+            protection.ambient_temp_c = *((*curr_prop_ptr)++);
+            protection.rating_reference_temp_c = *((*curr_prop_ptr)++);
+            protection.trip_temp_c = *((*curr_prop_ptr)++);
+            protection.thermal_resistance_k_per_w = *((*curr_prop_ptr)++);
+            protection.thermal_capacitance_j_per_k = *((*curr_prop_ptr)++);
+            if(!protection.valid()) return {};
+            return add_model(nl, ::std::move(protection));
+        }
+        case 30:
+        {
+            ::phy_engine::model::ne555_timer timer{};
+            timer.low_v = *((*curr_prop_ptr)++);
+            timer.high_v = *((*curr_prop_ptr)++);
+            timer.output_r = *((*curr_prop_ptr)++);
+            timer.discharge_on_r = *((*curr_prop_ptr)++);
+            timer.discharge_off_r = *((*curr_prop_ptr)++);
+            timer.internal_control = (*((*curr_prop_ptr)++) != 0.0);
+            timer.internal_reset_pullup = (*((*curr_prop_ptr)++) != 0.0);
+            if(!timer.valid()) return {};
+            return add_model(nl, ::std::move(timer));
+        }
+        case 31:
+        {
+            ::phy_engine::model::spark_gap gap{};
+            gap.breakdown_v = *((*curr_prop_ptr)++);
+            gap.arc_r = *((*curr_prop_ptr)++);
+            gap.holding_current = *((*curr_prop_ptr)++);
+            gap.off_r = *((*curr_prop_ptr)++);
+            double const initial_conducting = *((*curr_prop_ptr)++);
+            if(initial_conducting != 0.0 && initial_conducting != 1.0) return {};
+            gap.initial_conducting = initial_conducting != 0.0;
+            if(!gap.valid()) return {};
+            return add_model(nl, ::std::move(gap));
+        }
+        case 32:
+        {
+            ::phy_engine::model::dc_motor motor{};
+            motor.resistance = *((*curr_prop_ptr)++);
+            motor.inductance = *((*curr_prop_ptr)++);
+            motor.torque_constant = *((*curr_prop_ptr)++);
+            motor.inertia = *((*curr_prop_ptr)++);
+            motor.load_torque = *((*curr_prop_ptr)++);
+            motor.back_emf_constant = *((*curr_prop_ptr)++);
+            motor.viscous_friction = *((*curr_prop_ptr)++);
+            motor.initial_omega = *((*curr_prop_ptr)++);
+            if(!motor.valid()) return {};
+            return add_model(nl, ::std::move(motor));
         }
         case 50:
         {
@@ -808,6 +940,14 @@ extern "C" int circuit_set_ac_omega(void* circuit_ptr, double omega)
     return 0;
 }
 
+extern "C" int circuit_set_gmin(void* circuit_ptr, double gmin_siemens)
+{
+    if(circuit_ptr == nullptr || !::std::isfinite(gmin_siemens) || gmin_siemens < 0.0 || gmin_siemens > 1e-3) { return 1; }
+    auto* c = static_cast<::phy_engine::circult*>(circuit_ptr);
+    c->get_environment().g_min = gmin_siemens;
+    return 0;
+}
+
 extern "C" int circuit_set_temperature(void* circuit_ptr, double temp_c)
 {
     if(circuit_ptr == nullptr) { return 1; }
@@ -891,8 +1031,13 @@ extern "C" int
 
     ::std::size_t idx{};
     if(!find_attribute_index_by_name(model, name, name_size, idx)) { return 3; }
-    set_property(model, idx, value);
-    return 0;
+    if(!::std::isfinite(value)) { return 4; }
+    if(model->ptr->set_attribute(idx, {.d{value}, .type{::phy_engine::model::variant_type::d}})) { return 0; }
+    if(model->ptr->set_attribute(idx, {.boolean{value != 0.0}, .type{::phy_engine::model::variant_type::boolean}})) { return 0; }
+    auto digital = value == 0.0 ? ::phy_engine::model::digital_node_statement_t::false_state
+                 : value == 1.0 ? ::phy_engine::model::digital_node_statement_t::true_state
+                                : ::phy_engine::model::digital_node_statement_t::indeterminate_state;
+    return model->ptr->set_attribute(idx, {.digital{digital}, .type{::phy_engine::model::variant_type::digital}}) ? 0 : 4;
 }
 
 extern "C" int circuit_analyze(void* circuit_ptr)
