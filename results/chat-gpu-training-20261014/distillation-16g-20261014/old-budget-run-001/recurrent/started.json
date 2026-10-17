@@ -1,0 +1,26 @@
+{
+  "kind": "recurrent",
+  "start_utc": "2026-10-14T03:48:19.096789+00:00",
+  "memory_cgroup_start": {
+    "cgroup": "/sys/fs/cgroup",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_current": 1423056896,
+    "memory_peak": 1991102464,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "per_gpu_process_lock": "/workspace/test/0035.chat_llm/hardwired/training/.gpu-locks/GPU-7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c.lock",
+  "requested_actual_training_seconds": 1800.0,
+  "confirmed_prior_optimizer_seconds": 1573.9517508725476,
+  "requested_phase_optimizer_seconds": 226.04824912745244,
+  "excluded_unrecorded_tail": "Previous process stopped between diagnostic records; unrecorded tail excluded, verified total is conservative.",
+  "initialization": "Restore previously selected full neural-state checkpoint, including auxiliary head and sparse masks.",
+  "checkpoint_sha256": "64992e323be746a4a9b2db7e5f965c2207866630a306806aacf08ac0e2ce2f30",
+  "source_weights_sha256": "deed3c5dcf05798712a5a698e31d78977e44fd152f106378d8e67431ba31bccf",
+  "previous_log_sha256": "1a03a1d4172ed5e51a8942af9f440d3116247e165de69451d3294013b165b93f",
+  "gpu": "Tesla V100-SXM2-16GB",
+  "gpu_uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c",
+  "framework": "PyTorch",
+  "torch_version": "2.10.0+cu128",
+  "cuda_version": "12.8"
+}

@@ -1,0 +1,55 @@
+{
+  "container": "phy-engine-qwen-distill-teacher-20261014-16g",
+  "timestamp_utc": "2026-10-14T03:36:22.068100+00:00",
+  "exists": true,
+  "owned": true,
+  "healthy": false,
+  "host_resources": {
+    "MemTotal_bytes": 98517012480,
+    "MemAvailable_bytes": 91094114304,
+    "SwapTotal_bytes": 8589930496,
+    "SwapFree_bytes": 8589930496,
+    "active_synthesis": []
+  },
+  "shared_parent_cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+  "shared_parent_memory": {
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.current": "1025708032",
+    "memory.peak": "2097180672",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "container_id": "3cb8dedd53ac0cf67d7311d6b55147fb1aeb2a05e126ec3cec335095d798693a",
+  "state": {
+    "OciVersion": "1.2.0",
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 1,
+    "Error": "",
+    "StartedAt": "2026-10-14T11:34:49.856874962+08:00",
+    "FinishedAt": "2026-10-14T11:35:03.359624854+08:00",
+    "CheckpointedAt": "0001-01-01T00:00:00Z",
+    "RestoredAt": "0001-01-01T00:00:00Z"
+  },
+  "host_config": {
+    "Memory": 17179869184,
+    "MemorySwap": 17179869184,
+    "PortBindings": {
+      "8000/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "18000"
+        }
+      ]
+    }
+  },
+  "logs_tail": "(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"<frozen importlib._bootstrap>\", line 1204, in _gcd_import\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"<frozen importlib._bootstrap>\", line 1176, in _find_and_load\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"<frozen importlib._bootstrap>\", line 1147, in _find_and_load_unlocked\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"<frozen importlib._bootstrap>\", line 690, in _load_unlocked\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"<frozen importlib._bootstrap_external>\", line 940, in exec_module\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"<frozen importlib._bootstrap>\", line 241, in _call_with_frames_removed\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/model_executor/models/qwen3_5.py\", line 40, in <module>\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     from vllm.model_executor.layers.layernorm import (\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/model_executor/layers/layernorm.py\", line 10, in <module>\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     import vllm.kernels  # noqa: F401\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     ^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/kernels/__init__.py\", line 5, in <module>\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     from . import aiter_ops, oink_ops, vllm_c, xpu_ops\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/kernels/oink_ops.py\", line 18, in <module>\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     OINK_AVAILABLE = current_platform.has_device_capability(100) and hasattr(\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/platforms/cuda.py\", line 174, in wrapper\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     return fn(*args, **kwargs)\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]            ^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/platforms/cuda.py\", line 661, in has_device_capability\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     return super().has_device_capability(capability, device_id)\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/platforms/interface.py\", line 321, in has_device_capability\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     current_capability = cls.get_device_capability(device_id=device_id)\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/platforms/cuda.py\", line 174, in wrapper\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     return fn(*args, **kwargs)\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]            ^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/platforms/cuda.py\", line 646, in get_device_capability\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     physical_device_id = cls.device_id_to_physical_device_id(device_id)\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]   File \"/usr/local/lib/python3.11/dist-packages/vllm/platforms/interface.py\", line 237, in device_id_to_physical_device_id\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]     return int(physical_device_id)\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972]            ^^^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972] ValueError: invalid literal for int() with base 10: 'GPU-d9f81762-6dcc-0537-8ee0-06c789fb7287'\n(APIServer pid=1) ERROR 10-14 03:35:02 [registry.py:972] \n(APIServer pid=1) Traceback (most recent call last):\n(APIServer pid=1)   File \"/usr/local/bin/vllm\", line 6, in <module>\n(APIServer pid=1)     sys.exit(main())\n(APIServer pid=1)              ^^^^^^\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/cli/main.py\", line 92, in main\n(APIServer pid=1)     args.dispatch_function(args)\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/cli/serve.py\", line 148, in cmd\n(APIServer pid=1)     uvloop.run(run_server(args))\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/uvloop/__init__.py\", line 92, in run\n(APIServer pid=1)     return runner.run(wrapper())\n(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1)   File \"/usr/lib/python3.11/asyncio/runners.py\", line 118, in run\n(APIServer pid=1)     return self._loop.run_until_complete(task)\n(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1)   File \"uvloop/loop.pyx\", line 1518, in uvloop.loop.Loop.run_until_complete\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/uvloop/__init__.py\", line 48, in wrapper\n(APIServer pid=1)     return await main\n(APIServer pid=1)            ^^^^^^^^^^\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/openai/api_server.py\", line 678, in run_server\n(APIServer pid=1)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/openai/api_server.py\", line 692, in run_server_worker\n(APIServer pid=1)     async with build_async_engine_client(\n(APIServer pid=1)   File \"/usr/lib/python3.11/contextlib.py\", line 210, in __aenter__\n(APIServer pid=1)     return await anext(self.gen)\n(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/openai/api_server.py\", line 100, in build_async_engine_client\n(APIServer pid=1)     async with build_async_engine_client_from_engine_args(\n(APIServer pid=1)   File \"/usr/lib/python3.11/contextlib.py\", line 210, in __aenter__\n(APIServer pid=1)     return await anext(self.gen)\n(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/vllm/entrypoints/openai/api_server.py\", line 124, in build_async_engine_client_from_engine_args\n(APIServer pid=1)     vllm_config = engine_args.create_engine_config(usage_context=usage_context)\n(APIServer pid=1)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/vllm/engine/arg_utils.py\", line 1965, in create_engine_config\n(APIServer pid=1)     model_config = self.create_model_config()\n(APIServer pid=1)                    ^^^^^^^^^^^^^^^^^^^^^^^^^^\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/vllm/engine/arg_utils.py\", line 1599, in create_model_config\n(APIServer pid=1)     return ModelConfig(\n(APIServer pid=1)            ^^^^^^^^^^^^\n(APIServer pid=1)   File \"/usr/local/lib/python3.11/dist-packages/pydantic/_internal/_dataclasses.py\", line 121, in __init__\n(APIServer pid=1)     s.__pydantic_validator__.validate_python(ArgsKwargs(args, kwargs), self_instance=s)\n(APIServer pid=1) pydantic_core._pydantic_core.ValidationError: 1 validation error for ModelConfig\n(APIServer pid=1)   Value error, Model architectures ['Qwen3_5ForConditionalGeneration'] failed to be inspected. Please check the logs for more details. [type=value_error, input_value=ArgsKwargs((), {'model': ...nderer_num_workers': 1}), input_type=ArgsKwargs]\n(APIServer pid=1)     For further information visit https://errors.pydantic.dev/2.13/v/value_error\n",
+  "api_status": "<urlopen error [Errno 111] Connection refused>",
+  "launch_spec_sha256": "f43c96e38c1b02bdc64fa95b091ba0d9c84e7c2fb4856501ff6d16006cd895eb",
+  "script_sha256": "da759ef5bce044579d418ce3f241a6d97ddb758bc193a16fc36eb41ad73b415f"
+}

@@ -1,0 +1,77 @@
+{
+  "status": "unresolved_external_connection",
+  "prepared_utc": "2026-10-14T06:26:20.036394+00:00",
+  "scope": "Source readiness and unresolved attempt record only; no new area, RTL, native, clock or training result is established.",
+  "linux_offline_confirmed_by_root": {
+    "checked_utc": "2026-10-14T06:24:00Z",
+    "offline_since_utc": "2026-10-14T06:00:00Z"
+  },
+  "new_training_started": false,
+  "new_verified_optimizer_seconds": 0,
+  "new_gpu_or_teacher_work_started_by_this_task": false,
+  "raw_candidate": {
+    "remote_path": "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/round3-accepted-h16-int5-q4-cached-context-bh-low3-v2",
+    "staging_completed_on_linux": true,
+    "area_launch_unresolved": true,
+    "pending_local_exec_session_id": 10897,
+    "automatic_or_manual_area_known": false,
+    "global_rtl_launch_failed_before_connection": true,
+    "cache_raw_bits_design_bound": 14,
+    "cache_includes_Bh": true,
+    "proposed_first_output_clocks_not_yet_measured": 498,
+    "proposed_steady_output_clocks_not_yet_measured": 354,
+    "projection_startup_clocks_not_yet_measured": 144,
+    "invalid_staging_preserved": "build-embedded/round3-accepted-h16-int5-q4-cached-context-bh-low3-invalid-stage-v1"
+  },
+  "quotient_variant": {
+    "source_prepared_only": true,
+    "candidate_not_generated_or_synthesized": true,
+    "planned_cache_bits_for_accepted_weights": 10,
+    "unclipped": true,
+    "exact_algebra_to_verify": "floor((B+C+ROUND)/2^F)=floor((B+ROUND)/2^F)+C/2^F, with C multiple of64 and F in {4,5}",
+    "independent_integer_interval_and_RTL_native_proofs_not_run": true
+  },
+  "prepared_clock_cases_not_run": [
+    "cold X cache",
+    "warm repeated GEN without input",
+    "accepted new input invalidation",
+    "synchronous PROJECT abort rows0/4",
+    "asynchronous PROJECT reset row8"
+  ],
+  "prepared_sources_sha256": {
+    "test/0035.chat_llm/hardwired/debug/generate_cached_context_core.py": "23dfbe1f37fe9082c33d84c9cc160b252f41226bc2779d6520aa9440de954b92",
+    "test/0035.chat_llm/hardwired/debug/observe_cached_core_clocks.py": "d2b224b4155208facf1ea61ab1f2dd190159f19fe73a4c7e8c25b29472e06ddb",
+    "test/0035.chat_llm/hardwired/debug/generate_quotient_context_core.py": "f46115b67f12a385fe17af5201663bf6b45f7b97df8a21889c4778b01e04ec75",
+    "test/0035.chat_llm/hardwired/debug/prove_context_quotient.py": "4058fd11d7083bbd56c079007de2fdc63a33b847609db963a85374cea5c0dea3"
+  },
+  "current_default_read_only_snapshot_sha256": {
+    "test/0035.chat_llm/chat_lm.v": "654cdca72e4674e84ad9335d7ac9444a813110565b0f51a7a8ea4f0c87e40e9f",
+    "test/0035.chat_llm/model/weights.json": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+    "test/0035.chat_llm/model/weights.v": "af6b657487ba36c4a7a1047088dbb575bc7e2951a0296a8c3aa3ba9e6470424f"
+  },
+  "prior_products_read_only_snapshot": {
+    "/tmp/phy-engine-chat-byte-product-20261013": {
+      "exists": true,
+      "existing_manifest_sha256": "1418a21b1bda4de6e0d971174632eeded209dadd2fe2ca56f3e242ca76e61317",
+      "modified_by_this_task": false
+    },
+    "/tmp/phy-engine-chat-byte-product-16g-20261014": {
+      "exists": true,
+      "existing_manifest_sha256": "9373e4686f5c63f130ccc64d806d3cf44908e014c42f76d89d53f0c35e98b0e8",
+      "modified_by_this_task": false
+    },
+    "/tmp/phy-engine-chat-byte-product-round2-20261014": {
+      "exists": true,
+      "existing_manifest_sha256": "2aa52a915b07fa9ff2649846e982084c4ba411d66be538350a0e82ff98aefac3",
+      "modified_by_this_task": false
+    }
+  },
+  "new_release_or_default_promotion": false,
+  "continuation": [
+    "After SSH restoration read the existing raw v2 export status/source hashes first; avoid duplicate area launches.",
+    "Run all functional synthesis/RTL/native/clock checks in authorized SSH CPU cgroups, never locally.",
+    "Generate the separate quotient candidate and prove exact algebra/intervals plus independent RTL/protocol/native behavior if its area is eligible.",
+    "Resume only root-authorized training in the shared16GiB/swap0 parent and owned framework container; complete the requested actual30min.",
+    "Keep every prior product/default untouched until a new candidate has actual complete area<=10000 and all proofs pass."
+  ]
+}

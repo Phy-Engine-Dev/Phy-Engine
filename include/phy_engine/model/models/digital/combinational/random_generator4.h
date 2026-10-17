@@ -185,8 +185,7 @@ namespace phy_engine::model
                 {
                     if(nq->node_information.dn.state != out)
                     {
-                        nq->node_information.dn.state = out;
-                        table.tables.insert(nq);
+                        table.deferred_states.push_back({nq, out});
                     }
                 }
             }

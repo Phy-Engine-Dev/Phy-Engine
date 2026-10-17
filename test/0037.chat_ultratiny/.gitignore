@@ -1,0 +1,4 @@
+run-artifacts-*/
+model/prepare-fixture-*/
+__pycache__/
+verification/__pycache__/

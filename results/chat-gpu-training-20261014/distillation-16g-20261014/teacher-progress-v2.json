@@ -1,0 +1,101 @@
+{
+  "container": "phy-engine-qwen-distill-teacher-20261014-16g-v2",
+  "timestamp_utc": "2026-10-14T03:38:22.028890+00:00",
+  "exists": true,
+  "owned": true,
+  "healthy": true,
+  "host_resources": {
+    "MemTotal_bytes": 98517012480,
+    "MemAvailable_bytes": 84341989376,
+    "SwapTotal_bytes": 8589930496,
+    "SwapFree_bytes": 8589930496,
+    "active_synthesis": [
+      {
+        "pid": 39553,
+        "resident_bytes": 159842304,
+        "executable": "verilog2plsav"
+      }
+    ]
+  },
+  "shared_parent_cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+  "shared_parent_memory": {
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.current": "16978288640",
+    "memory.peak": "17179869184",
+    "memory.events": "low 0\nhigh 0\nmax 3638\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "container_id": "300a9ce1203f0f1525f1bba6f052463d7660f4e483f485e5fd6df3d2ccde88ab",
+  "state": {
+    "OciVersion": "1.2.0",
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 33540,
+    "ConmonPid": 33463,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-10-14T11:36:23.923071357+08:00",
+    "FinishedAt": "0001-01-01T00:00:00Z",
+    "CgroupPath": "/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-300a9ce1203f0f1525f1bba6f052463d7660f4e483f485e5fd6df3d2ccde88ab.scope",
+    "CheckpointedAt": "0001-01-01T00:00:00Z",
+    "RestoredAt": "0001-01-01T00:00:00Z"
+  },
+  "host_config": {
+    "Memory": 17179869184,
+    "MemorySwap": 17179869184,
+    "PortBindings": {
+      "8000/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "18000"
+        }
+      ]
+    }
+  },
+  "logs_tail": "(Worker pid=357) INFO 10-14 03:36:52 [cuda_communicator.py:324] Using ['PYNCCL'] all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['NCCL_SYMM_MEM', 'QUICK_REDUCE', 'FLASHINFER', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].\n(Worker pid=357) INFO 10-14 03:36:52 [parallel_state.py:2095] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank N/A, EPLB rank N/A\n(Worker_TP0 pid=357) INFO 10-14 03:36:52 [gpu_model_runner.py:10153] Starting to load model /root/.cache/huggingface/hub/models--shawnw3i--Qwen3.8-27B-AWQ-MTP/snapshots/af84ca3df4129168b64a169bd015d9e87b17029e...\n(Worker_TP0 pid=357) INFO 10-14 03:36:52 [mm_encoder_attention.py:372] Using AttentionBackendEnum.TORCH_SDPA for MMEncoderAttention.\n(Worker_TP0 pid=357) INFO 10-14 03:36:54 [qwen_gdn_linear_attn.py:1783] Using FlashQLA-SM70 GDN prefill kernel (requested=auto, head_k_dim=128, model_dtype=torch.float16).\n(Worker_TP0 pid=357) INFO 10-14 03:36:54 [qwen_gdn_linear_attn.py:2511] SM70 GDN/FLA schedule gates enabled: kkt=True delta_h=True chunk_o=True recurrent=True sigmoid_gating=True.\n(Worker_TP0 pid=357) INFO 10-14 03:36:54 [qwen_gdn_linear_attn.py:2528] SM70 FlashQLA GDN decode route enabled.\n(Worker_TP0 pid=357) INFO 10-14 03:36:54 [cuda.py:349] Using AttentionBackendEnum.FLASH_ATTN_V100 backend.\n(Worker_TP1 pid=358) INFO 10-14 03:36:54 [cuda.py:349] Using AttentionBackendEnum.FLASH_ATTN_V100 backend.\n(Worker_TP0 pid=357) INFO 10-14 03:36:54 [weight_utils.py:945] Restricting safetensors loading to 1999 tensor entries assigned by the checkpoint index across 8 shards.\n(Worker_TP0 pid=357) INFO 10-14 03:36:54 [weight_utils.py:960] Filesystem type for checkpoints: EXT4. Checkpoint size: 18.65 GiB. Available RAM: 80.28 GiB.\n(Worker_TP0 pid=357) INFO 10-14 03:36:54 [weight_utils.py:983] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.\n(Worker_TP0 pid=357) INFO 10-14 03:37:20 [default_loader.py:430] Loading weights took 25.78 seconds\n(Worker_TP0 pid=357) INFO 10-14 03:37:20 [awq.py:520] SM70 AWQ TurboMind dense path enabled.\n(Worker_TP0 pid=357) INFO 10-14 03:37:21 [gpu_model_runner.py:10248] Model loading took 9.06 GiB memory and 28.775950 seconds\n(Worker_TP1 pid=358) INFO 10-14 03:37:21 [interface.py:683] Setting attention block size to 784 tokens to ensure that attention page size is >= mamba page size.\n(Worker_TP1 pid=358) INFO 10-14 03:37:21 [interface.py:707] Padding mamba page size by 0.13% to ensure that mamba page size and attention page size are exactly equal.\n(Worker_TP0 pid=357) INFO 10-14 03:37:21 [interface.py:683] Setting attention block size to 784 tokens to ensure that attention page size is >= mamba page size.\n(Worker_TP0 pid=357) INFO 10-14 03:37:21 [interface.py:707] Padding mamba page size by 0.13% to ensure that mamba page size and attention page size are exactly equal.\n(Worker_TP0 pid=357) INFO 10-14 03:37:26 [qwen_gdn_linear_attn.py:373] Using original FlashQLA-SM70 TileLang GDN prefill path (indexed_state=False, direct_output=True).\n(Worker_TP0 pid=357) 2026-10-14 03:37:28  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:129): TileLang begins to compile kernel `tilelang_chunk_local_cumsum_kernel` with `out_idx=None`\n(Worker_TP0 pid=357) 2026-10-14 03:37:31  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang completes to compile kernel `tilelang_chunk_local_cumsum_kernel`\n(Worker_TP0 pid=357) 2026-10-14 03:37:31  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:129): TileLang begins to compile kernel `tilelang_kkt_solve_kernel` with `out_idx=None`\n(Worker_TP0 pid=357) 2026-10-14 03:37:36  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang completes to compile kernel `tilelang_kkt_solve_kernel`\n(Worker_TP0 pid=357) 2026-10-14 03:37:37  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:129): TileLang begins to compile kernel `tilelang_prepare_chunk_offsets_kernel` with `out_idx=None`\n(Worker_TP0 pid=357) 2026-10-14 03:37:38  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang completes to compile kernel `tilelang_prepare_chunk_offsets_kernel`\n(Worker_TP0 pid=357) 2026-10-14 03:37:38  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:129): TileLang begins to compile kernel `tilelang_fused_chunk_gdr_fwd_kernel` with `out_idx=None`\n(Worker_TP0 pid=357) 2026-10-14 03:37:47  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang completes to compile kernel `tilelang_fused_chunk_gdr_fwd_kernel`\n(Worker_TP0 pid=357) INFO 10-14 03:37:48 [layernorm.py:495] SM70 exact mixed-dtype Gemma RMSNorm long-prefill path active.\n(Worker_TP1 pid=358) 2026-10-14 03:37:28  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:129): TileLang begins to compile kernel `tilelang_chunk_local_cumsum_kernel` with `out_idx=None`\n(Worker_TP1 pid=358) 2026-10-14 03:37:31  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang completes to compile kernel `tilelang_chunk_local_cumsum_kernel`\n(Worker_TP1 pid=358) 2026-10-14 03:37:31  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:129): TileLang begins to compile kernel `tilelang_kkt_solve_kernel` with `out_idx=None`\n(Worker_TP1 pid=358) 2026-10-14 03:37:36  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang completes to compile kernel `tilelang_kkt_solve_kernel`\n(Worker_TP1 pid=358) 2026-10-14 03:37:37  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:129): TileLang begins to compile kernel `tilelang_prepare_chunk_offsets_kernel` with `out_idx=None`\n(Worker_TP1 pid=358) 2026-10-14 03:37:38  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang completes to compile kernel `tilelang_prepare_chunk_offsets_kernel`\n(Worker_TP1 pid=358) 2026-10-14 03:37:38  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:129): TileLang begins to compile kernel `tilelang_fused_chunk_gdr_fwd_kernel` with `out_idx=None`\n(Worker_TP1 pid=358) 2026-10-14 03:37:47  [TileLang:tilelang.jit.kernel:INFO] (kernel.py:137): TileLang completes to compile kernel `tilelang_fused_chunk_gdr_fwd_kernel`\n(Worker_TP1 pid=358) INFO 10-14 03:37:49 [gpu_worker.py:498] Initial free memory 15.1 GiB, reserved 0.5 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.\n(Worker_TP0 pid=357) INFO 10-14 03:37:49 [gpu_worker.py:498] Initial free memory 15.1 GiB, reserved 0.5 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.\n(EngineCore pid=285) INFO 10-14 03:37:49 [kv_cache_utils.py:2399] GPU KV cache size: 4,551 tokens\n(EngineCore pid=285) INFO 10-14 03:37:49 [kv_cache_utils.py:2400] Maximum concurrency for 2,048 tokens per request: 2.22x\n(Worker_TP1 pid=358) INFO 10-14 03:37:49 [awq_sm70_warmup.py:1049] Warming up SM70 TurboMind accepted routes (5 AWQ dense layer shapes, 0 FP8 dense layer shapes, 0 FP4 dense layer shapes, 0 MoE layer shapes, 0 MXFP4 MoE B1 layer shapes, 0 NVFP4 MoE layer shapes, dense_m=[1, 2, 4, 8, 16], moe_tokens=[1, 2, 4, 8], nvfp4_moe_tokens=[1, 2, 4, 8], lut_path=None).\n(Worker_TP0 pid=357) INFO 10-14 03:37:49 [awq_sm70_warmup.py:1049] Warming up SM70 TurboMind accepted routes (5 AWQ dense layer shapes, 0 FP8 dense layer shapes, 0 FP4 dense layer shapes, 0 MoE layer shapes, 0 MXFP4 MoE B1 layer shapes, 0 NVFP4 MoE layer shapes, dense_m=[1, 2, 4, 8, 16], moe_tokens=[1, 2, 4, 8], nvfp4_moe_tokens=[1, 2, 4, 8], lut_path=None).\n(Worker_TP1 pid=358) INFO 10-14 03:37:49 [awq_sm70_warmup.py:1081] SM70 TurboMind warmup finished (25 AWQ dense calls, 0 FP8 dense calls, 0 FP4 dense calls, 0 MoE stage calls, 0 single-token active-expert calls, 0 MXFP4 MoE B1 stage calls, 0 NVFP4 MoE stage calls).\n(Worker_TP0 pid=357) INFO 10-14 03:37:49 [awq_sm70_warmup.py:1081] SM70 TurboMind warmup finished (25 AWQ dense calls, 0 FP8 dense calls, 0 FP4 dense calls, 0 MoE stage calls, 0 single-token active-expert calls, 0 MXFP4 MoE B1 stage calls, 0 NVFP4 MoE stage calls).\n(Worker_TP0 pid=357) INFO 10-14 03:37:51 [gpu_model_runner.py:2280] SM70 auxiliary kernel warmup finished: ('zero_kv_blocks', 'compute_slot_mapping', 'mamba_batch_memcpy', 'gdn_causal_conv1d')\n(Worker_TP1 pid=358) INFO 10-14 03:37:52 [jit_monitor.py:54] Kernel JIT monitor activated \u2014 Triton JIT compilations during inference will be logged as warnings.\n(Worker_TP0 pid=357) INFO 10-14 03:37:52 [jit_monitor.py:54] Kernel JIT monitor activated \u2014 Triton JIT compilations during inference will be logged as warnings.\n(EngineCore pid=285) INFO 10-14 03:37:52 [core.py:321] init engine (profile, create kv cache, warmup model) took 30.46 s\n(EngineCore pid=285) INFO 10-14 03:37:53 [vllm.py:1324] Asynchronous scheduling is enabled.\n(EngineCore pid=285) WARNING 10-14 03:37:53 [vllm.py:1412] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none\n(EngineCore pid=285) WARNING 10-14 03:37:53 [vllm.py:1630] Ignoring VLLM_SM70_FLASH_V100_0DOT3_COMPILE_GRAPH=1 because enforce_eager, TORCH_COMPILE_DISABLE, or VLLM_USE_BREAKABLE_CUDAGRAPH explicitly disables the compile path.\n(EngineCore pid=285) INFO 10-14 03:37:53 [kernel.py:270] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])\n(EngineCore pid=285) INFO 10-14 03:37:53 [vllm.py:2062] Cudagraph is disabled under eager mode\n(EngineCore pid=285) INFO 10-14 03:37:53 [compilation.py:321] Enabled custom fusions: norm_quant, act_quant\n(APIServer pid=1) INFO 10-14 03:37:53 [api_server.py:592] Supported tasks: ['generate']\n(APIServer pid=1) WARNING 10-14 03:37:53 [model.py:1508] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.\n(APIServer pid=1) INFO 10-14 03:37:53 [hf.py:488] Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.\n(APIServer pid=1) INFO 10-14 03:37:53 [api_server.py:596] Starting vLLM server on http://0.0.0.0:8000\n(APIServer pid=1) INFO 10-14 03:37:53 [launcher.py:37] Available routes are:\n(APIServer pid=1) INFO 10-14 03:37:53 [launcher.py:46] Route: /openapi.json, Methods: HEAD, GET\n(APIServer pid=1) INFO 10-14 03:37:53 [launcher.py:46] Route: /docs, Methods: HEAD, GET\n(APIServer pid=1) INFO 10-14 03:37:53 [launcher.py:46] Route: /docs/oauth2-redirect, Methods: HEAD, GET\n(APIServer pid=1) INFO 10-14 03:37:53 [launcher.py:46] Route: /redoc, Methods: HEAD, GET\n(APIServer pid=1) INFO 10-14 03:37:53 [launcher.py:46] Route: /metrics, Methods: GET\n(Worker_TP0 pid=357) \nLoading safetensors checkpoint shards:   0% Completed | 0/8 [00:00<?, ?it/s]\n(Worker_TP0 pid=357) \nLoading safetensors checkpoint shards:  12% Completed | 1/8 [00:04<00:34,  4.95s/it]\n(Worker_TP0 pid=357) \nLoading safetensors checkpoint shards:  25% Completed | 2/8 [00:09<00:29,  4.85s/it]\n(Worker_TP0 pid=357) \nLoading safetensors checkpoint shards:  38% Completed | 3/8 [00:14<00:23,  4.68s/it]\n(Worker_TP0 pid=357) \nLoading safetensors checkpoint shards:  50% Completed | 4/8 [00:18<00:18,  4.67s/it]\n(Worker_TP0 pid=357) \nLoading safetensors checkpoint shards:  62% Completed | 5/8 [00:19<00:09,  3.20s/it]\n(Worker_TP0 pid=357) \nLoading safetensors checkpoint shards:  75% Completed | 6/8 [00:22<00:06,  3.13s/it]\n(Worker_TP0 pid=357) \nLoading safetensors checkpoint shards:  88% Completed | 7/8 [00:25<00:03,  3.19s/it]\n(Worker_TP0 pid=357) \nLoading safetensors checkpoint shards: 100% Completed | 8/8 [00:25<00:00,  3.22s/it]\n(Worker_TP0 pid=357) \nSM70 exact mixed-dtype Gemma RMSNorm long-prefill op reached tokens=1024\nSM70 exact mixed-dtype Gemma RMSNorm long-prefill op reached tokens=1024\n(APIServer pid=1) INFO:     Started server process [1]\n(APIServer pid=1) INFO:     Waiting for application startup.\n(APIServer pid=1) INFO:     Application startup complete.\n",
+  "host_cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-300a9ce1203f0f1525f1bba6f052463d7660f4e483f485e5fd6df3d2ccde88ab.scope",
+  "memory_cgroup": {
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.current": "16504172544",
+    "memory.peak": "16706666496",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "resource_boundary_verified": true,
+  "api_models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "qwen38-27b",
+        "object": "model",
+        "created": 1791949102,
+        "owned_by": "vllm",
+        "root": "/root/.cache/huggingface/hub/models--shawnw3i--Qwen3.8-27B-AWQ-MTP/snapshots/af84ca3df4129168b64a169bd015d9e87b17029e",
+        "parent": null,
+        "max_model_len": 2048,
+        "permission": [
+          {
+            "id": "modelperm-9c483b83bd1187e1",
+            "object": "model_permission",
+            "created": 1791949102,
+            "allow_create_engine": false,
+            "allow_sampling": true,
+            "allow_logprobs": true,
+            "allow_search_indices": false,
+            "allow_view": true,
+            "allow_fine_tuning": false,
+            "organization": "*",
+            "group": null,
+            "is_blocking": false
+          }
+        ]
+      }
+    ]
+  },
+  "launch_spec_sha256": "f9a0ac81d72ddef60e35e937bde9b965d5231ba68ae78755363f5f801a46c4a4",
+  "script_sha256": "da759ef5bce044579d418ce3f241a6d97ddb758bc193a16fc36eb41ad73b415f"
+}

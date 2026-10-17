@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-aa254201f4e3827e",
+  "object": "chat.completion",
+  "created": 1791949224,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"what is the sum of two and two\",\n      \"reply\": \"four\"\n    },\n    {\n      \"prompt\": \"how much is two added to two\",\n      \"reply\": \"four\"\n    },\n    {\n      \"prompt\": \"calculate the total of two and two\",\n      \"reply\": \"four\"\n    },\n    {\n      \"prompt\": \"what number do you get adding two twice\",\n      \"reply\": \"four\"\n    },\n    {\n      \"prompt\": \"i have nothing to do right now\",\n      \"reply\": \"we can chat\"\n    },\n    {\n      \"prompt\": \"feeling pretty lonely today\",\n      \"reply\": \"we can chat\"\n    },\n    {\n      \"prompt\": \"my day is dragging on slowly\",\n      \"reply\": \"we can chat\"\n    },\n    {\n      \"prompt\": \"i am in need of some conversation\",\n      \"reply\": \"we can chat\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 205,
+    "total_tokens": 449,
+    "completion_tokens": 244,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

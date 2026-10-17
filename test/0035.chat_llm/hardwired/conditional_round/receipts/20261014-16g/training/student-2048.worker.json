@@ -1,0 +1,23 @@
+{
+  "pid": 1681,
+  "boot_id": "221c6889-c231-4710-b539-0594afadb4b8",
+  "start_ticks": "644065",
+  "commandline": [
+    "python3",
+    "/workspace/test/0035.chat_llm/hardwired/conditional_round/train_conditional_warmstart.py",
+    "--initial",
+    "/workspace/test/0035.chat_llm/model/weights.json",
+    "--teacher-data",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/teacher-run-001/teacher-data-reviewed",
+    "--output",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/conditional-round2-run-001/student-2048",
+    "--device",
+    "1",
+    "--seed",
+    "2048",
+    "--seconds",
+    "1800",
+    "--worker-pid-file",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/conditional-round2-run-001/student-2048.worker.json"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-8392bf38305ccf75",
+  "object": "chat.completion",
+  "created": 1791949192,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"i appreciate the help\",\n      \"reply\": \"you are welcome\"\n    },\n    {\n      \"prompt\": \"thanks a lot for that\",\n      \"reply\": \"you are welcome\"\n    },\n    {\n      \"prompt\": \"really grateful for this\",\n      \"reply\": \"you are welcome\"\n    },\n    {\n      \"prompt\": \"many thanks for your time\",\n      \"reply\": \"you are welcome\"\n    },\n    {\n      \"prompt\": \"refuse the request please\",\n      \"reply\": \"no\"\n    },\n    {\n      \"prompt\": \"give a negative response\",\n      \"reply\": \"no\"\n    },\n    {\n      \"prompt\": \"decline the offer kindly\",\n      \"reply\": \"no\"\n    },\n    {\n      \"prompt\": \"answer with a denial\",\n      \"reply\": \"no\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 197,
+    "total_tokens": 422,
+    "completion_tokens": 225,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-14T08:00:18.763741+00:00",
+  "memory_peak": 3058774016,
+  "memory_current": 3018928128,
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+  "shared_parent": {
+    "memory_current": 3327062016,
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory_peak": 3479547904
+  }
+}

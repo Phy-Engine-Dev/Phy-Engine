@@ -1,0 +1,417 @@
+{
+  "passed": true,
+  "created_utc": "2026-10-14T08:03:05.713239+00:00",
+  "training_run": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/sequence-round3-run-002",
+  "failed_precheck_directory_preserved": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/sequence-round3-run-001",
+  "failed_precheck_optimizer_seconds": 0,
+  "accepted_model_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "source_maps_equal": true,
+  "protected_source_and_data_files": 22,
+  "actual_memory_max": 17179869184,
+  "actual_swap_max": 0,
+  "measured_final_swap_current": 0,
+  "all_memory_events_zero": true,
+  "cgroup_start": {
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f.scope",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory_peak": 1746030592,
+    "container_id": "b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f",
+    "shared_parent": {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+      "memory_max": 17179869184,
+      "memory_swap_max": 0,
+      "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory_peak": 1760591872
+    },
+    "framework": {
+      "torch": "2.10.0+cu128",
+      "cuda": "12.8",
+      "gpus": [
+        {
+          "index": 0,
+          "name": "Tesla V100-SXM2-16GB",
+          "uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287"
+        },
+        {
+          "index": 1,
+          "name": "Tesla V100-SXM2-16GB",
+          "uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c"
+        }
+      ]
+    }
+  },
+  "cgroup_final": {
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f.scope",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory_peak": 3058774016,
+    "container_id": "b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f",
+    "shared_parent": {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+      "memory_max": 17179869184,
+      "memory_swap_max": 0,
+      "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory_peak": 3479547904
+    }
+  },
+  "v100_compute_processes_after_training": [],
+  "raw_nvidia_smi_compute_apps": "",
+  "workers": {
+    "2049": {
+      "seed": 2049,
+      "recipe": {
+        "seed": 2049,
+        "profile": "output_only",
+        "bits": 6,
+        "fraction": 5,
+        "hidden": 16,
+        "teacher_weight": 0.0,
+        "auxiliary_weight": 0.0,
+        "scheduled_sampling": 0.0,
+        "canonical_repeat": 100,
+        "canonical_prompts": [
+          "hi",
+          "hello",
+          "bye",
+          "thanks",
+          "how are you"
+        ],
+        "eos_weight": 1.0,
+        "sequence_equal_ce": true,
+        "first_error_hinge_weight": 0.2,
+        "first_error_margin": 0.1,
+        "error_cache_refresh_actual_seconds": 60.0,
+        "kl_correct_initial_train_weight": 0.05,
+        "weight_anchor": 0.0,
+        "integer_trust_region": null,
+        "integer_quantum": 0.03125,
+        "learning_rates": [
+          0.0001,
+          5e-05,
+          2e-05
+        ],
+        "learning_rate_boundaries": [
+          1080.0,
+          1530.0
+        ],
+        "gradient_norm_clip": 1.0,
+        "activation_backward": "true_hardclip"
+      },
+      "gpu_uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287",
+      "start_utc": "2026-10-14T07:30:16.082950+00:00",
+      "end_training_utc": "2026-10-14T08:00:19.368409+00:00",
+      "actual_optimizer_seconds": 1800.0012942119654,
+      "optimizer_steps": 1300577,
+      "wall_seconds": 1803.2886061909999,
+      "evaluation_seconds": 2.3273545009994905,
+      "train_error_cache_seconds": 0.013244712000187064,
+      "selected_checkpoint_optimizer_seconds": 0.0,
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "memory_cgroup_start": {
+        "cgroup": "/sys/fs/cgroup",
+        "memory_max": 17179869184,
+        "memory_swap_max": 0,
+        "memory_current": 1274826752,
+        "memory_peak": 1746030592,
+        "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "memory_cgroup_final": {
+        "cgroup": "/sys/fs/cgroup",
+        "memory_max": 17179869184,
+        "memory_swap_max": 0,
+        "memory_current": 1899659264,
+        "memory_peak": 3058774016,
+        "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "nonfinite_failure": null,
+      "initial_validation": {
+        "examples": 199,
+        "exact_complete_replies": 25,
+        "next_token_correct": 1812,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.5900357961654663,
+        "negative_log_likelihood": 1.3430882692337036,
+        "perplexity": 3.8308559705742162
+      },
+      "raw_final": {
+        "step": 1300577,
+        "actual_optimizer_seconds": 1800.0012942119654,
+        "loss": 1.241329312324524,
+        "sequence_ce": 1.132186770439148,
+        "first_error_hinge": 0.5250191688537598,
+        "preservation_kl": 0.08277465403079987,
+        "weight_anchor": 0.0,
+        "gradient_norm_before_clip": 0.15550952748833322,
+        "canonical_exact": 4,
+        "canonical_outputs": [
+          {
+            "prompt": "bye",
+            "expected": "goodbye",
+            "text": "goodbye",
+            "terminated": true
+          },
+          {
+            "prompt": "hello",
+            "expected": "hello friend",
+            "text": "hello frelllo",
+            "terminated": true
+          },
+          {
+            "prompt": "hi",
+            "expected": "hello",
+            "text": "hello",
+            "terminated": true
+          },
+          {
+            "prompt": "how are you",
+            "expected": "i am fine",
+            "text": "i am fine",
+            "terminated": true
+          },
+          {
+            "prompt": "thanks",
+            "expected": "you are welcome",
+            "text": "you are welcome",
+            "terminated": true
+          }
+        ],
+        "validation": {
+          "examples": 199,
+          "exact_complete_replies": 18,
+          "next_token_correct": 1827,
+          "next_token_total": 3071,
+          "next_token_accuracy": 0.5949202179908752,
+          "negative_log_likelihood": 1.3298708200454712,
+          "perplexity": 3.780554984102551
+        },
+        "integer_coefficient_changes": {
+          "wx": 0,
+          "wh": 0,
+          "bh": 0,
+          "wo": 371,
+          "bo": 18,
+          "wp": 0,
+          "wc": 0
+        }
+      },
+      "maximum_validation_complete_replies_during_training": 22,
+      "selected_validation": {
+        "examples": 199,
+        "exact_complete_replies": 25,
+        "next_token_correct": 1812,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.5900357961654663,
+        "negative_log_likelihood": 1.3430882692337036,
+        "perplexity": 3.8308559705742162
+      },
+      "selected_canonical_exact": 5,
+      "checkpoint_sha256": {
+        "latest.pt": "d29c3c71487ee25af9a9ac6b27abfc379474ffde36c878bdc3beb85e2230871c",
+        "best.pt": "dfbd264b222fa0b8ff8052921fa65386bdea384feca4679b01459e7712d08185"
+      }
+    },
+    "2050": {
+      "seed": 2050,
+      "recipe": {
+        "seed": 2050,
+        "profile": "trust_region",
+        "bits": 6,
+        "fraction": 5,
+        "hidden": 16,
+        "teacher_weight": 0.0,
+        "auxiliary_weight": 0.0,
+        "scheduled_sampling": 0.0,
+        "canonical_repeat": 100,
+        "canonical_prompts": [
+          "hi",
+          "hello",
+          "bye",
+          "thanks",
+          "how are you"
+        ],
+        "eos_weight": 1.0,
+        "sequence_equal_ce": true,
+        "first_error_hinge_weight": 0.2,
+        "first_error_margin": 0.1,
+        "error_cache_refresh_actual_seconds": 60.0,
+        "kl_correct_initial_train_weight": 0.0,
+        "weight_anchor": 0.001,
+        "integer_trust_region": 1,
+        "integer_quantum": 0.03125,
+        "learning_rates": [
+          0.0001,
+          5e-05,
+          2e-05
+        ],
+        "learning_rate_boundaries": [
+          1080.0,
+          1530.0
+        ],
+        "gradient_norm_clip": 1.0,
+        "activation_backward": "identity"
+      },
+      "gpu_uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c",
+      "start_utc": "2026-10-14T07:30:16.082965+00:00",
+      "end_training_utc": "2026-10-14T08:00:18.687668+00:00",
+      "actual_optimizer_seconds": 1800.0009531300109,
+      "optimizer_steps": 160873,
+      "wall_seconds": 1802.6085120970001,
+      "evaluation_seconds": 2.352710336998598,
+      "train_error_cache_seconds": 0.11905297699968287,
+      "selected_checkpoint_optimizer_seconds": 0.0,
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "memory_cgroup_start": {
+        "cgroup": "/sys/fs/cgroup",
+        "memory_max": 17179869184,
+        "memory_swap_max": 0,
+        "memory_current": 1353920512,
+        "memory_peak": 1746030592,
+        "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "memory_cgroup_final": {
+        "cgroup": "/sys/fs/cgroup",
+        "memory_max": 17179869184,
+        "memory_swap_max": 0,
+        "memory_current": 3017093120,
+        "memory_peak": 3058774016,
+        "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "nonfinite_failure": null,
+      "initial_validation": {
+        "examples": 199,
+        "exact_complete_replies": 25,
+        "next_token_correct": 1812,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.5900357961654663,
+        "negative_log_likelihood": 1.3430882692337036,
+        "perplexity": 3.8308559705742162
+      },
+      "raw_final": {
+        "step": 160873,
+        "actual_optimizer_seconds": 1800.0009531300109,
+        "loss": 1.6130554676055908,
+        "sequence_ce": 1.392092227935791,
+        "first_error_hinge": 1.1009180545806885,
+        "preservation_kl": 0.0,
+        "weight_anchor": 0.7796729207038879,
+        "gradient_norm_before_clip": 2489369.473548709,
+        "canonical_exact": 2,
+        "canonical_outputs": [
+          {
+            "prompt": "bye",
+            "expected": "goodbye",
+            "text": "good",
+            "terminated": true
+          },
+          {
+            "prompt": "hello",
+            "expected": "hello friend",
+            "text": "i fre frelllome",
+            "terminated": true
+          },
+          {
+            "prompt": "hi",
+            "expected": "hello",
+            "text": "go",
+            "terminated": true
+          },
+          {
+            "prompt": "how are you",
+            "expected": "i am fine",
+            "text": "i am fine",
+            "terminated": true
+          },
+          {
+            "prompt": "thanks",
+            "expected": "you are welcome",
+            "text": "you are welcome",
+            "terminated": true
+          }
+        ],
+        "validation": {
+          "examples": 199,
+          "exact_complete_replies": 7,
+          "next_token_correct": 1465,
+          "next_token_total": 3071,
+          "next_token_accuracy": 0.4770433008670807,
+          "negative_log_likelihood": 1.6113184690475464,
+          "perplexity": 5.009411629844924
+        },
+        "integer_coefficient_changes": {
+          "wx": 376,
+          "wh": 243,
+          "bh": 15,
+          "wo": 312,
+          "bo": 17,
+          "wp": 67,
+          "wc": 240
+        }
+      },
+      "maximum_validation_complete_replies_during_training": 10,
+      "selected_validation": {
+        "examples": 199,
+        "exact_complete_replies": 25,
+        "next_token_correct": 1812,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.5900357961654663,
+        "negative_log_likelihood": 1.3430882692337036,
+        "perplexity": 3.8308559705742162
+      },
+      "selected_canonical_exact": 5,
+      "checkpoint_sha256": {
+        "latest.pt": "3a7bb2f595bc4d91e31ada0391dd55e5b9766c3d708fce073e7d436ca28be013",
+        "best.pt": "dfbd264b222fa0b8ff8052921fa65386bdea384feca4679b01459e7712d08185"
+      }
+    }
+  },
+  "validation_ranking_frozen": {
+    "candidates": [
+      {
+        "seed": 2049,
+        "weights": "student-2049/weights.json",
+        "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+        "training_report_sha256": "3a26e675a7f76c5ea551041859d53e8cbe7fbdca79177c55b0195fef00323254",
+        "canonical_exact": 5,
+        "validation_exact": 25,
+        "validation_negative_log_likelihood": 1.3430882692337036,
+        "actual_optimizer_seconds": 1800.0012942119654,
+        "selected_checkpoint_optimizer_seconds": 0.0,
+        "weight_bits": 6,
+        "weight_fraction_bits": 5
+      },
+      {
+        "seed": 2050,
+        "weights": "student-2050/weights.json",
+        "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+        "training_report_sha256": "b4b3451ee7273cb71a5bbcf6c56da5e20747607698bef3d19047d3452872d654",
+        "canonical_exact": 5,
+        "validation_exact": 25,
+        "validation_negative_log_likelihood": 1.3430882692337036,
+        "actual_optimizer_seconds": 1800.0009531300109,
+        "selected_checkpoint_optimizer_seconds": 0.0,
+        "weight_bits": 6,
+        "weight_fraction_bits": 5
+      }
+    ],
+    "ranking_frozen_utc": "2026-10-14T08:00:19.751690+00:00",
+    "accepted_baseline_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+    "teacher_holdout_sha256": "7a31630ce3ec5a092b0f6a53845c10d46c0ac71349ee989f5ffd685cc43227d5",
+    "proof_receipt_sha256": "9e0ae1c45de3319c2fc7f206c5b20eb8ef3fa40e361563db56fa18c2d2caa9e8",
+    "source_maps_equal": true,
+    "gradient_receipt_sha256": "0b250d133e7d3a7b28911f7b5bfff077d76e496c539ba95438209be6a8fe6b1a",
+    "teacher_rows_used_for_optimization": 0,
+    "cpu_proof_receipt_sha256": "d5ce0cfe7a5c426dffe50cfe7edb18ad97c3ace759acf4fee458b60683ad643b",
+    "cpu_gradient_receipt_sha256": "4ccbb0c534501e9c2470698d302f5f2303dd2ad67abcca54ad9efc84b1d799b8",
+    "selection_uses_only_train_and_validation": true,
+    "heldout_evaluation_not_started": true,
+    "declared_area_rule": "Among candidates with five canonical TRAIN replies and actual equivalent whole SAV <=10000, select highest pre-frozen validation rank. Never switch on test results."
+  },
+  "heldout_evaluation_not_started": true,
+  "neural_model_improvement_measured": false,
+  "model_promoted": false,
+  "checkpoints_retained_on_ssh_only": true,
+  "local_functional_tests_run": false
+}

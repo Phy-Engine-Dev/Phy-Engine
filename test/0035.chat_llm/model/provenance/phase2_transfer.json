@@ -1,0 +1,24 @@
+{
+  "source_architecture": "H24 Elman RNN int3 Q2",
+  "target_architecture": "H16 prompt encoder/conditional decoder int4 Q3; retain first sixteen units, add six reply-position embeddings",
+  "credited_actual_optimizer_seconds": 870.1353372509683,
+  "source_last_metric": {
+    "step": 56347,
+    "actual_optimizer_seconds": 870.1353372509683,
+    "elapsed_seconds": 871.0824943300001,
+    "loss": 0.8194999098777771,
+    "qat": true,
+    "validation_exact": 5,
+    "validation_examples": 199,
+    "validation_token_accuracy": 0.7372191548347473
+  },
+  "weights_file": "/results/h24-int3/candidate-weights.json",
+  "weights_sha256": "f06930d316b8d808fd4e67c5a3a68805c1790b4df2ba67551136a50bbd66d837",
+  "checkpoint_file": "/results/h24-int3/best.pt",
+  "checkpoint_sha256": "5792bc3df4ef9a371583c38c65983b96432a58c26d480bf1dbe316b838d69ead",
+  "source_script_sha256": "dd88ab5500f2b79ef2c12fa376c40307ba6f43f56567f6aa44f1b31c47ef0412",
+  "transfer_utc": "2026-10-13T12:00:00.577508+00:00",
+  "remaining_actual_optimizer_seconds": 929.8646627490317,
+  "quantization_transfer": "Dequantize Q2 values, crop Wx/Wh/Bh/Wo to first sixteen units, preserve Bo, train Q3 int4 with STE. Adam state reinitialized. Weight precision and decoder architecture changed as a documented training phase.",
+  "terminated_process": 156
+}

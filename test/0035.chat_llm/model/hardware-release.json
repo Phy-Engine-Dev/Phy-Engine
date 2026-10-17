@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "default": "minimum",
+  "automatic_elements": 8858,
+  "manual_elements": 8856,
+  "input_token_cycles": 306,
+  "output_token_cycles": 878,
+  "weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "rom_sha256": "af6b657487ba36c4a7a1047088dbb575bc7e2951a0296a8c3aa3ba9e6470424f",
+  "core_sha256": "654cdca72e4674e84ad9335d7ac9444a813110565b0f51a7a8ea4f0c87e40e9f",
+  "mathematics_and_model_quality_unchanged": true,
+  "previous_rom_archive": "hardwired/archives/accepted-20261014-9041/model/weights.v",
+  "faster_bundle": "/tmp/phy-engine-chat-byte-product-round2-20261014/alternate-faster/chat-byte-O4-automatic.sav",
+  "faster_automatic_elements": 9401,
+  "faster_output_token_cycles": 498
+}

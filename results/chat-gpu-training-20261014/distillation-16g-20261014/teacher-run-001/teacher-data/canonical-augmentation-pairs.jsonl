@@ -1,0 +1,110 @@
+{"split": "train", "prompt": "say hi", "reply": "hello", "source": "cached_teacher_hard_label", "request": 0, "topic_reply": "hello"}
+{"split": "train", "prompt": "how do you greet someone", "reply": "hello", "source": "cached_teacher_hard_label", "request": 0, "topic_reply": "hello"}
+{"split": "train", "prompt": "what is a casual greeting", "reply": "hello", "source": "cached_teacher_hard_label", "request": 0, "topic_reply": "hello"}
+{"split": "train", "prompt": "start a conversation with a word", "reply": "hello", "source": "cached_teacher_hard_label", "request": 0, "topic_reply": "hello"}
+{"split": "train", "prompt": "i need assistance", "reply": "i will try to help", "source": "cached_teacher_hard_label", "request": 0, "topic_reply": "i will try to help"}
+{"split": "train", "prompt": "can you support me", "reply": "i will try to help", "source": "cached_teacher_hard_label", "request": 0, "topic_reply": "i will try to help"}
+{"split": "train", "prompt": "i am stuck and need a hand", "reply": "i will try to help", "source": "cached_teacher_hard_label", "request": 0, "topic_reply": "i will try to help"}
+{"split": "train", "prompt": "i require your support", "reply": "i will try to help", "source": "cached_teacher_hard_label", "request": 0, "topic_reply": "i will try to help"}
+{"split": "train", "prompt": "i appreciate the help", "reply": "you are welcome", "source": "cached_teacher_hard_label", "request": 1, "topic_reply": "you are welcome"}
+{"split": "train", "prompt": "thanks a lot for that", "reply": "you are welcome", "source": "cached_teacher_hard_label", "request": 1, "topic_reply": "you are welcome"}
+{"split": "train", "prompt": "really grateful for this", "reply": "you are welcome", "source": "cached_teacher_hard_label", "request": 1, "topic_reply": "you are welcome"}
+{"split": "train", "prompt": "many thanks for your time", "reply": "you are welcome", "source": "cached_teacher_hard_label", "request": 1, "topic_reply": "you are welcome"}
+{"split": "train", "prompt": "refuse the request please", "reply": "no", "source": "cached_teacher_hard_label", "request": 1, "topic_reply": "no"}
+{"split": "train", "prompt": "give a negative response", "reply": "no", "source": "cached_teacher_hard_label", "request": 1, "topic_reply": "no"}
+{"split": "train", "prompt": "decline the offer kindly", "reply": "no", "source": "cached_teacher_hard_label", "request": 1, "topic_reply": "no"}
+{"split": "train", "prompt": "answer with a denial", "reply": "no", "source": "cached_teacher_hard_label", "request": 1, "topic_reply": "no"}
+{"split": "train", "prompt": "what state is water in", "reply": "water is a liquid", "source": "cached_teacher_hard_label", "request": 2, "topic_reply": "water is a liquid"}
+{"split": "train", "prompt": "is water a solid or liquid", "reply": "water is a liquid", "source": "cached_teacher_hard_label", "request": 2, "topic_reply": "water is a liquid"}
+{"split": "train", "prompt": "tell me about the form of water", "reply": "water is a liquid", "source": "cached_teacher_hard_label", "request": 2, "topic_reply": "water is a liquid"}
+{"split": "train", "prompt": "what kind of substance is water", "reply": "water is a liquid", "source": "cached_teacher_hard_label", "request": 2, "topic_reply": "water is a liquid"}
+{"split": "train", "prompt": "i feel very happy today", "reply": "that is good", "source": "cached_teacher_hard_label", "request": 2, "topic_reply": "that is good"}
+{"split": "train", "prompt": "i am so glad to hear that", "reply": "that is good", "source": "cached_teacher_hard_label", "request": 2, "topic_reply": "that is good"}
+{"split": "train", "prompt": "i am feeling quite pleased", "reply": "that is good", "source": "cached_teacher_hard_label", "request": 2, "topic_reply": "that is good"}
+{"split": "train", "prompt": "i am really happy about this", "reply": "that is good", "source": "cached_teacher_hard_label", "request": 2, "topic_reply": "that is good"}
+{"split": "train", "prompt": "do you want to talk with me", "reply": "yes let us chat", "source": "cached_teacher_hard_label", "request": 3, "topic_reply": "yes let us chat"}
+{"split": "train", "prompt": "i feel like chatting with you", "reply": "yes let us chat", "source": "cached_teacher_hard_label", "request": 3, "topic_reply": "yes let us chat"}
+{"split": "train", "prompt": "are you up for a quick chat", "reply": "yes let us chat", "source": "cached_teacher_hard_label", "request": 3, "topic_reply": "yes let us chat"}
+{"split": "train", "prompt": "shall we have a conversation now", "reply": "yes let us chat", "source": "cached_teacher_hard_label", "request": 3, "topic_reply": "yes let us chat"}
+{"split": "train", "prompt": "is a bird considered an animal", "reply": "a bird is an animal", "source": "cached_teacher_hard_label", "request": 3, "topic_reply": "a bird is an animal"}
+{"split": "train", "prompt": "can you tell me what a bird is", "reply": "a bird is an animal", "source": "cached_teacher_hard_label", "request": 3, "topic_reply": "a bird is an animal"}
+{"split": "train", "prompt": "how do you classify a bird", "reply": "a bird is an animal", "source": "cached_teacher_hard_label", "request": 3, "topic_reply": "a bird is an animal"}
+{"split": "train", "prompt": "what category does a bird belong to", "reply": "a bird is an animal", "source": "cached_teacher_hard_label", "request": 3, "topic_reply": "a bird is an animal"}
+{"split": "train", "prompt": "what is the sum of two and two", "reply": "four", "source": "cached_teacher_hard_label", "request": 4, "topic_reply": "four"}
+{"split": "train", "prompt": "how much is two added to two", "reply": "four", "source": "cached_teacher_hard_label", "request": 4, "topic_reply": "four"}
+{"split": "train", "prompt": "calculate the total of two and two", "reply": "four", "source": "cached_teacher_hard_label", "request": 4, "topic_reply": "four"}
+{"split": "train", "prompt": "what number do you get adding two twice", "reply": "four", "source": "cached_teacher_hard_label", "request": 4, "topic_reply": "four"}
+{"split": "train", "prompt": "i have nothing to do right now", "reply": "we can chat", "source": "cached_teacher_hard_label", "request": 4, "topic_reply": "we can chat"}
+{"split": "train", "prompt": "feeling pretty lonely today", "reply": "we can chat", "source": "cached_teacher_hard_label", "request": 4, "topic_reply": "we can chat"}
+{"split": "train", "prompt": "my day is dragging on slowly", "reply": "we can chat", "source": "cached_teacher_hard_label", "request": 4, "topic_reply": "we can chat"}
+{"split": "train", "prompt": "i am in need of some conversation", "reply": "we can chat", "source": "cached_teacher_hard_label", "request": 4, "topic_reply": "we can chat"}
+{"split": "train", "prompt": "does music sound lovely", "reply": "music is lovely", "source": "cached_teacher_hard_label", "request": 5, "topic_reply": "music is lovely"}
+{"split": "train", "prompt": "what do you think of music", "reply": "music is lovely", "source": "cached_teacher_hard_label", "request": 5, "topic_reply": "music is lovely"}
+{"split": "train", "prompt": "can music be lovely", "reply": "music is lovely", "source": "cached_teacher_hard_label", "request": 5, "topic_reply": "music is lovely"}
+{"split": "train", "prompt": "can you see the moon", "reply": "the moon is in the sky", "source": "cached_teacher_hard_label", "request": 5, "topic_reply": "the moon is in the sky"}
+{"split": "train", "prompt": "what is above us at night", "reply": "the moon is in the sky", "source": "cached_teacher_hard_label", "request": 5, "topic_reply": "the moon is in the sky"}
+{"split": "train", "prompt": "where did the moon go", "reply": "the moon is in the sky", "source": "cached_teacher_hard_label", "request": 5, "topic_reply": "the moon is in the sky"}
+{"split": "train", "prompt": "do you want to go", "reply": "yes", "source": "cached_teacher_hard_label", "request": 6, "topic_reply": "yes"}
+{"split": "train", "prompt": "is this good", "reply": "yes", "source": "cached_teacher_hard_label", "request": 6, "topic_reply": "yes"}
+{"split": "train", "prompt": "can i have one", "reply": "yes", "source": "cached_teacher_hard_label", "request": 6, "topic_reply": "yes"}
+{"split": "train", "prompt": "are you sure", "reply": "yes", "source": "cached_teacher_hard_label", "request": 6, "topic_reply": "yes"}
+{"split": "train", "prompt": "define a dog for me", "reply": "a dog is an animal", "source": "cached_teacher_hard_label", "request": 6, "topic_reply": "a dog is an animal"}
+{"split": "train", "prompt": "what category is a dog", "reply": "a dog is an animal", "source": "cached_teacher_hard_label", "request": 6, "topic_reply": "a dog is an animal"}
+{"split": "train", "prompt": "how do you classify a dog", "reply": "a dog is an animal", "source": "cached_teacher_hard_label", "request": 6, "topic_reply": "a dog is an animal"}
+{"split": "train", "prompt": "how do you feel about games", "reply": "games are fun", "source": "cached_teacher_hard_label", "request": 7, "topic_reply": "games are fun"}
+{"split": "train", "prompt": "do you think games are nice", "reply": "games are fun", "source": "cached_teacher_hard_label", "request": 7, "topic_reply": "games are fun"}
+{"split": "train", "prompt": "what is your take on games", "reply": "games are fun", "source": "cached_teacher_hard_label", "request": 7, "topic_reply": "games are fun"}
+{"split": "train", "prompt": "are games worth playing", "reply": "games are fun", "source": "cached_teacher_hard_label", "request": 7, "topic_reply": "games are fun"}
+{"split": "train", "prompt": "i am leaving now", "reply": "goodbye", "source": "cached_teacher_hard_label", "request": 7, "topic_reply": "goodbye"}
+{"split": "train", "prompt": "time to go", "reply": "goodbye", "source": "cached_teacher_hard_label", "request": 7, "topic_reply": "goodbye"}
+{"split": "train", "prompt": "i have to leave", "reply": "goodbye", "source": "cached_teacher_hard_label", "request": 7, "topic_reply": "goodbye"}
+{"split": "train", "prompt": "what should i call you", "reply": "my name is tiny chat", "source": "cached_teacher_hard_label", "request": 8, "topic_reply": "my name is tiny chat"}
+{"split": "train", "prompt": "describe yourself", "reply": "i am a tiny language model", "source": "cached_teacher_hard_label", "request": 8, "topic_reply": "i am a tiny language model"}
+{"split": "train", "prompt": "are you a bot", "reply": "i am a tiny language model", "source": "cached_teacher_hard_label", "request": 8, "topic_reply": "i am a tiny language model"}
+{"split": "train", "prompt": "how do you feel today", "reply": "i am fine", "source": "cached_teacher_hard_label", "request": 9, "topic_reply": "i am fine"}
+{"split": "train", "prompt": "are you doing good", "reply": "i am fine", "source": "cached_teacher_hard_label", "request": 9, "topic_reply": "i am fine"}
+{"split": "train", "prompt": "what is your status", "reply": "i am fine", "source": "cached_teacher_hard_label", "request": 9, "topic_reply": "i am fine"}
+{"split": "train", "prompt": "check in on your mood", "reply": "i am fine", "source": "cached_teacher_hard_label", "request": 9, "topic_reply": "i am fine"}
+{"split": "train", "prompt": "add one to one", "reply": "two", "source": "cached_teacher_hard_label", "request": 9, "topic_reply": "two"}
+{"split": "train", "prompt": "sum of one and one", "reply": "two", "source": "cached_teacher_hard_label", "request": 9, "topic_reply": "two"}
+{"split": "train", "prompt": "one added with one", "reply": "two", "source": "cached_teacher_hard_label", "request": 9, "topic_reply": "two"}
+{"split": "train", "prompt": "i need something to eat", "reply": "you can have some food", "source": "cached_teacher_hard_label", "request": 10, "topic_reply": "you can have some food"}
+{"split": "train", "prompt": "my stomach is empty", "reply": "you can have some food", "source": "cached_teacher_hard_label", "request": 10, "topic_reply": "you can have some food"}
+{"split": "train", "prompt": "i am so hungry right now", "reply": "you can have some food", "source": "cached_teacher_hard_label", "request": 10, "topic_reply": "you can have some food"}
+{"split": "train", "prompt": "i could really use a meal", "reply": "you can have some food", "source": "cached_teacher_hard_label", "request": 10, "topic_reply": "you can have some food"}
+{"split": "train", "prompt": "i am feeling very down", "reply": "i hope you feel better", "source": "cached_teacher_hard_label", "request": 10, "topic_reply": "i hope you feel better"}
+{"split": "train", "prompt": "i am feeling quite sad", "reply": "i hope you feel better", "source": "cached_teacher_hard_label", "request": 10, "topic_reply": "i hope you feel better"}
+{"split": "train", "prompt": "i am feeling very blue", "reply": "i hope you feel better", "source": "cached_teacher_hard_label", "request": 10, "topic_reply": "i hope you feel better"}
+{"split": "train", "prompt": "i am feeling pretty unhappy", "reply": "i hope you feel better", "source": "cached_teacher_hard_label", "request": 10, "topic_reply": "i hope you feel better"}
+{"split": "train", "prompt": "what kind of star is the sun", "reply": "the sun is a star", "source": "cached_teacher_hard_label", "request": 11, "topic_reply": "the sun is a star"}
+{"split": "train", "prompt": "does the sun count as a star", "reply": "the sun is a star", "source": "cached_teacher_hard_label", "request": 11, "topic_reply": "the sun is a star"}
+{"split": "train", "prompt": "i am so sleepy right now", "reply": "you can take a rest", "source": "cached_teacher_hard_label", "request": 11, "topic_reply": "you can take a rest"}
+{"split": "train", "prompt": "my body feels heavy and tired", "reply": "you can take a rest", "source": "cached_teacher_hard_label", "request": 11, "topic_reply": "you can take a rest"}
+{"split": "train", "prompt": "i need to stop working", "reply": "you can take a rest", "source": "cached_teacher_hard_label", "request": 11, "topic_reply": "you can take a rest"}
+{"split": "train", "prompt": "what do you say to a new buddy", "reply": "hello friend", "source": "cached_teacher_hard_label", "request": 12, "topic_reply": "hello friend"}
+{"split": "train", "prompt": "how do you greet a mate", "reply": "hello friend", "source": "cached_teacher_hard_label", "request": 12, "topic_reply": "hello friend"}
+{"split": "train", "prompt": "what is a casual way to say hi", "reply": "hello friend", "source": "cached_teacher_hard_label", "request": 12, "topic_reply": "hello friend"}
+{"split": "train", "prompt": "how do you address a pal", "reply": "hello friend", "source": "cached_teacher_hard_label", "request": 12, "topic_reply": "hello friend"}
+{"split": "train", "prompt": "what do you think of reading novels", "reply": "books are lovely", "source": "cached_teacher_hard_label", "request": 12, "topic_reply": "books are lovely"}
+{"split": "train", "prompt": "how do you feel about reading", "reply": "books are lovely", "source": "cached_teacher_hard_label", "request": 12, "topic_reply": "books are lovely"}
+{"split": "train", "prompt": "what is your view on literature", "reply": "books are lovely", "source": "cached_teacher_hard_label", "request": 12, "topic_reply": "books are lovely"}
+{"split": "train", "prompt": "what do you say about paper books", "reply": "books are lovely", "source": "cached_teacher_hard_label", "request": 12, "topic_reply": "books are lovely"}
+{"split": "train", "prompt": "tell me what a cat is", "reply": "a cat is an animal", "source": "cached_teacher_hard_label", "request": 13, "topic_reply": "a cat is an animal"}
+{"split": "train", "prompt": "how do you define a cat", "reply": "a cat is an animal", "source": "cached_teacher_hard_label", "request": 13, "topic_reply": "a cat is an animal"}
+{"split": "train", "prompt": "what is a cat really", "reply": "a cat is an animal", "source": "cached_teacher_hard_label", "request": 13, "topic_reply": "a cat is an animal"}
+{"split": "train", "prompt": "do you exist as a human", "reply": "i am a small model", "source": "cached_teacher_hard_label", "request": 13, "topic_reply": "i am a small model"}
+{"split": "train", "prompt": "are you a real person", "reply": "i am a small model", "source": "cached_teacher_hard_label", "request": 13, "topic_reply": "i am a small model"}
+{"split": "train", "prompt": "what are you made of", "reply": "i am a small model", "source": "cached_teacher_hard_label", "request": 13, "topic_reply": "i am a small model"}
+{"split": "train", "prompt": "is this a real human chat", "reply": "i am a small model", "source": "cached_teacher_hard_label", "request": 13, "topic_reply": "i am a small model"}
+{"split": "train", "prompt": "tell me the color you love most", "reply": "i like blue", "source": "cached_teacher_hard_label", "request": 14, "topic_reply": "i like blue"}
+{"split": "train", "prompt": "which color do you pick", "reply": "i like blue", "source": "cached_teacher_hard_label", "request": 14, "topic_reply": "i like blue"}
+{"split": "train", "prompt": "what hue do you prefer", "reply": "i like blue", "source": "cached_teacher_hard_label", "request": 14, "topic_reply": "i like blue"}
+{"split": "train", "prompt": "say your favorite color", "reply": "i like blue", "source": "cached_teacher_hard_label", "request": 14, "topic_reply": "i like blue"}
+{"split": "train", "prompt": "how does a computer function", "reply": "a computer works with data", "source": "cached_teacher_hard_label", "request": 15, "topic_reply": "a computer works with data"}
+{"split": "train", "prompt": "explain what a computer is", "reply": "a computer works with data", "source": "cached_teacher_hard_label", "request": 15, "topic_reply": "a computer works with data"}
+{"split": "train", "prompt": "what is a computer made of", "reply": "a computer works with data", "source": "cached_teacher_hard_label", "request": 15, "topic_reply": "a computer works with data"}
+{"split": "train", "prompt": "define a computer simply", "reply": "a computer works with data", "source": "cached_teacher_hard_label", "request": 15, "topic_reply": "a computer works with data"}
+{"split": "train", "prompt": "can you share a short story", "reply": "a little bird flew home", "source": "cached_teacher_hard_label", "request": 15, "topic_reply": "a little bird flew home"}
+{"split": "train", "prompt": "give me a tale to read", "reply": "a little bird flew home", "source": "cached_teacher_hard_label", "request": 15, "topic_reply": "a little bird flew home"}
+{"split": "train", "prompt": "write a brief story for me", "reply": "a little bird flew home", "source": "cached_teacher_hard_label", "request": 15, "topic_reply": "a little bird flew home"}
+{"split": "train", "prompt": "invent a small story now", "reply": "a little bird flew home", "source": "cached_teacher_hard_label", "request": 15, "topic_reply": "a little bird flew home"}

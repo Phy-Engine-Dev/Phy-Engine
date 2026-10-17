@@ -1,0 +1,9 @@
+{
+  "container": "phy-engine-chat-train-v100-20261014",
+  "container_id": "7f8d7cb0b577b1665c412245501a95688a27c6ed7e0be479d50c09e3e7422ee8",
+  "timestamp_utc": "2026-10-13T11:49:59.186420+00:00",
+  "memory.max": "68719476736",
+  "memory.swap.max": "0",
+  "memory.peak": "2414510080",
+  "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+}

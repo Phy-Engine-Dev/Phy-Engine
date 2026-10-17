@@ -35,7 +35,7 @@ namespace phy_engine::model
         auto const node_s{clip.pins[2].nodes};
         auto const node_c{clip.pins[3].nodes};
 
-        if(node_a && node_b && node_s && node_c) [[likely]]
+        if(node_a && node_b && (node_s || node_c)) [[likely]]
         {
             auto read_dn = [&](::phy_engine::model::node_t* n) constexpr noexcept
             {
@@ -62,7 +62,7 @@ namespace phy_engine::model
             auto const C{any_unknown ? ::phy_engine::model::digital_node_statement_t::indeterminate_state : (A & B)};
 
             bool changed{};
-            if(node_s->num_of_analog_node == 0)
+            if(node_s && node_s->num_of_analog_node == 0)
             {
                 if(clip.last_s != S)
                 {
@@ -72,7 +72,7 @@ namespace phy_engine::model
                     table.tables.insert(node_s);
                 }
             }
-            if(node_c->num_of_analog_node == 0)
+            if(node_c && node_c->num_of_analog_node == 0)
             {
                 if(clip.last_c != C)
                 {
@@ -83,7 +83,7 @@ namespace phy_engine::model
                 }
             }
 
-            if(node_s->num_of_analog_node != 0)
+            if(node_s && node_s->num_of_analog_node != 0)
             {
                 switch(S)
                 {
@@ -92,7 +92,7 @@ namespace phy_engine::model
                     default: return {clip.Ll, node_s};
                 }
             }
-            if(node_c->num_of_analog_node != 0)
+            if(node_c && node_c->num_of_analog_node != 0)
             {
                 switch(C)
                 {
@@ -114,4 +114,3 @@ namespace phy_engine::model
 
     static_assert(::phy_engine::model::defines::can_generate_pin_view<HALF_ADDER>);
 }  // namespace phy_engine::model
-

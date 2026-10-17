@@ -1,0 +1,19 @@
+{
+  "model": "qwen38-27b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You write concise supervised language model training data."
+    },
+    {
+      "role": "user",
+      "content": "Create short natural English chat questions for training a tiny character language model. Return one JSON object with a samples array. Each sample has prompt and reply strings. Use only lowercase English letters and spaces. No digits, punctuation, explanations or thinking. Each prompt must be at most forty eight characters and must naturally call for the exact answer below. Vary the meaning preserving wording, without adding greetings or please to every question. Produce 8 distinct new questions, split equally across the two topics. For each question, copy exactly the supplied reply for its topic. Topic seeds: [{\"reply\": \"yes let us chat\", \"examples\": [\"can we talk\", \"let us chat\", \"can you chat\"]}, {\"reply\": \"a bird is an animal\", \"examples\": [\"what is a bird\", \"hi what is a bird\", \"hey what is a bird\"]}]. Do not repeat the examples. Return only valid JSON."
+    }
+  ],
+  "temperature": 0.75,
+  "top_p": 0.9,
+  "max_tokens": 1024,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

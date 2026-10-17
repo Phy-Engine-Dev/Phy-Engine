@@ -1,0 +1,178 @@
+{
+  "timestamp_utc": "2026-10-14T04:43:29.341498+00:00",
+  "status": "completed_shared16g_training_and_verified_circuit_release",
+  "constraint": "ALL teacher distillation and student training on SSH Linux inside one shared 16 GiB cgroup with memory.swap.max=0. Functional native compiler tests use the previously authorized 64 GiB no-swap container.",
+  "remote": "linux (100.123.133.75)",
+  "teacher_distillation_started": true,
+  "new_student_training_started": true,
+  "actual_new_training_seconds": {
+    "2045": 1800.0140423479986,
+    "2046": 1800.01366342796
+  },
+  "source_review_snapshot_sha256": {
+    "run_linux_pipeline.py": "76181e780130e454643a97ed82911602ca2b537267fab1758bfa9b933a7b077f",
+    "train_distilled_tiny.py": "91ccee25ca8697815f7292072982ba2ff577a05620fa1d98d9852e9748b37fb4",
+    "teacher_runtime.py": "da759ef5bce044579d418ce3f241a6d97ddb758bc193a16fc36eb41ad73b415f",
+    "generate_fast_output_core.py": "31e1b50f7f13b8c2b175f6724d83548cf828eff754c543bf11bce67f9e2e5b3c",
+    "generate_residual_micro_core.py": "72b1e476217a3da0532678cba1021853d814f87b097fd2443a4b1534e8bb3b4b",
+    "verify_hardwired.py": "eab13aecadf25717c5624caf1dccd819ceeb97568f531ee1266558a543114a9d",
+    "prove_student_forward.py": "744f6d6722e849b1eba2e17f90398e838849e845fb1e00424f18031424d3dc75"
+  },
+  "connectivity_evidence": {
+    "ssh_result": "connected",
+    "two_v100_torch_matmul": "passed in shared16GiB container",
+    "torch": "2.10.0+cu128"
+  },
+  "new_training_recipes": [
+    {
+      "seed": 2045,
+      "hidden": 24,
+      "fixed_diagonal_integer": 4,
+      "fraction_bits": 2,
+      "teacher_repeat": 2,
+      "canonical_repeat": 50,
+      "eos_loss_weight": 1.5,
+      "optimizer_seconds": 1800
+    },
+    {
+      "seed": 2046,
+      "hidden": 24,
+      "fixed_diagonal_integer": 3,
+      "fraction_bits": 2,
+      "teacher_repeat": 1,
+      "canonical_repeat": 80,
+      "eos_loss_weight": 2,
+      "optimizer_seconds": 1800
+    }
+  ],
+  "source_review_only_changes_pending_remote_validation": [
+    "hardwired/model_contract.py",
+    "hardwired/verification/test_model_contract.py",
+    "hardwired/generate_micro_core.py",
+    "hardwired/verification/prepare_cap_fixture.py",
+    "hardwired/distillation/teacher_runtime.py",
+    "hardwired/distillation/teacher-launch.json",
+    "hardwired/distillation/generate_teacher_data.py (new fixed-hash holdout)",
+    "hardwired/distillation/train_distilled_tiny.py (resume, effective precision, new teacher holdout)",
+    "hardwired/distillation/run_linux_pipeline.py (exclusive Linux-only entry point and source freeze)",
+    "hardwired/distillation/evaluate_frozen.py (validation-only cross-seed selection before heldout)",
+    "hardwired/generate_residual_micro_core.py (fold identity diagonal into INIT)",
+    "hardwired/generate_fast_output_core.py (fused output, optional row chunks and embedding factoring)",
+    "hardwired/verification/prove_student_forward.py (actual diagonal 3 / 4 and exact Q6 inference)",
+    "hardwired/verification/verify_hardwired.py (independent new schedules)"
+  ],
+  "untrained_structure_probe": {
+    "hidden": 24,
+    "learned_weight_bits": 3,
+    "effective_weight_bits": 4,
+    "automatic_sav_elements": 9301,
+    "subsequent_token_cycles": 512,
+    "final_model_quality_proven": false
+  },
+  "pending_steps": [],
+  "training_cgroup": {
+    "unit": "phyengine-chat-training16-20261014.slice",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "shared_teacher_and_both_students": true,
+    "actual_kernel_limits_verified": true
+  },
+  "teacher_container": "phy-engine-qwen-distill-teacher-20261014-16g-v2",
+  "framework_container": "phy-engine-chat-train-v100-16g-20261014",
+  "verified_16g_cpu_proofs": {
+    "model_contract_cases": 15,
+    "hidden_values": 4445280,
+    "logit_values": 5556600,
+    "natural_generations": 192,
+    "teacher_fixture_is_not_actual_teacher_data": true
+  },
+  "teacher_distillation_completed": true,
+  "teacher_actual_generation_verified": true,
+  "teacher_currently_running": false,
+  "teacher_data": {
+    "raw_true_answers": 109,
+    "raw_train": 86,
+    "raw_holdout": 23,
+    "review_exclusions": 5,
+    "reviewed_train": 83,
+    "reviewed_holdout": 21,
+    "original_heldout_overlap": 0,
+    "original_corpus_unchanged": true
+  },
+  "native_async_acceptance": {
+    "passed": true,
+    "strict_sav_exports": 12,
+    "source_and_sav_comparisons": 20,
+    "sampled_phases": 5436,
+    "receipt": "test/embedded_yosys/receipts/async-string-regression-20261014.json"
+  },
+  "student_run": "results/chat-gpu-training-20261014/distillation-16g-20261014/student-run-001",
+  "old_interrupted_budgets_completed": {
+    "dense_actual_seconds": 1800.0028265546298,
+    "recurrent_actual_seconds": 1800.0056294095345,
+    "new_thirty_minutes_not_counted": true
+  },
+  "student_cpu_and_v100_integer_forward_proofs_passed": true,
+  "new_student_training_completed": true,
+  "student_validation_selected_seed": 2046,
+  "student_model_promoted": false,
+  "student_quality": {
+    "accepted_independent_exact": 18,
+    "selected_independent_exact": 12,
+    "independent_examples": 234,
+    "accepted_next_token_accuracy": 0.5569152235984802,
+    "selected_next_token_accuracy": 0.4604439437389374,
+    "accepted_legacy_exact": 3,
+    "selected_legacy_exact": 0,
+    "legacy_examples": 5,
+    "canonical_product_eligible": false,
+    "teacher_holdout_examples": 21,
+    "teacher_holdout_exact": 0,
+    "note": "Some teacher-forced holdout characters improved, but original full-reply quality regressed; retain accepted learned weights."
+  },
+  "v100_compute_processes_after_training": "None; only unrelated RTX desktop process remains.",
+  "circuit_candidates_with_accepted_weights": [
+    {
+      "automatic_elements": 9041,
+      "manual_elements": 9039,
+      "per_token_cycles": 878,
+      "native_saved_replay_passed": true,
+      "independent_serial_proof_passed": true
+    },
+    {
+      "automatic_elements": 9252,
+      "manual_elements": 9250,
+      "per_token_cycles": 850,
+      "native_saved_replay_passed": true,
+      "independent_serial_proof_passed": true
+    }
+  ],
+  "prior_accepted_release": {
+    "automatic_sav_elements": 9051,
+    "package": "/tmp/phy-engine-chat-byte-product-20261013",
+    "unchanged": true
+  },
+  "accepted_release": {
+    "automatic_sav_elements": 9041,
+    "manual_sav_elements": 9039,
+    "output_token_cycles": 878,
+    "package": "/tmp/phy-engine-chat-byte-product-16g-20261014",
+    "model_weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+    "core_sha256": "654cdca72e4674e84ad9335d7ac9444a813110565b0f51a7a8ea4f0c87e40e9f",
+    "verified_package_content_files": 142,
+    "package_manifest_sha256": "9373e4686f5c63f130ccc64d806d3cf44908e014c42f76d89d53f0c35e98b0e8"
+  },
+  "experimental_actual_trained_model": {
+    "seed": 2046,
+    "automatic_elements": 9234,
+    "manual_elements": 9232,
+    "input_token_cycles": 95,
+    "first_output_valid_cycles": 108,
+    "subsequent_token_cycles": 202,
+    "integer_and_rtl_passed": true,
+    "native_physical_sav_replayed": false,
+    "promoted": false,
+    "quality_regressed": true
+  },
+  "resource_certificate": "test/0035.chat_llm/hardwired/distillation/receipts/20261014-16g/resource-certificate.json"
+}

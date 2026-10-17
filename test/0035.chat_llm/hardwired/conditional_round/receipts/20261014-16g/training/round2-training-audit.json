@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "audit_utc": "2026-10-14T05:40:01.355179+00:00",
+  "memory_max": 17179869184,
+  "memory_swap_max": 0,
+  "actual_leaf_swap_current": 0,
+  "authorized_gpu_compute_processes": [],
+  "source_files": {
+    "test/0035.chat_llm/hardwired/conditional_round/run_linux_round.py": "7a26f397563ab8e7805d73a77e4ddf130392c5ba745b0f78039151aa26da25c5",
+    "test/0035.chat_llm/hardwired/conditional_round/train_conditional_warmstart.py": "89d970af303ca5e845da71be2dd5880455da5b9e6e4cbd35c33de28fb61537d4",
+    "test/0035.chat_llm/hardwired/conditional_round/resource_guard_conditional.py": "cb7f2295f34e975b0ce16d086fb9ce2f2127d58c889760d3a813234bb091907e",
+    "test/0035.chat_llm/train_model_torch.py": "dd88ab5500f2b79ef2c12fa376c40307ba6f43f56567f6aa44f1b31c47ef0412",
+    "test/0035.chat_llm/finetune_context_torch.py": "4efdc441dcddf5c1d1674b5356e21b3f6b8edf8e546133eb91abcdd91aa61e50",
+    "test/0035.chat_llm/hardwired/model_contract.py": "2de013827694047ec0ac87b8a10dbe4a61bd719c218740bc0b6c65d3bd7fae9f",
+    "test/0035.chat_llm/hardwired/distillation/resource_guard.py": "bfee54c2861089bd7e0dd1ca1201c3058e6d2ac18f8caf5e701d26cb6aff75e3",
+    "test/0035.chat_llm/hardwired/distillation/run_linux_pipeline.py": "76181e780130e454643a97ed82911602ca2b537267fab1758bfa9b933a7b077f",
+    "test/0035.chat_llm/hardwired/distillation/evaluate_frozen.py": "be408a2c7a2d8416e79f6210f4d222e1f7f0a1bbcb38671046efe42b78b8d500",
+    "test/0035.chat_llm/hardwired/verification/prove_conditional_forward.py": "969d8f35df9f68d44f5f541ff334ed615905d60a6fcfe23688b6d7a0db2661a3",
+    "test/0035.chat_llm/hardwired/verification/verify_hardwired.py": "eab13aecadf25717c5624caf1dccd819ceeb97568f531ee1266558a543114a9d",
+    "test/0035.chat_llm/model/weights.json": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+    "test/0035.chat_llm/model/corpus.tsv": "1b856cd3a69cf2c7ef22bd1f50488a4e66a92b6004a2d9aaa65c2bcd50095eaa",
+    "test/0035.chat_llm/model/training_corpus.tsv": "823e5722ab03926e10696e6cd9767007d01ddf3f2655bb9c71b038028ff92cc6",
+    "results/chat-gpu-training-20261014/distillation-16g-20261014/teacher-run-001/teacher-data-reviewed/teacher-train.tsv": "5048070694ce6f0fa318345093ef0ffbb6aee04a6355107a9b4a922ea238e5fd",
+    "results/chat-gpu-training-20261014/distillation-16g-20261014/teacher-run-001/teacher-data-reviewed/teacher-holdout.tsv": "7a31630ce3ec5a092b0f6a53845c10d46c0ac71349ee989f5ffd685cc43227d5",
+    "results/chat-gpu-training-20261014/distillation-16g-20261014/teacher-run-001/teacher-data-reviewed/teacher-data-report.json": "9393cefda4ccd7699ec3a6a782131085f8442a4e58aafe73478b6ec9b0618113"
+  },
+  "source_maps_equal": true,
+  "accepted_model_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "workers": [
+    {
+      "seed": 2047,
+      "initial_validation": {
+        "examples": 199,
+        "exact_complete_replies": 25,
+        "next_token_correct": 1812,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.5900357961654663,
+        "negative_log_likelihood": 1.3430882692337036,
+        "perplexity": 3.8308559705742162
+      },
+      "selected_validation": {
+        "examples": 199,
+        "exact_complete_replies": 25,
+        "next_token_correct": 1812,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.5900357961654663,
+        "negative_log_likelihood": 1.3430882692337036,
+        "perplexity": 3.8308559705742162
+      },
+      "final_current_validation": {
+        "examples": 199,
+        "exact_complete_replies": 13,
+        "next_token_correct": 1891,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.615760326385498,
+        "negative_log_likelihood": 1.2636476755142212,
+        "perplexity": 3.5383045633578933
+      },
+      "final_current_canonical": 5,
+      "maximum_validation_complete": 22,
+      "maximum_canonical_eligible_validation_complete": 22,
+      "actual_optimizer_seconds": 1800.0028043379843,
+      "optimizer_steps": 93351,
+      "selected_checkpoint_seconds": 0.0,
+      "wall_seconds": 1802.5272082290012,
+      "evaluation_seconds": 2.417362090998722,
+      "gpu_uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287",
+      "training_report_sha256": "b6524f6bf16b12f0efbdaee4743d473c96d59a1a8b0e6a0c238fd85cd3d5d982",
+      "selected_weights_sha256": "57f1b7040dd52517d578f79c1b278f5eb0b7e1b2aad075589ad5c0220af34fd4",
+      "latest_checkpoint_preserved_on_ssh": true
+    },
+    {
+      "seed": 2048,
+      "initial_validation": {
+        "examples": 199,
+        "exact_complete_replies": 25,
+        "next_token_correct": 1812,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.5900357961654663,
+        "negative_log_likelihood": 1.3430882692337036,
+        "perplexity": 3.8308559705742162
+      },
+      "selected_validation": {
+        "examples": 199,
+        "exact_complete_replies": 25,
+        "next_token_correct": 1812,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.5900357961654663,
+        "negative_log_likelihood": 1.3430882692337036,
+        "perplexity": 3.8308559705742162
+      },
+      "final_current_validation": {
+        "examples": 199,
+        "exact_complete_replies": 22,
+        "next_token_correct": 1994,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6492999196052551,
+        "negative_log_likelihood": 1.1998265981674194,
+        "perplexity": 3.3195412582898407
+      },
+      "final_current_canonical": 5,
+      "maximum_validation_complete": 23,
+      "maximum_canonical_eligible_validation_complete": 23,
+      "actual_optimizer_seconds": 1800.0016337568932,
+      "optimizer_steps": 92477,
+      "selected_checkpoint_seconds": 0.0,
+      "wall_seconds": 1802.559221688999,
+      "evaluation_seconds": 2.4481732970007215,
+      "gpu_uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c",
+      "training_report_sha256": "2805ce508b32a12b3f156bca16d9e51878ef66d9ed4e58c541fab9dd1add22bb",
+      "selected_weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "latest_checkpoint_preserved_on_ssh": true
+    }
+  ],
+  "cgroup_start": {
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f.scope",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory_peak": 4154114048,
+    "container_id": "b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f",
+    "shared_parent": {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+      "memory_max": 17179869184,
+      "memory_swap_max": 0,
+      "memory_events": "low 0\nhigh 0\nmax 4681\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory_peak": 17184137216
+    },
+    "framework": {
+      "torch": "2.10.0+cu128",
+      "cuda": "12.8",
+      "gpus": [
+        {
+          "index": 0,
+          "name": "Tesla V100-SXM2-16GB",
+          "uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287"
+        },
+        {
+          "index": 1,
+          "name": "Tesla V100-SXM2-16GB",
+          "uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c"
+        }
+      ]
+    }
+  },
+  "cgroup_end": {
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f.scope",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory_peak": 4154114048,
+    "container_id": "b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f",
+    "shared_parent": {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+      "memory_max": 17179869184,
+      "memory_swap_max": 0,
+      "memory_events": "low 0\nhigh 0\nmax 4681\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory_peak": 17184137216
+    }
+  },
+  "parent_events_delta": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "leaf_events_delta": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "heldout_metrics_opened": false,
+  "no_model_capability_gain_claim": true,
+  "selection_is_initial_checkpoint": true
+}

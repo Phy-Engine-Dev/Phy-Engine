@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-80a5bf5c34a5bc5c",
+  "object": "chat.completion",
+  "created": 1791949369,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"id\": 8,\n      \"reply\": \"you are welcome\"\n    },\n    {\n      \"id\": 9,\n      \"reply\": \"glad to help\"\n    },\n    {\n      \"id\": 10,\n      \"reply\": \"happy to assist\"\n    },\n    {\n      \"id\": 11,\n      \"reply\": \"anytime\"\n    },\n    {\n      \"id\": 12,\n      \"reply\": \"i cannot do that\"\n    },\n    {\n      \"id\": 13,\n      \"reply\": \"no\"\n    },\n    {\n      \"id\": 14,\n      \"reply\": \"sorry no\"\n    },\n    {\n      \"id\": 15,\n      \"reply\": \"i refuse\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 242,
+    "total_tokens": 450,
+    "completion_tokens": 208,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

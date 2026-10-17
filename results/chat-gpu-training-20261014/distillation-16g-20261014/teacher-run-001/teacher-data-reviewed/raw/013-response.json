@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-88101ac6e4a5b316",
+  "object": "chat.completion",
+  "created": 1791949323,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"what kind of thing is a cat\",\n      \"reply\": \"a cat is an animal\"\n    },\n    {\n      \"prompt\": \"tell me what a cat is\",\n      \"reply\": \"a cat is an animal\"\n    },\n    {\n      \"prompt\": \"how do you define a cat\",\n      \"reply\": \"a cat is an animal\"\n    },\n    {\n      \"prompt\": \"what is a cat really\",\n      \"reply\": \"a cat is an animal\"\n    },\n    {\n      \"prompt\": \"do you exist as a human\",\n      \"reply\": \"i am a small model\"\n    },\n    {\n      \"prompt\": \"are you a real person\",\n      \"reply\": \"i am a small model\"\n    },\n    {\n      \"prompt\": \"what are you made of\",\n      \"reply\": \"i am a small model\"\n    },\n    {\n      \"prompt\": \"is this a real human chat\",\n      \"reply\": \"i am a small model\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 209,
+    "total_tokens": 468,
+    "completion_tokens": 259,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

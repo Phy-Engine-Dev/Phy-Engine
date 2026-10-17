@@ -87,8 +87,7 @@ namespace phy_engine::model
             {
                 if(nq->node_information.dn.state != clip.q)
                 {
-                    nq->node_information.dn.state = clip.q;
-                    table.tables.insert(nq);
+                    table.deferred_states.push_back({nq, clip.q});
                 }
             }
             else
@@ -113,4 +112,3 @@ namespace phy_engine::model
 
     static_assert(::phy_engine::model::defines::can_generate_pin_view<JKFF>);
 }  // namespace phy_engine::model
-

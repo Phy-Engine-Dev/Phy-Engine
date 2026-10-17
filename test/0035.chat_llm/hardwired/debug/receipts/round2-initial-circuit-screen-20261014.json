@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "scope": "Initial circuits only. Final trained coefficients must be recounted and independently proven.",
+  "cgroup": "/sys/fs/cgroup/system.slice/docker-4dd58ad4560fde2ab9b539e4ef9cab1fac531654e99ad554aff1fce8ae0eae37.scope",
+  "functional_cpu_resource_limits": {
+    "memory.max": "68719476736",
+    "memory.swap.max": "0",
+    "memory.current": "5790556160",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "compiler_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+  "released_sources_unchanged": {
+    "test/0035.chat_llm/chat_lm.v": "654cdca72e4674e84ad9335d7ac9444a813110565b0f51a7a8ea4f0c87e40e9f",
+    "test/0035.chat_llm/model/weights.json": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+    "test/0035.chat_llm/model/weights.v": "e99367d85fd55a561c5e7f96171d85d756d9a560b8c6d355134577f7df95d27d"
+  },
+  "candidates": [
+    {
+      "name": "round2-initial-h16-int6-q5-minimum",
+      "core_sha256": "cbc2fb69a99c521ea5672e72b0928445f23180bfd842a8b69f817aa0f83535da",
+      "weights_sha256": "c7a2ddf3da51a2060b21267418edbcd4e84ce8289b310e27fb1ef2651c274d32",
+      "rom_sha256": "853f93e0bdead7b5229f20fb4872e379df9ae4a5fdfef1f8f63c31d6bffab02e",
+      "manual_elements": 9053,
+      "automatic_elements": 9055,
+      "within_10000": true,
+      "automatic_sav_sha256": "d35f450701c2951ab369ee3dcf0980cd7cc3f0ded359150e9bd7d84eee02021a",
+      "manual_sav_sha256": "2abd21b2cc559bddce59e438cffe4d421a72c32dfc2ecb6630d704622b03442b",
+      "export_receipt_sha256": "5bc6070e6c9e4475cdf473ff1e6c248717d8c50a9115b9cb694b57a89a4df374",
+      "static_output_cycles": 878,
+      "quality_scope": "Exact accepted-model circuit or exact initial integer rescale; no newly trained quality claim",
+      "global_rtl_passed": true,
+      "native_actual_sav_passed": true,
+      "native_phase_checks": 71157,
+      "native_defined_control_checks": 996184,
+      "native_physical_display_bit_checks": 2304,
+      "native_control_digest": 8973637956767029176,
+      "native_receipt_sha256": "8813b24946ccd9763b0fc205dab65af6cac02d582962cf7e1cec37c6b089b209"
+    },
+    {
+      "name": "round2-initial-h16-int6-q5-faster",
+      "core_sha256": "ea0c12c057db584e4ab3a2b5e367634a2a9259321496480c142491c0316b6644",
+      "weights_sha256": "c7a2ddf3da51a2060b21267418edbcd4e84ce8289b310e27fb1ef2651c274d32",
+      "rom_sha256": "853f93e0bdead7b5229f20fb4872e379df9ae4a5fdfef1f8f63c31d6bffab02e",
+      "manual_elements": 9249,
+      "automatic_elements": 9251,
+      "within_10000": true,
+      "automatic_sav_sha256": "d007cba87edb638e2980ad725be290289ddcc1cddc6993c3536a3c9aa76a55ec",
+      "manual_sav_sha256": "2294436e8cb473e602e4707d46d9f8f99e86a510246f04f03d70e488f2956cf8",
+      "export_receipt_sha256": "64e7524615d845fafbe179a88a2027e525b51a1af2ef023340893b5b85c96851",
+      "static_output_cycles": 850,
+      "quality_scope": "Exact accepted-model circuit or exact initial integer rescale; no newly trained quality claim",
+      "area_only": true
+    },
+    {
+      "name": "round2-initial-h16-int6-q5-factored-rom",
+      "core_sha256": "cbc2fb69a99c521ea5672e72b0928445f23180bfd842a8b69f817aa0f83535da",
+      "weights_sha256": "c7a2ddf3da51a2060b21267418edbcd4e84ce8289b310e27fb1ef2651c274d32",
+      "rom_sha256": "cbcb631b05a7bd57bba6d821b926fbd4d65ab91dbb1827d615e4efe4127a32d8",
+      "manual_elements": 8859,
+      "automatic_elements": 8861,
+      "within_10000": true,
+      "automatic_sav_sha256": "9157141196b26e0d6a03c64cd0ea695feccace07beb911158feb6b81a4a9c98e",
+      "manual_sav_sha256": "3e54fa2b6a03a2c22a9ce8a35d65d2cb152851b0c5ce291bf9114bad348a0964",
+      "export_receipt_sha256": "4c87a45776fc0ab5e3d91c8f2f2cb25c94e5eaba2c46e43da58bb7770ebdcf7a",
+      "static_output_cycles": 878,
+      "quality_scope": "Exact accepted-model circuit or exact initial integer rescale; no newly trained quality claim",
+      "global_rtl_passed": true,
+      "native_actual_sav_passed": true,
+      "native_phase_checks": 71157,
+      "native_defined_control_checks": 996184,
+      "native_physical_display_bit_checks": 2304,
+      "native_control_digest": 8973637956767029176,
+      "native_receipt_sha256": "f3f6391f1dd173ede5aec8cd440b6fd64685e8593279aff625bbbd3b748466b1",
+      "exhaustive_factored_rom_proof": {
+        "passed": true,
+        "all_known_addresses_checked": 2048,
+        "all_ternary_unknown_addresses_checked": 175099,
+        "z_checks": 22530,
+        "unreachable_control_words_zero": 34,
+        "padding_words_zero": 434,
+        "sources_sha256": {
+          "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/round2-initial-h16-int6-q5-factored-rom-v2/original-weights.v": "853f93e0bdead7b5229f20fb4872e379df9ae4a5fdfef1f8f63c31d6bffab02e",
+          "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/round2-initial-h16-int6-q5-factored-rom-v2/test/0035.chat_llm/model/weights.v": "cbcb631b05a7bd57bba6d821b926fbd4d65ab91dbb1827d615e4efe4127a32d8",
+          "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/round2-initial-h16-int6-q5-factored-rom-v2/test/0035.chat_llm/model/weights.json": "c7a2ddf3da51a2060b21267418edbcd4e84ce8289b310e27fb1ef2651c274d32",
+          "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/test/0035.chat_llm/hardwired/debug/verify_factored_weight_rom.py": "c8fed05bb367e2c3264d28debe323d5cc08f2b05a69b1601e914174a839052f5"
+        },
+        "rtl_log_sha256": "203def1d9d4a3171c90f45031fac38cfcbb25f5837f8eb88de58d9b0ecde3a0e",
+        "seconds": 41.977
+      }
+    },
+    {
+      "name": "round2-accepted-h16-int5-q4-factored-rom",
+      "core_sha256": "654cdca72e4674e84ad9335d7ac9444a813110565b0f51a7a8ea4f0c87e40e9f",
+      "weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+      "rom_sha256": "af6b657487ba36c4a7a1047088dbb575bc7e2951a0296a8c3aa3ba9e6470424f",
+      "manual_elements": 8856,
+      "automatic_elements": 8858,
+      "within_10000": true,
+      "automatic_sav_sha256": "0a6e45ce40ff3da8c27174bc889d9b66e3a61617d824923b06c754ae61cc4fa7",
+      "manual_sav_sha256": "8314335cbc90ea0fc2f8cb64c548db89e1e9cdad42c6b5733e24900cc105e571",
+      "export_receipt_sha256": "558aa30d71bcced8f0b6ee87b664a9f6ebe4f820ec5ee23b55b485d4d7d54d45",
+      "static_output_cycles": 878,
+      "quality_scope": "Exact accepted-model circuit or exact initial integer rescale; no newly trained quality claim",
+      "global_rtl_passed": true,
+      "native_actual_sav_passed": true,
+      "native_phase_checks": 71157,
+      "native_defined_control_checks": 996184,
+      "native_physical_display_bit_checks": 2304,
+      "native_control_digest": 8973637956767029176,
+      "native_receipt_sha256": "d610de46457f27aec369f768de1dacc77c62fef914295756a37653ea10e87708",
+      "exhaustive_factored_rom_proof": {
+        "passed": true,
+        "all_known_addresses_checked": 2048,
+        "all_ternary_unknown_addresses_checked": 175099,
+        "z_checks": 22530,
+        "unreachable_control_words_zero": 34,
+        "padding_words_zero": 434,
+        "sources_sha256": {
+          "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/round2-accepted-h16-int5-q4-factored-rom/test/0035.chat_llm/model/original-weights.v": "e99367d85fd55a561c5e7f96171d85d756d9a560b8c6d355134577f7df95d27d",
+          "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/round2-accepted-h16-int5-q4-factored-rom/test/0035.chat_llm/model/weights.v": "af6b657487ba36c4a7a1047088dbb575bc7e2951a0296a8c3aa3ba9e6470424f",
+          "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/round2-accepted-h16-int5-q4-factored-rom/test/0035.chat_llm/model/weights.json": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+          "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/test/0035.chat_llm/hardwired/debug/verify_factored_weight_rom.py": "c8fed05bb367e2c3264d28debe323d5cc08f2b05a69b1601e914174a839052f5"
+        },
+        "rtl_log_sha256": "e1f28e08633c1f705002dbec8f338951a668629b86e4e9d344a8a62731d2ce57",
+        "seconds": 51.061
+      }
+    }
+  ],
+  "factored_q5_v2_note": "Restored exact JSON; compiled SAV v1 HDL is byte-identical to v2 and independently hash-checked. Isolated sidecar-collision failure is retained separately.",
+  "new_training_or_teacher_launched_by_this_work": false
+}

@@ -1,0 +1,19 @@
+{
+  "model": "qwen38-27b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You provide concise accurate answers for offline student model training."
+    },
+    {
+      "role": "user",
+      "content": "Answer these chat questions naturally and helpfully. Each answer must be a very short phrase of at most thirty two characters, using only lowercase English letters and spaces. Do not introduce a model brand or an explanation. No digits or punctuation inside answers. Return one JSON object with a samples array; each item contains the exact integer id and a reply string. Answer the question itself. Do not copy its wording. Questions: [{\"id\": 80, \"question\": \"i am so sleepy right now\"}, {\"id\": 81, \"question\": \"my body feels heavy and tired\"}, {\"id\": 82, \"question\": \"i need to stop working\"}, {\"id\": 83, \"question\": \"what do you say to a new buddy\"}, {\"id\": 84, \"question\": \"how do you greet a mate\"}, {\"id\": 85, \"question\": \"what is a casual way to say hi\"}, {\"id\": 86, \"question\": \"how do you address a pal\"}, {\"id\": 87, \"question\": \"what do you think of reading novels\"}]"
+    }
+  ],
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "max_tokens": 1024,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

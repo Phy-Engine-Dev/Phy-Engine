@@ -27,6 +27,36 @@ namespace phy_engine::model
 
     static_assert(::phy_engine::model::model<DFF_ARSTN>);
 
+    // Export configuration/state accessors; the edge/reset update logic is unchanged.
+    inline constexpr bool set_attribute_define(::phy_engine::model::model_reserve_type_t<DFF_ARSTN>, DFF_ARSTN& clip,
+                                               ::std::size_t index, ::phy_engine::model::variant value) noexcept
+    {
+        if(index<2)
+        {
+            if(value.type!=::phy_engine::model::variant_type::digital) { return false; }
+            (index==0 ? clip.reset_value : clip.q)=value.digital; return true;
+        }
+        if(index==2 || index==3)
+        {
+            if(value.type!=::phy_engine::model::variant_type::d) { return false; }
+            (index==2 ? clip.Ll : clip.Hl)=value.d; return true;
+        }
+        return false;
+    }
+    inline constexpr ::phy_engine::model::variant get_attribute_define(::phy_engine::model::model_reserve_type_t<DFF_ARSTN>,
+                                                                     DFF_ARSTN const& clip, ::std::size_t index) noexcept
+    {
+        if(index==0) { return {.digital=clip.reset_value,.type=::phy_engine::model::variant_type::digital}; }
+        if(index==1) { return {.digital=clip.q,.type=::phy_engine::model::variant_type::digital}; }
+        if(index==2) { return {.d=clip.Ll,.type=::phy_engine::model::variant_type::d}; }
+        if(index==3) { return {.d=clip.Hl,.type=::phy_engine::model::variant_type::d}; }
+        return {};
+    }
+    inline constexpr ::fast_io::u8string_view get_attribute_name_define(::phy_engine::model::model_reserve_type_t<DFF_ARSTN>, ::std::size_t index) noexcept
+    {
+        switch(index) { case 0: return u8"reset_value"; case 1: return u8"q"; case 2: return u8"Ll"; case 3: return u8"Hl"; default: return {}; }
+    }
+
     inline constexpr ::phy_engine::digital::need_operate_analog_node_t
         update_digital_clk_define(::phy_engine::model::model_reserve_type_t<DFF_ARSTN>,
                                   DFF_ARSTN& clip,
@@ -82,8 +112,7 @@ namespace phy_engine::model
             {
                 if(nq->node_information.dn.state != clip.q)
                 {
-                    nq->node_information.dn.state = clip.q;
-                    table.tables.insert(nq);
+                    table.deferred_states.push_back({nq, clip.q});
                 }
             }
             else
@@ -108,4 +137,3 @@ namespace phy_engine::model
 
     static_assert(::phy_engine::model::defines::can_generate_pin_view<DFF_ARSTN>);
 }  // namespace phy_engine::model
-

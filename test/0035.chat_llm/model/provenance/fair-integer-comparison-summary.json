@@ -1,0 +1,62 @@
+{
+  "validation": {
+    "baseline": {
+      "next_token_correct": 1590,
+      "next_token_total": 3071,
+      "next_token_accuracy": 0.5177466623249756,
+      "mean_negative_log_likelihood": 2.6226656346748185,
+      "perplexity": 13.772386849875435,
+      "exact_complete_replies": 0,
+      "examples": 199
+    },
+    "candidate": {
+      "next_token_correct": 1812,
+      "next_token_total": 3071,
+      "next_token_accuracy": 0.5900358189514816,
+      "mean_negative_log_likelihood": 1.3430883617163438,
+      "perplexity": 3.830856324861907,
+      "exact_complete_replies": 25,
+      "examples": 199
+    }
+  },
+  "test": {
+    "baseline": {
+      "next_token_correct": 1883,
+      "next_token_total": 3514,
+      "next_token_accuracy": 0.5358565737051793,
+      "mean_negative_log_likelihood": 2.617069739407303,
+      "perplexity": 13.695533248381915,
+      "exact_complete_replies": 2,
+      "examples": 234
+    },
+    "candidate": {
+      "next_token_correct": 1957,
+      "next_token_total": 3514,
+      "next_token_accuracy": 0.5569151963574275,
+      "mean_negative_log_likelihood": 1.4122588562046359,
+      "perplexity": 4.105218035887755,
+      "exact_complete_replies": 18,
+      "examples": 234
+    }
+  },
+  "legacy_holdout": {
+    "baseline": {
+      "next_token_correct": 47,
+      "next_token_total": 78,
+      "next_token_accuracy": 0.6025641025641025,
+      "mean_negative_log_likelihood": 2.1826224769049283,
+      "perplexity": 8.869535938914922,
+      "exact_complete_replies": 1,
+      "examples": 5
+    },
+    "candidate": {
+      "next_token_correct": 60,
+      "next_token_total": 78,
+      "next_token_accuracy": 0.7692307692307693,
+      "mean_negative_log_likelihood": 1.11024429321193,
+      "perplexity": 3.0350997581453734,
+      "exact_complete_replies": 3,
+      "examples": 5
+    }
+  }
+}

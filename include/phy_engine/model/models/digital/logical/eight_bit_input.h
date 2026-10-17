@@ -26,6 +26,7 @@ namespace phy_engine::model
 
         // private
         ::std::uint8_t last_value{0xFF};
+        bool initialized{};
     };
 
     static_assert(::phy_engine::model::model<EIGHT_BIT_INPUT>);
@@ -88,7 +89,8 @@ namespace phy_engine::model
                                                                                                  double /*tr_duration*/,
                                                                                                  ::phy_engine::model::digital_update_method_t /*method*/) noexcept
     {
-        bool const changed = (clip.last_value != clip.value);
+        // Every byte value, including 0xFF, must drive its pins on the first update.
+        bool const changed = !clip.initialized || (clip.last_value != clip.value);
         ::phy_engine::digital::need_operate_analog_node_t analog_drive{};
 
         for(int pin = 0; pin < 8; ++pin)
@@ -115,6 +117,7 @@ namespace phy_engine::model
         }
 
         clip.last_value = clip.value;
+        clip.initialized = true;
         return analog_drive;
     }
 

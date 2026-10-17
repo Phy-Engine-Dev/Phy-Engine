@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "accounting": "Actual synchronized optimizer-loop work; validation, setup, phase-transfer gaps and later report processing are excluded. Interrupted stages credit only their last recorded lower-bound time; unrecorded trailing work is not counted.",
+  "requested_30min_actual_optimizer_seconds": 1800.0361214249951,
+  "additional_quality_repair_actual_optimizer_seconds": 600.0088169459891,
+  "selected_lineage_total_actual_optimizer_seconds": 2400.0449383709843,
+  "phases": [
+    {
+      "name": "initial_h24_int3",
+      "credited_actual_optimizer_seconds": 870.1353372509683,
+      "optimizer_steps_lower_bound": 56347,
+      "start": {
+        "start_utc": "2026-10-13T11:45:09.527897+00:00",
+        "requested_actual_training_seconds": 1800.0,
+        "gpu": "Tesla V100-SXM2-16GB",
+        "gpu_uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c",
+        "torch_version": "2.9.1+cu128",
+        "cuda_version": "12.8",
+        "hidden": 24,
+        "weight_bits": 3,
+        "weight_fraction_bits": 2
+      },
+      "end_transfer_utc": "2026-10-13T12:00:00.577508+00:00",
+      "source_weights_sha256": "f06930d316b8d808fd4e67c5a3a68805c1790b4df2ba67551136a50bbd66d837",
+      "script_sha256": "dd88ab5500f2b79ef2c12fa376c40307ba6f43f56567f6aa44f1b31c47ef0412"
+    },
+    {
+      "name": "pruned_h16_conditional_int4",
+      "credited_actual_optimizer_seconds": 510.3092015100028,
+      "optimizer_steps_lower_bound": 13661,
+      "start": {
+        "start_utc": "2026-10-13T12:00:17.311374+00:00",
+        "requested_actual_training_seconds": 929.8646627490317,
+        "gpu": "Tesla V100-SXM2-16GB",
+        "gpu_uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c",
+        "torch_version": "2.9.1+cu128",
+        "cuda_version": "12.8",
+        "hidden": 16,
+        "weight_bits": 4,
+        "weight_fraction_bits": 3
+      },
+      "end_transfer_utc": "2026-10-13T12:09:07.859953+00:00",
+      "source_weights_sha256": "31ba9b60eadb599ac6425da531a1d29fcc2f4a112cb735153d15bb542fd7c0ae",
+      "script_sha256": "0605d77dd020345bb5ddcb6c7a97e4c6aee05e0c00beecc197adb9e441ef4bb7"
+    },
+    {
+      "name": "h16_conditional_int5_precision_repair",
+      "credited_actual_optimizer_seconds": 419.5915826640239,
+      "optimizer_steps": 11460,
+      "start_utc": "2026-10-13T12:09:26.089447+00:00",
+      "end_utc": "2026-10-13T12:16:26.204647+00:00",
+      "script_sha256": "7c23ac5035b475e0a145e4b508ceb6c09beb76496606b5d71dee3422f54292fb"
+    },
+    {
+      "name": "additional_independent_wctx_quality_repair",
+      "credited_actual_optimizer_seconds": 600.0088169459891,
+      "optimizer_steps": 54665,
+      "start_utc": "2026-10-13T12:23:26.992204+00:00",
+      "end_utc": "2026-10-13T12:33:28.152160+00:00",
+      "script_sha256": "4efdc441dcddf5c1d1674b5356e21b3f6b8edf8e546133eb91abcdd91aa61e50"
+    }
+  ],
+  "independent_gpu0_full_run_actual_optimizer_seconds": 1800.0036471449725,
+  "initial_gpu_count": 2,
+  "devices_only_v100": true,
+  "final_model_weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "training_only_auxiliary_head_exported": false
+}

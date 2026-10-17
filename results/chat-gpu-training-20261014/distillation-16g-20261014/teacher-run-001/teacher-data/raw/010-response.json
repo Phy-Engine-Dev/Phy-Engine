@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-a3afe3c80a52c64e",
+  "object": "chat.completion",
+  "created": 1791949287,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"i need something to eat\",\n      \"reply\": \"you can have some food\"\n    },\n    {\n      \"prompt\": \"my stomach is empty\",\n      \"reply\": \"you can have some food\"\n    },\n    {\n      \"prompt\": \"i am so hungry right now\",\n      \"reply\": \"you can have some food\"\n    },\n    {\n      \"prompt\": \"i could really use a meal\",\n      \"reply\": \"you can have some food\"\n    },\n    {\n      \"prompt\": \"i am feeling very down\",\n      \"reply\": \"i hope you feel better\"\n    },\n    {\n      \"prompt\": \"i am feeling quite sad\",\n      \"reply\": \"i hope you feel better\"\n    },\n    {\n      \"prompt\": \"i am feeling very blue\",\n      \"reply\": \"i hope you feel better\"\n    },\n    {\n      \"prompt\": \"i am feeling pretty unhappy\",\n      \"reply\": \"i hope you feel better\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 210,
+    "total_tokens": 464,
+    "completion_tokens": 254,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

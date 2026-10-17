@@ -1,0 +1,133 @@
+{
+  "passed": true,
+  "created_utc": "2026-10-14T09:14:55.321353+00:00",
+  "hidden": 4,
+  "learned_weight_bits": 3,
+  "weight_fraction_bits": 2,
+  "hidden_bits": 7,
+  "hidden_fraction_bits": 6,
+  "coefficient_count": 330,
+  "framework": "2.10.0+cu128",
+  "cuda": "12.8",
+  "gpu_uuid": "GPU-d9f81762-6dcc-0537-8ee0-06c789fb7287",
+  "seed": 2037,
+  "actual_optimizer_seconds": 300.0047456699722,
+  "optimizer_steps": 28827,
+  "wall_seconds": 300.56858534599996,
+  "evaluation_seconds": 0.539395649002472,
+  "selected": {
+    "choice_frozen_before_heldout": true,
+    "frozen_utc": "2026-10-14T09:09:00.983968+00:00",
+    "weights_sha256": "87133a11b6e5292996ac94d78eaf04d68c349965acaf28c10771fffa4809a96b",
+    "selected_checkpoint_optimizer_seconds": 280.04605620398615,
+    "canonical_complete": 1,
+    "validation_complete": 12,
+    "validation_negative_log_likelihood": 2.309394359588623,
+    "selection_rule": "Canonical TRAIN complete replies, then fixed 199 validation complete replies, then validation NLL. No heldout input selects a checkpoint."
+  },
+  "weights_sha256": "87133a11b6e5292996ac94d78eaf04d68c349965acaf28c10771fffa4809a96b",
+  "initial_weights_sha256": "1201533633f81cbad91575116bcde21509843bc4c7e704d08ed5e3b5b6c7c0cf",
+  "trainer_sha256": "4ff179c27c5798fe3ab465a222e2d76489450f9f33c15336a3494dfa044898f4",
+  "reference_sha256": "712ecda66b0beeadb88f0f9dfcfe242238069ede8ff2ddba80af5112c47f1647",
+  "full_training_report_sha256": "c6f185d87a038a8eabba6955d57362510c7438c8593d4a4f55bf1d5c57c9f968",
+  "full_evaluation_report_sha256": "d4a3e56e594c7933e0b83e74fdd828d67dfb7db5dbe55312c31e16f26f172100",
+  "selection_sha256": "cbf09a5543439ac011026aa93c1ac500a22d7e2b3c5c7be43277717ba0bf6b08",
+  "source_and_data_hashes": {
+    "/workspace/test/0037.chat_ultratiny/train.py": "4ff179c27c5798fe3ab465a222e2d76489450f9f33c15336a3494dfa044898f4",
+    "/workspace/test/0037.chat_ultratiny/reference.py": "712ecda66b0beeadb88f0f9dfcfe242238069ede8ff2ddba80af5112c47f1647",
+    "/workspace/test/0035.chat_llm/train_model_torch.py": "dd88ab5500f2b79ef2c12fa376c40307ba6f43f56567f6aa44f1b31c47ef0412",
+    "/workspace/test/0035.chat_llm/finetune_context_torch.py": "4efdc441dcddf5c1d1674b5356e21b3f6b8edf8e546133eb91abcdd91aa61e50",
+    "/workspace/test/0035.chat_llm/hardwired/distillation/resource_guard.py": "bfee54c2861089bd7e0dd1ca1201c3058e6d2ac18f8caf5e701d26cb6aff75e3",
+    "/workspace/test/0035.chat_llm/model/corpus.tsv": "1b856cd3a69cf2c7ef22bd1f50488a4e66a92b6004a2d9aaa65c2bcd50095eaa",
+    "/workspace/test/0037.chat_ultratiny/model/initial-weights.json": "1201533633f81cbad91575116bcde21509843bc4c7e704d08ed5e3b5b6c7c0cf"
+  },
+  "memory_limit_bytes": 17179869184,
+  "memory_swap_max": 0,
+  "actual_final_swap_current": 0,
+  "all_recorded_memory_events_zero": true,
+  "original_splits": {
+    "train": 1583,
+    "validation": 199,
+    "test": 234,
+    "legacy_holdout": 5
+  },
+  "teacher_training_rows": 0,
+  "quality_scope": "tiny corpus demonstration; not a general chat model",
+  "teacher_forced_scope": "30 logits, including SEP/BOS",
+  "greedy_scope": "28 legal tokens, natural EOS required",
+  "reports": {
+    "train": {
+      "examples": 1583,
+      "exact_complete_replies": 91,
+      "next_token_correct": 6955,
+      "next_token_total": 23522,
+      "next_token_accuracy": 0.2956806421279907,
+      "negative_log_likelihood": 2.3410072326660156,
+      "perplexity": 10.391698151053756
+    },
+    "validation": {
+      "examples": 199,
+      "exact_complete_replies": 12,
+      "next_token_correct": 929,
+      "next_token_total": 3071,
+      "next_token_accuracy": 0.30250734090805054,
+      "negative_log_likelihood": 2.309394359588623,
+      "perplexity": 10.068325023599222
+    },
+    "test": {
+      "examples": 234,
+      "exact_complete_replies": 12,
+      "next_token_correct": 1048,
+      "next_token_total": 3514,
+      "next_token_accuracy": 0.29823562502861023,
+      "negative_log_likelihood": 2.3406455516815186,
+      "perplexity": 10.387940351039255
+    },
+    "legacy_holdout": {
+      "examples": 5,
+      "exact_complete_replies": 0,
+      "next_token_correct": 31,
+      "next_token_total": 78,
+      "next_token_accuracy": 0.39743590354919434,
+      "negative_log_likelihood": 2.182222366333008,
+      "perplexity": 8.865987853678275
+    }
+  },
+  "canonical_complete": 1,
+  "canonical_outputs": [
+    {
+      "prompt": "bye",
+      "expected": "goodbye",
+      "text": "hello",
+      "terminated": true
+    },
+    {
+      "prompt": "hello",
+      "expected": "hello friend",
+      "text": "hello",
+      "terminated": true
+    },
+    {
+      "prompt": "hi",
+      "expected": "hello",
+      "text": "hello",
+      "terminated": true
+    },
+    {
+      "prompt": "how are you",
+      "expected": "i am fine",
+      "text": "ano",
+      "terminated": true
+    },
+    {
+      "prompt": "thanks",
+      "expected": "you are welcome",
+      "text": "hello",
+      "terminated": true
+    }
+  ],
+  "natural_termination_used_for_quality": true,
+  "forced_hardware_eos_is_not_quality_success": true,
+  "local_functional_tests_run": false,
+  "old0035_modified": false
+}

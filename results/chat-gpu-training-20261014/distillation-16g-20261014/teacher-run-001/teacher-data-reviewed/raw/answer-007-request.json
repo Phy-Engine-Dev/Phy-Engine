@@ -1,0 +1,19 @@
+{
+  "model": "qwen38-27b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You provide concise accurate answers for offline student model training."
+    },
+    {
+      "role": "user",
+      "content": "Answer these chat questions naturally and helpfully. Each answer must be a very short phrase of at most thirty two characters, using only lowercase English letters and spaces. Do not introduce a model brand or an explanation. No digits or punctuation inside answers. Return one JSON object with a samples array; each item contains the exact integer id and a reply string. Answer the question itself. Do not copy its wording. Questions: [{\"id\": 56, \"question\": \"are games worth playing\"}, {\"id\": 57, \"question\": \"i am leaving now\"}, {\"id\": 58, \"question\": \"time to go\"}, {\"id\": 59, \"question\": \"i have to leave\"}, {\"id\": 60, \"question\": \"what should i call you\"}, {\"id\": 61, \"question\": \"describe yourself\"}, {\"id\": 62, \"question\": \"are you a bot\"}, {\"id\": 63, \"question\": \"how do you feel today\"}]"
+    }
+  ],
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "max_tokens": 1024,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

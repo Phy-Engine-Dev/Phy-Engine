@@ -1,0 +1,19 @@
+{
+  "model": "qwen38-27b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You provide concise accurate answers for offline student model training."
+    },
+    {
+      "role": "user",
+      "content": "Answer these chat questions naturally and helpfully. Each answer must be a very short phrase of at most thirty two characters, using only lowercase English letters and spaces. Do not introduce a model brand or an explanation. No digits or punctuation inside answers. Return one JSON object with a samples array; each item contains the exact integer id and a reply string. Answer the question itself. Do not copy its wording. Questions: [{\"id\": 72, \"question\": \"i am so hungry right now\"}, {\"id\": 73, \"question\": \"i could really use a meal\"}, {\"id\": 74, \"question\": \"i am feeling very down\"}, {\"id\": 75, \"question\": \"i am feeling quite sad\"}, {\"id\": 76, \"question\": \"i am feeling very blue\"}, {\"id\": 77, \"question\": \"i am feeling pretty unhappy\"}, {\"id\": 78, \"question\": \"what kind of star is the sun\"}, {\"id\": 79, \"question\": \"does the sun count as a star\"}]"
+    }
+  ],
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "max_tokens": 1024,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

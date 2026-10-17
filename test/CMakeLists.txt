@@ -37,6 +37,17 @@ endif()
 
 foreach(a_test IN LISTS test_srcs)
     get_filename_component(filename ${a_test} NAME_WE)
+    # This optional frontend check is linked by the src/ embedded-Yosys build.
+    if(filename STREQUAL "embedded_yosys_bridge" OR filename STREQUAL "yosys_netlist_enabled_ff" OR
+       filename STREQUAL "pl_export_roundtrip" OR filename STREQUAL "mapped_cpu_sim" OR
+       filename STREQUAL "physicslab_extract" OR filename STREQUAL "saved_cpu_trace" OR
+       filename STREQUAL "async_reset_roundtrip" OR filename STREQUAL "native_async_export" OR
+       filename STREQUAL "digital_event_budget" OR filename STREQUAL "subtractor_physical" OR
+       filename STREQUAL "saved_tetris16_sim" OR filename STREQUAL "saved_chat_sim" OR
+       filename STREQUAL "clock_bridge" OR filename STREQUAL "tetris16_clock_bridge" OR
+       filename STREQUAL "diagnose_saved_events" OR filename STREQUAL "zero_width_share")
+        continue()
+    endif()
     get_filename_component(absdir ${a_test} DIRECTORY)
     get_filename_component(dir_name ${absdir} NAME)
     set(output_dir "${CMAKE_BINARY_DIR}/${dir_name}")

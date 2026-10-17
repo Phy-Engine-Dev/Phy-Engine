@@ -11,8 +11,10 @@
 #include <mutex>
 #include <random>
 #include <optional>
+#include <set>
 #include <tuple>
 #include <unordered_map>
+#include <unordered_set>
 #include <utility>
 #include <vector>
 
@@ -64,6 +66,7 @@
 #include "../../model/models/digital/logical/yes.h"
 
 #include "digital.h"
+#include "pe_synth_observability.h"
 
 namespace phy_engine::verilog::digital
 {
@@ -1715,8 +1718,8 @@ namespace phy_engine::verilog::digital
             if(model_name == u8"MUL2") { return pin_idx >= 4; }
             if(model_name == u8"DFF") { return pin_idx == 2; }
             if(model_name == u8"DFF_ARSTN") { return pin_idx == 3; }
-            if(model_name == u8"D_LATCH") { return pin_idx == 2; }
-            if(model_name == u8"TICK_DELAY") { return pin_idx == 2; }
+            if(model_name == u8"DLATCH") { return pin_idx == 2; }
+            if(model_name == u8"TICK_DELAY") { return pin_idx == 1; }
             if(model_name == u8"TRI") { return pin_idx == 2; }
             if(model_name == u8"RESOLVE2") { return pin_idx == 2; }
             return false;
@@ -1727,9 +1730,19 @@ namespace phy_engine::verilog::digital
         {
             ::std::unordered_map<::phy_engine::model::pin const*, bool> pin_out{};
             pin_out.reserve(1 << 16);
+            ::std::unordered_map<::phy_engine::model::pin const*, ::phy_engine::model::model_base*> pin_model{};
+            pin_model.reserve(1 << 16);
+            ::std::unordered_set<::phy_engine::model::model_base*> known_drivers{};
+            ::std::unordered_set<::phy_engine::model::node_t*> sequential_inputs{};
+            ::std::vector<::phy_engine::model::node_t*> pending_sequential_nodes{};
+            auto const is_stateful = [](::fast_io::u8string_view name) noexcept
+            {
+                return name == u8"DFF" || name == u8"DFF_ARSTN" || name == u8"DLATCH" || name == u8"TICK_DELAY";
+            };
 
             auto const is_protected = [&](::phy_engine::model::node_t* n) noexcept -> bool
             {
+                if(sequential_inputs.contains(n)) { return true; }
                 for(auto* p: protected_nodes)
                 {
                     if(p == n) { return true; }
@@ -1745,7 +1758,50 @@ namespace phy_engine::verilog::digital
                     if(m->type != ::phy_engine::model::model_type::normal || m->ptr == nullptr) { continue; }
                     auto const name = model_name_u8(*m);
                     auto pv = m->ptr->generate_pin_view();
-                    for(std::size_t i{}; i < pv.size; ++i) { pin_out.emplace(__builtin_addressof(pv.pins[i]), is_output_pin(name, i, pv.size)); }
+                    bool const stateful = is_stateful(name);
+                    for(std::size_t i{}; i < pv.size; ++i)
+                    {
+                        bool const output = is_output_pin(name, i, pv.size);
+                        pin_out.emplace(__builtin_addressof(pv.pins[i]), output);
+                        pin_model.emplace(__builtin_addressof(pv.pins[i]), m);
+                        if(output) { known_drivers.insert(m); }
+                        if(stateful && !output && pv.pins[i].nodes != nullptr && sequential_inputs.insert(pv.pins[i].nodes).second)
+                        {
+                            pending_sequential_nodes.push_back(pv.pins[i].nodes);
+                        }
+                    }
+                }
+            }
+
+            // PE stateful cells sample immediately while their clock/control node visits its consumers.
+            // Buffers inside their data/control cones are sampling barriers, even when a mux lies between
+            // a buffer and a flip-flop. Preserve those barriers to keep same-clock reads on the old state.
+            // Combinational cones unrelated to stateful inputs may still be aliased normally.
+            for(::std::size_t next{}; next < pending_sequential_nodes.size(); ++next)
+            {
+                auto* n = pending_sequential_nodes[next];
+                for(auto const* pin: n->pins)
+                {
+                    auto const owner = pin_model.find(pin);
+                    if(owner == pin_model.end()) { continue; }
+                    auto* m = owner->second;
+                    auto const name = model_name_u8(*m);
+                    bool const known = known_drivers.contains(m) || name == u8"OUTPUT";
+                    auto const out = pin_out.find(pin);
+                    if(known && (out == pin_out.end() || !out->second)) { continue; }
+                    if(is_stateful(name)) { continue; }  // Stored Q is a source, not another combinational stage.
+                    auto const pv = m->ptr->generate_pin_view();
+                    for(::std::size_t i{}; i < pv.size; ++i)
+                    {
+                        auto const input_pin = pin_out.find(__builtin_addressof(pv.pins[i]));
+                        if(known && input_pin != pin_out.end() && input_pin->second) { continue; }
+                        auto* input_node = pv.pins[i].nodes;
+                        // Unknown layouts are conservative: any connected pin may affect a sampled value.
+                        if(input_node != nullptr && sequential_inputs.insert(input_node).second)
+                        {
+                            pending_sequential_nodes.push_back(input_node);
+                        }
+                    }
                 }
             }
 
@@ -5874,6 +5930,7 @@ namespace phy_engine::verilog::digital
         [[nodiscard]] inline bool optimize_strash_in_pe_netlist(::phy_engine::netlist::netlist& nl,
                                                                 ::std::vector<::phy_engine::model::node_t*> const& protected_nodes) noexcept
         {
+            // Like cell merging, key exact model types and inputs, including four-state predicates.
             enum class kind : std::uint8_t
             {
                 not_gate,
@@ -5885,6 +5942,8 @@ namespace phy_engine::verilog::digital
                 nor_gate,
                 imp_gate,
                 nimp_gate,
+                case_eq_gate,
+                is_unknown_gate,
             };
 
             struct gate
@@ -5933,7 +5992,8 @@ namespace phy_engine::verilog::digital
             auto canon_key = [](kind k, ::phy_engine::model::node_t* a, ::phy_engine::model::node_t* b) noexcept -> key
             {
                 auto const commutative =
-                    (k == kind::and_gate || k == kind::or_gate || k == kind::xor_gate || k == kind::xnor_gate || k == kind::nand_gate || k == kind::nor_gate);
+                    (k == kind::and_gate || k == kind::or_gate || k == kind::xor_gate || k == kind::xnor_gate || k == kind::nand_gate || k == kind::nor_gate ||
+                     k == kind::case_eq_gate);
                 if(commutative && reinterpret_cast<std::uintptr_t>(a) > reinterpret_cast<std::uintptr_t>(b)) { ::std::swap(a, b); }
                 return key{k, a, b};
             };
@@ -5947,10 +6007,10 @@ namespace phy_engine::verilog::digital
                 gate g{};
                 g.pos = pos;
 
-                if(name == u8"NOT")
+                if(name == u8"NOT" || name == u8"IS_UNKNOWN")
                 {
                     if(pv.size != 2) { return ::std::nullopt; }
-                    g.k = kind::not_gate;
+                    g.k = name == u8"NOT" ? kind::not_gate : kind::is_unknown_gate;
                     g.in0 = pv.pins[0].nodes;
                     g.out = pv.pins[1].nodes;
                     g.out_pin = __builtin_addressof(pv.pins[1]);
@@ -5958,7 +6018,7 @@ namespace phy_engine::verilog::digital
                 }
 
                 if(name == u8"AND" || name == u8"OR" || name == u8"XOR" || name == u8"XNOR" || name == u8"NAND" || name == u8"NOR" || name == u8"IMP" ||
-                   name == u8"NIMP")
+                   name == u8"NIMP" || name == u8"CASE_EQ")
                 {
                     if(pv.size != 3) { return ::std::nullopt; }
                     g.in0 = pv.pins[0].nodes;
@@ -5972,6 +6032,7 @@ namespace phy_engine::verilog::digital
                     else if(name == u8"NAND") { g.k = kind::nand_gate; }
                     else if(name == u8"NOR") { g.k = kind::nor_gate; }
                     else if(name == u8"IMP") { g.k = kind::imp_gate; }
+                    else if(name == u8"CASE_EQ") { g.k = kind::case_eq_gate; }
                     else
                     {
                         g.k = kind::nimp_gate;
@@ -6020,7 +6081,7 @@ namespace phy_engine::verilog::digital
                     if(!og || og->out == nullptr || og->out_pin == nullptr) { continue; }
 
                     key k{};
-                    if(og->k == kind::not_gate)
+                    if(og->k == kind::not_gate || og->k == kind::is_unknown_gate)
                     {
                         if(og->in0 == nullptr) { continue; }
                         k = key{og->k, og->in0, nullptr};
@@ -10111,54 +10172,7 @@ namespace phy_engine::verilog::digital
         [[nodiscard]] inline bool optimize_dce_in_pe_netlist(::phy_engine::netlist::netlist& nl,
                                                              ::std::vector<::phy_engine::model::node_t*> const& protected_nodes) noexcept
         {
-            ::std::unordered_map<::phy_engine::model::node_t*, bool> protected_map{};
-            protected_map.reserve(protected_nodes.size() * 2u + 1u);
-            for(auto* n: protected_nodes) { protected_map.emplace(n, true); }
-            auto const is_protected = [&](::phy_engine::model::node_t* n) noexcept -> bool { return protected_map.contains(n); };
-
-            auto const fan = build_gate_opt_fanout(nl);
-
-            bool changed{};
-            for(std::size_t chunk_pos{}; chunk_pos < nl.models.size(); ++chunk_pos)
-            {
-                auto& blk = nl.models.index_unchecked(chunk_pos);
-                for(std::size_t vec_pos{}; blk.begin + vec_pos < blk.curr; ++vec_pos)
-                {
-                    auto const& mb = blk.begin[vec_pos];
-                    if(mb.type != ::phy_engine::model::model_type::normal || mb.ptr == nullptr) { continue; }
-
-                    auto const name = model_name_u8(mb);
-                    if(name == u8"OUTPUT" || name == u8"VERILOG_PORTS") { continue; }
-                    if(name == u8"INPUT" && !mb.name.empty()) { continue; }  // keep named IO drivers
-
-                    auto pv = mb.ptr->generate_pin_view();
-                    bool any_out{};
-                    bool all_unused{true};
-                    for(std::size_t i{}; i < pv.size; ++i)
-                    {
-                        if(!is_output_pin(name, i, pv.size)) { continue; }
-                        any_out = true;
-                        auto* n = pv.pins[i].nodes;
-                        if(n == nullptr) { continue; }
-                        if(is_protected(n))
-                        {
-                            all_unused = false;
-                            break;
-                        }
-                        auto it = fan.consumer_count.find(n);
-                        if(it != fan.consumer_count.end() && it->second != 0)
-                        {
-                            all_unused = false;
-                            break;
-                        }
-                    }
-                    if(!any_out || !all_unused) { continue; }
-
-                    if(::phy_engine::netlist::delete_model(nl, vec_pos, chunk_pos)) { changed = true; }
-                }
-            }
-
-            return changed;
+            return optimize_observable_models_in_pe_netlist(nl, protected_nodes);
         }
 
         struct qm_implicant
@@ -14807,6 +14821,12 @@ namespace phy_engine::verilog::digital
             [[nodiscard]] ::phy_engine::model::node_t* expr(::std::size_t root) noexcept;
             [[nodiscard]] ::phy_engine::model::node_t*
                 expr_in_env(::std::size_t root, ::std::vector<::phy_engine::model::node_t*> const& env, ::std::vector<bool> const* use_env) noexcept;
+            // A memo may be shared only while both env and use_env remain unchanged.
+            [[nodiscard]] ::phy_engine::model::node_t*
+                expr_in_env(::std::size_t root,
+                            ::std::vector<::phy_engine::model::node_t*> const& env,
+                            ::std::vector<bool> const* use_env,
+                            ::std::unordered_map<::std::size_t, ::phy_engine::model::node_t*>& cache) noexcept;
         };
 
         struct synth_context
@@ -15258,12 +15278,20 @@ namespace phy_engine::verilog::digital
                                                                           ::std::vector<::phy_engine::model::node_t*> const& env,
                                                                           ::std::vector<bool> const* use_env) noexcept
         {
+            ::std::unordered_map<::std::size_t, ::phy_engine::model::node_t*> cache{};
+            return expr_in_env(root, env, use_env, cache);
+        }
+
+        inline ::phy_engine::model::node_t* instance_builder::expr_in_env(
+            ::std::size_t root,
+            ::std::vector<::phy_engine::model::node_t*> const& env,
+            ::std::vector<bool> const* use_env,
+            ::std::unordered_map<::std::size_t, ::phy_engine::model::node_t*>& cache) noexcept
+        {
             if(!ctx.ok()) { return nullptr; }
 
             auto const* m = inst.mod;
             if(m == nullptr || root >= m->expr_nodes.size()) { return ctx.const_node(::phy_engine::verilog::digital::logic_t::indeterminate_state); }
-
-            ::std::unordered_map<::std::size_t, ::phy_engine::model::node_t*> cache{};
 
             auto rec = [&](auto&& self, ::std::size_t r) noexcept -> ::phy_engine::model::node_t*
             {
@@ -15384,6 +15412,41 @@ namespace phy_engine::verilog::digital
                     return true;
                 }
                 default: return false;
+            }
+        }
+
+        [[nodiscard]] inline bool case_has_disjoint_constant_items(instance_builder const& b, stmt_node const& n, ::std::size_t width) noexcept
+        {
+            if(b.ctx.opt.opt_level < 1u || n.ck != stmt_node::case_kind::normal || b.inst.mod == nullptr) { return false; }
+            auto const& expr_nodes = b.inst.mod->expr_nodes;
+            ::std::set<::std::vector<::std::uint64_t>> values{};
+            for(auto const& ci: n.case_items)
+            {
+                if(ci.is_default) { continue; }
+                if(ci.match_roots.size() != width) { return false; }
+                ::std::vector<::std::uint64_t> value((width + 63u) / 64u, 0u);
+                for(::std::size_t i{}; i < width; ++i)
+                {
+                    auto const root = ci.match_roots.index_unchecked(i);
+                    if(root >= expr_nodes.size()) { return false; }
+                    auto const& bit = expr_nodes.index_unchecked(root);
+                    if(bit.kind != expr_kind::literal) { return false; }
+                    if(bit.literal == logic_t::true_state) { value[i / 64u] |= ::std::uint64_t{1} << (i % 64u); }
+                    else if(bit.literal != logic_t::false_state) { return false; }
+                }
+                if(!values.insert(::std::move(value)).second) { return false; }
+            }
+            return true;
+        }
+
+        inline void mask_parallel_case_default(synth_context& ctx,
+                                               ::std::vector<::phy_engine::model::node_t*>& value,
+                                               ::std::vector<::phy_engine::model::node_t*> const& base,
+                                               ::phy_engine::model::node_t* matched_any) noexcept
+        {
+            for(::std::size_t sig{}; sig < value.size() && sig < base.size(); ++sig)
+            {
+                if(value[sig] != base[sig]) { value[sig] = ctx.mux2(matched_any, value[sig], base[sig]); }
             }
         }
 
@@ -15873,9 +15936,11 @@ namespace phy_engine::verilog::digital
 
                     ::std::vector<::phy_engine::model::node_t*> rhs_nodes{};
                     rhs_nodes.resize(n.rhs_roots.size());
+                    // All bits use the same pre-assignment environment, including shared carry logic.
+                    ::std::unordered_map<::std::size_t, ::phy_engine::model::node_t*> rhs_cache{};
                     for(::std::size_t i{}; i < n.rhs_roots.size(); ++i)
                     {
-                        auto* rhs = b.expr_in_env(n.rhs_roots.index_unchecked(i), cur, nullptr);
+                        auto* rhs = b.expr_in_env(n.rhs_roots.index_unchecked(i), cur, nullptr, rhs_cache);
                         if(n.delay_ticks != 0) { rhs = b.ctx.tick_delay(rhs, n.delay_ticks); }
                         rhs_nodes[i] = rhs;
                     }
@@ -15930,6 +15995,7 @@ namespace phy_engine::verilog::digital
                 {
                     auto const base_cur = cur;
                     auto const base_next = next;
+                    ::std::unordered_map<::std::size_t, ::phy_engine::model::node_t*> case_cache{};
 
                     ::std::size_t const w{n.case_expr_roots.empty() ? 1u : n.case_expr_roots.size()};
                     ::std::vector<::phy_engine::model::node_t*> key_bits{};
@@ -15937,7 +16003,10 @@ namespace phy_engine::verilog::digital
                     if(n.case_expr_roots.empty()) { key_bits[0] = b.ctx.const_node(::phy_engine::verilog::digital::logic_t::indeterminate_state); }
                     else
                     {
-                        for(::std::size_t i{}; i < w; ++i) { key_bits[i] = b.expr_in_env(n.case_expr_roots.index_unchecked(i), base_cur, nullptr); }
+                        for(::std::size_t i{}; i < w; ++i)
+                        {
+                            key_bits[i] = b.expr_in_env(n.case_expr_roots.index_unchecked(i), base_cur, nullptr, case_cache);
+                        }
                     }
 
                     auto* z = b.ctx.const_node(::phy_engine::verilog::digital::logic_t::high_impedence_state);
@@ -15970,7 +16039,7 @@ namespace phy_engine::verilog::digital
                         auto* m = b.ctx.const_node(::phy_engine::verilog::digital::logic_t::true_state);
                         for(::std::size_t i{}; i < w; ++i)
                         {
-                            auto* mb = b.expr_in_env(ci.match_roots.index_unchecked(i), base_cur, nullptr);
+                            auto* mb = b.expr_in_env(ci.match_roots.index_unchecked(i), base_cur, nullptr, case_cache);
                             m = b.ctx.gate_and(m, bit_match(key_bits[i], mb));
                         }
                         return m;
@@ -15988,6 +16057,14 @@ namespace phy_engine::verilog::digital
                         }
                     }
 
+                    bool const sparse_merge = case_has_disjoint_constant_items(b, n, w);
+                    ::std::vector<::phy_engine::model::node_t*> matches{};
+                    if(sparse_merge)
+                    {
+                        matches.reserve(items.size());
+                        for(auto const* ci: items) { matches.push_back(item_match(*ci)); }
+                    }
+
                     auto agg_cur = base_cur;
                     auto agg_next = base_next;
                     if(def != nullptr)
@@ -16000,10 +16077,21 @@ namespace phy_engine::verilog::digital
                         }
                     }
 
+                    // Distinct constant matches are mutually exclusive. A branch that leaves a
+                    // signal at base must not reset another branch's write, nor select the default.
+                    if(sparse_merge && def != nullptr && (agg_cur != base_cur || agg_next != base_next))
+                    {
+                        auto* matched_any = b.ctx.const_node(::phy_engine::verilog::digital::logic_t::false_state);
+                        for(auto* match: matches) { matched_any = b.ctx.gate_or(matched_any, match); }
+                        mask_parallel_case_default(b.ctx, agg_cur, base_cur, matched_any);
+                        mask_parallel_case_default(b.ctx, agg_next, base_next, matched_any);
+                    }
+
                     for(::std::size_t rev{}; rev < items.size(); ++rev)
                     {
-                        auto const& ci = *items[items.size() - 1 - rev];
-                        auto* match = item_match(ci);
+                        auto const item_idx = items.size() - 1 - rev;
+                        auto const& ci = *items[item_idx];
+                        auto* match = sparse_merge ? matches[item_idx] : item_match(ci);
 
                         auto item_cur = base_cur;
                         auto item_next = base_next;
@@ -16014,11 +16102,13 @@ namespace phy_engine::verilog::digital
 
                         for(::std::size_t sig{}; sig < agg_cur.size() && sig < item_cur.size(); ++sig)
                         {
+                            if(sparse_merge && item_cur[sig] == base_cur[sig]) { continue; }
                             agg_cur[sig] = b.ctx.mux2(match, agg_cur[sig], item_cur[sig]);
                         }
                         for(::std::size_t sig{}; sig < targets.size() && sig < agg_next.size(); ++sig)
                         {
                             if(!targets[sig]) { continue; }
+                            if(sparse_merge && item_next[sig] == base_next[sig]) { continue; }
                             agg_next[sig] = b.ctx.mux2(match, agg_next[sig], item_next[sig]);
                         }
                     }
@@ -16263,9 +16353,10 @@ namespace phy_engine::verilog::digital
                     // RHS must be sampled before any LHS update (vector atomicity).
                     ::std::vector<::phy_engine::model::node_t*> rhs_nodes{};
                     rhs_nodes.resize(n.rhs_roots.size());
+                    ::std::unordered_map<::std::size_t, ::phy_engine::model::node_t*> rhs_cache{};
                     for(::std::size_t i{}; i < n.rhs_roots.size(); ++i)
                     {
-                        auto* rhs = b.expr_in_env(n.rhs_roots.index_unchecked(i), value, nullptr);
+                        auto* rhs = b.expr_in_env(n.rhs_roots.index_unchecked(i), value, nullptr, rhs_cache);
                         if(n.delay_ticks != 0) { rhs = b.ctx.tick_delay(rhs, n.delay_ticks); }
                         rhs_nodes[i] = rhs;
                     }
@@ -16313,6 +16404,7 @@ namespace phy_engine::verilog::digital
                 {
                     auto const base_value = value;
                     auto const base_assigned = assigned_cond;
+                    ::std::unordered_map<::std::size_t, ::phy_engine::model::node_t*> case_cache{};
 
                     ::std::size_t const w{n.case_expr_roots.empty() ? 1u : n.case_expr_roots.size()};
                     ::std::vector<::phy_engine::model::node_t*> key_bits{};
@@ -16320,7 +16412,10 @@ namespace phy_engine::verilog::digital
                     if(n.case_expr_roots.empty()) { key_bits[0] = b.ctx.const_node(::phy_engine::verilog::digital::logic_t::indeterminate_state); }
                     else
                     {
-                        for(::std::size_t i{}; i < w; ++i) { key_bits[i] = b.expr_in_env(n.case_expr_roots.index_unchecked(i), base_value, nullptr); }
+                        for(::std::size_t i{}; i < w; ++i)
+                        {
+                            key_bits[i] = b.expr_in_env(n.case_expr_roots.index_unchecked(i), base_value, nullptr, case_cache);
+                        }
                     }
 
                     auto* z = b.ctx.const_node(::phy_engine::verilog::digital::logic_t::high_impedence_state);
@@ -16353,7 +16448,7 @@ namespace phy_engine::verilog::digital
                         auto* m = b.ctx.const_node(::phy_engine::verilog::digital::logic_t::true_state);
                         for(::std::size_t i{}; i < w; ++i)
                         {
-                            auto* mb = b.expr_in_env(ci.match_roots.index_unchecked(i), base_value, nullptr);
+                            auto* mb = b.expr_in_env(ci.match_roots.index_unchecked(i), base_value, nullptr, case_cache);
                             m = b.ctx.gate_and(m, bit_match(key_bits[i], mb));
                         }
                         return m;
@@ -16371,6 +16466,14 @@ namespace phy_engine::verilog::digital
                         }
                     }
 
+                    bool const sparse_merge = case_has_disjoint_constant_items(b, n, w);
+                    ::std::vector<::phy_engine::model::node_t*> matches{};
+                    if(sparse_merge)
+                    {
+                        matches.reserve(items.size());
+                        for(auto const* ci: items) { matches.push_back(item_match(*ci)); }
+                    }
+
                     auto agg_value = base_value;
                     auto agg_assigned = base_assigned;
                     if(def != nullptr)
@@ -16381,10 +16484,19 @@ namespace phy_engine::verilog::digital
                         }
                     }
 
+                    if(sparse_merge && def != nullptr && (agg_value != base_value || agg_assigned != base_assigned))
+                    {
+                        auto* matched_any = b.ctx.const_node(::phy_engine::verilog::digital::logic_t::false_state);
+                        for(auto* match: matches) { matched_any = b.ctx.gate_or(matched_any, match); }
+                        mask_parallel_case_default(b.ctx, agg_value, base_value, matched_any);
+                        mask_parallel_case_default(b.ctx, agg_assigned, base_assigned, matched_any);
+                    }
+
                     for(::std::size_t rev{}; rev < items.size(); ++rev)
                     {
-                        auto const& ci = *items[items.size() - 1 - rev];
-                        auto* match = item_match(ci);
+                        auto const item_idx = items.size() - 1 - rev;
+                        auto const& ci = *items[item_idx];
+                        auto* match = sparse_merge ? matches[item_idx] : item_match(ci);
 
                         auto item_value = base_value;
                         auto item_assigned = base_assigned;
@@ -16396,8 +16508,14 @@ namespace phy_engine::verilog::digital
                         for(::std::size_t sig{}; sig < targets.size() && sig < agg_value.size(); ++sig)
                         {
                             if(!targets[sig]) { continue; }
-                            agg_value[sig] = b.ctx.mux2(match, agg_value[sig], item_value[sig]);
-                            agg_assigned[sig] = b.ctx.mux2(match, agg_assigned[sig], item_assigned[sig]);
+                            if(!sparse_merge || item_value[sig] != base_value[sig])
+                            {
+                                agg_value[sig] = b.ctx.mux2(match, agg_value[sig], item_value[sig]);
+                            }
+                            if(!sparse_merge || item_assigned[sig] != base_assigned[sig])
+                            {
+                                agg_assigned[sig] = b.ctx.mux2(match, agg_assigned[sig], item_assigned[sig]);
+                            }
                         }
                     }
 
@@ -17509,6 +17627,10 @@ namespace phy_engine::verilog::digital
             };
 
             run_pass(do_wires, u8"wires", [&]() noexcept { details::optimize_eliminate_yes_buffers(net, top_port_nodes); });
+            // Merge identical arithmetic subgraphs before mapping hides them inside multi-output macros.
+            run_pass(do_strash && (do_mul2 || do_adders),
+                     u8"strash_pre_macros",
+                     [&]() noexcept { (void)details::optimize_strash_in_pe_netlist(net, top_port_nodes); });
             run_pass(do_mul2, u8"mul2", [&]() noexcept { details::optimize_mul2_in_pe_netlist(net); });
             run_pass(do_adders, u8"adders", [&]() noexcept { details::optimize_adders_in_pe_netlist(net); });
 

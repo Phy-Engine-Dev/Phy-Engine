@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-8e0523a7f681c474",
+  "object": "chat.completion",
+  "created": 1791949380,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"id\": 16,\n      \"reply\": \"liquid\"\n    },\n    {\n      \"id\": 17,\n      \"reply\": \"liquid\"\n    },\n    {\n      \"id\": 18,\n      \"reply\": \"liquid\"\n    },\n    {\n      \"id\": 19,\n      \"reply\": \"compound\"\n    },\n    {\n      \"id\": 20,\n      \"reply\": \"that is great\"\n    },\n    {\n      \"id\": 21,\n      \"reply\": \"i am glad too\"\n    },\n    {\n      \"id\": 22,\n      \"reply\": \"nice to hear\"\n    },\n    {\n      \"id\": 23,\n      \"reply\": \"wonderful\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 255,
+    "total_tokens": 461,
+    "completion_tokens": 206,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

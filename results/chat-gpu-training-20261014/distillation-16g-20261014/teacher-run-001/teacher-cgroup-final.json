@@ -1,0 +1,15 @@
+{
+  "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-300a9ce1203f0f1525f1bba6f052463d7660f4e483f485e5fd6df3d2ccde88ab.scope",
+  "memory_max": 17179869184,
+  "memory_swap_max": 0,
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+  "memory_peak": 16706666496,
+  "container_id": "300a9ce1203f0f1525f1bba6f052463d7660f4e483f485e5fd6df3d2ccde88ab",
+  "shared_parent": {
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_events": "low 0\nhigh 0\nmax 4681\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory_peak": 17184137216
+  }
+}

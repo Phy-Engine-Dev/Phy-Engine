@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "stage": "students",
+  "source_frozen": true,
+  "memory_limit_bytes": 17179869184,
+  "memory_swap_max": 0,
+  "shared_cgroup_parent": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+  "teacher_runtime_dependency": false,
+  "final_actual_sav_area_and_equivalence_still_required": true
+}

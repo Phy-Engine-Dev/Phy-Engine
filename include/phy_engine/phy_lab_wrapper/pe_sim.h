@@ -12,6 +12,7 @@
 
 #include <cstddef>
 #include <cstdint>
+#include <cmath>
 #include <cstdlib>
 #include <stdexcept>
 #include <string>
@@ -157,6 +158,16 @@ inline std::pair<int, std::vector<double>> to_phy_engine_code_and_props(json con
         return {PHY_ENGINE_E_DIGITAL_INPUT, {static_cast<double>(state)}};
     }
     if (model_id == "Logic Output") return {PHY_ENGINE_E_DIGITAL_OUTPUT, {}};
+    if (model_id == "8bit Input")
+    {
+        auto const value = get_required_float(element_data, "十进制");
+        if(!std::isfinite(value) || value < 0.0 || value > 255.0 || value != static_cast<int>(value))
+        {
+            throw std::runtime_error("8bit Input 十进制 must be an integer in 0..255");
+        }
+        return {PHY_ENGINE_E_DIGITAL_EIGHT_BIT_INPUT, {value}};
+    }
+    if (model_id == "Eight Bit Display" || model_id == "8bit Display") return {PHY_ENGINE_E_DIGITAL_EIGHT_BIT_DISPLAY, {}};
     if (model_id == "Or Gate") return {PHY_ENGINE_E_DIGITAL_OR, {}};
     if (model_id == "Yes Gate") return {PHY_ENGINE_E_DIGITAL_YES, {}};
     if (model_id == "And Gate") return {PHY_ENGINE_E_DIGITAL_AND, {}};
@@ -180,7 +191,7 @@ inline std::pair<int, std::vector<double>> to_phy_engine_code_and_props(json con
     if (model_id == "JK Flipflop") return {PHY_ENGINE_E_DIGITAL_JKFF, {}};
 
     // Higher-level modules are expanded by the adapter (see `circuit::build_`).
-    if (model_id == "Counter" || model_id == "Random Generator" || model_id == "8bit Input" || model_id == "8bit Display")
+    if (model_id == "Counter" || model_id == "Random Generator")
     {
         throw std::runtime_error("internal: high-level module should be expanded by adapter: " + model_id);
     }
@@ -202,6 +213,8 @@ inline std::size_t expected_prop_arity(int element_code)
         case PHY_ENGINE_E_COUPLED_INDUCTORS: return 3;
         case PHY_ENGINE_E_FULL_BRIDGE_RECTIFIER: return 0;
         case PHY_ENGINE_E_DIGITAL_INPUT: return 1;
+        case PHY_ENGINE_E_DIGITAL_EIGHT_BIT_INPUT: return 1;
+        case PHY_ENGINE_E_DIGITAL_EIGHT_BIT_DISPLAY: return 0;
 
         case PHY_ENGINE_E_DIGITAL_OUTPUT: return 0;
         case PHY_ENGINE_E_DIGITAL_OR: return 0;
@@ -388,6 +401,33 @@ public:
         return s;
     }
 
+    // Unlike the legacy 0/1 sample buffer, this accessor preserves X/Z so
+    // verification cannot mistake an undefined physical output for zero.
+    ::phy_engine::model::digital_node_statement_t logic_state(std::string_view element_identifier,
+                                                             std::size_t pin = 0) const
+    {
+        if(circuit_ptr_ == nullptr) { throw std::runtime_error("circuit is closed"); }
+        for(std::size_t i{}; i < comp_size_; ++i)
+        {
+            if(comp_element_ids_[i] != element_identifier) { continue; }
+            if(comp_codes_[i] != PHY_ENGINE_E_DIGITAL_OUTPUT &&
+               comp_codes_[i] != PHY_ENGINE_E_DIGITAL_EIGHT_BIT_DISPLAY)
+            { throw std::runtime_error("logic_state requires a Logic Output or Eight Bit Display"); }
+            auto* circuit=static_cast<::phy_engine::circult*>(circuit_ptr_);
+            auto* model=::phy_engine::netlist::get_model(circuit->get_netlist(),
+                ::phy_engine::netlist::model_pos{vec_pos_[i],chunk_pos_[i]});
+            if(!model || !model->ptr) { throw std::runtime_error("physical output model is missing"); }
+            auto const view=model->ptr->generate_pin_view();
+            if(pin >= view.size || !view.pins[pin].nodes)
+            { throw std::runtime_error("physical output pin is unconnected or out of range"); }
+            auto const* node=view.pins[pin].nodes;
+            if(node->num_of_analog_node != 0)
+            { throw std::runtime_error("logic_state requires a purely digital output node"); }
+            return node->node_information.dn.state;
+        }
+        throw std::runtime_error("physical output element was not found");
+    }
+
     void sync_inputs_from_pl(experiment const& ex)
     {
         if (circuit_ptr_ == nullptr) throw std::runtime_error("circuit is closed");
@@ -395,7 +435,7 @@ public:
 
         for (std::size_t i{}; i < comp_size_; ++i)
         {
-            if (comp_codes_[i] != PHY_ENGINE_E_DIGITAL_INPUT)
+            if (comp_codes_[i] != PHY_ENGINE_E_DIGITAL_INPUT && comp_codes_[i] != PHY_ENGINE_E_DIGITAL_EIGHT_BIT_INPUT)
             {
                 continue;
             }
@@ -405,6 +445,21 @@ public:
             }
 
             auto const& el = ex.get_element(comp_element_ids_[i]).data();
+            if (comp_codes_[i] == PHY_ENGINE_E_DIGITAL_EIGHT_BIT_INPUT)
+            {
+                auto const [code, props] = detail::to_phy_engine_code_and_props(el);
+                (void)code;
+                auto* c = static_cast<::phy_engine::circult*>(circuit_ptr_);
+                auto* model = ::phy_engine::netlist::get_model(c->get_netlist(), ::phy_engine::netlist::model_pos{vec_pos_[i], chunk_pos_[i]});
+                ::phy_engine::model::variant value{};
+                value.type = ::phy_engine::model::variant_type::ui8;
+                value.ui8 = static_cast<std::uint8_t>(props[0]);
+                if(model == nullptr || model->ptr == nullptr || !model->ptr->set_attribute(0, value))
+                {
+                    throw std::runtime_error("cannot set 8bit Input value");
+                }
+                continue;
+            }
             int state01 = detail::get_required_int01(el, "开关") ? 1 : 0;
             if (circuit_set_model_digital(circuit_ptr_, vec_pos_[i], chunk_pos_[i], 0, static_cast<std::uint8_t>(state01)) != 0)
             {
@@ -444,6 +499,21 @@ public:
                 bool bit = (d_n >= 1) ? (s.pin_digital[s.pin_digital_ord[i] + 0] != 0) : false;
                 detail::ensure_object(el, "Properties");
                 el["Properties"]["状态"] = bit ? 1.0 : 0.0;
+                continue;
+            }
+            if (comp_codes_[i] == PHY_ENGINE_E_DIGITAL_EIGHT_BIT_DISPLAY)
+            {
+                auto const d_n = s.pin_digital_ord[i + 1] - s.pin_digital_ord[i];
+                if(d_n != 8) { throw std::runtime_error("invalid Eight Bit Display sample"); }
+                detail::ensure_object(el, "Statistics");
+                unsigned value{};
+                for(unsigned pin{}; pin < 8; ++pin)
+                {
+                    bool const bit = s.pin_digital[s.pin_digital_ord[i] + pin] != 0;
+                    value = (value << 1u) | static_cast<unsigned>(bit);
+                    el["Statistics"][std::to_string(7u - pin)] = bit ? 1.0 : 0.0;
+                }
+                el["Statistics"]["十进制"] = value;
                 continue;
             }
 
@@ -607,6 +677,24 @@ private:
                     pin_map[pl_id][1] = endpoint{inv, 1};
                 }
 
+                continue;
+            }
+
+            // PL: Q,~Q,J,K,CLK. PE: J,K,CLK,Q.
+            if (model_id == "JK Flipflop")
+            {
+                auto const ff = add_pe_element(PHY_ENGINE_E_DIGITAL_JKFF, {}, pl_id);
+                endpoint const q{ff, 3};
+                pin_map[pl_id][2] = endpoint{ff, 0};
+                pin_map[pl_id][3] = endpoint{ff, 1};
+                pin_map[pl_id][4] = endpoint{ff, 2};
+                pin_map[pl_id][0] = q;
+                if(pl_pin_used[pl_id][1])
+                {
+                    auto const inv = add_pe_element(PHY_ENGINE_E_DIGITAL_NOT, {}, "");
+                    add_wire(q, endpoint{inv, 0});
+                    pin_map[pl_id][1] = endpoint{inv, 1};
+                }
                 continue;
             }
 

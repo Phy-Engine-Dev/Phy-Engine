@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "scope": "Independent complete package hashes, literal model correspondence, source/proof/native/clock/artifact and frozen evidence metadata audit only; no new functional test or evaluation",
+  "bundle": "/tmp/phy-engine-chat-byte-product-round3-20261014",
+  "manifest_sha256": "3a2b661ce0255d0216b02febc91b2e1aed457400671d2e379e9ac3e755785a02",
+  "content_files": 526,
+  "total_files": 527,
+  "total_bytes": 103313260,
+  "actual_automatic_sav_components": 9867,
+  "actual_manual_sav_components": 9865,
+  "all_original_elements_and_wires_independently_compared": true,
+  "model_tensor_counts": {
+    "wx": 480,
+    "wh": 256,
+    "bh": 16,
+    "wo": 480,
+    "bo": 30,
+    "wp": 96,
+    "wc": 256
+  },
+  "native_manual_phases": 36525,
+  "automatic_full_analog_replay_claim": false,
+  "training_workers_actual_optimizer_seconds": {
+    "2049": 1800.0012942119654,
+    "2050": 1800.0009531300109
+  },
+  "inner_manifests_checked": 2,
+  "sealed_evidence_correspondences": 73,
+  "repository_default_preserved": true,
+  "historical_only_sealed_files": [
+    "training-sequence-round3/sealed-training-evidence/failed-launch-001/cgroup-start.json",
+    "training-sequence-round3/sealed-training-evidence/failed-launch-001/source-before.sha256.json",
+    "training-sequence-round3/sealed-training-evidence/training-audit.json",
+    "training-sequence-round3/sealed-evaluation-evidence/TRAINING-REPORT.md",
+    "training-sequence-round3/sealed-evaluation-evidence/final-acceptance.json",
+    "training-sequence-round3/sealed-evaluation-evidence/hardware-gate/artifact-copy-index.json"
+  ],
+  "sealed_only_live_receipts": [
+    {
+      "sealed": "training-sequence-round3/sealed-training-evidence/training/gpu-telemetry.csv",
+      "live_original": "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/results/chat-gpu-training-20261014/distillation-16g-20261014/sequence-round3-run-002/gpu-telemetry.csv"
+    }
+  ],
+  "historical_document_updates": [
+    {
+      "historical_startup_snapshot": "training-sequence-round3/sealed-training-evidence/workflow/test/0035.chat_llm/hardwired/conditional_round3/README.md",
+      "historical_sha256": "b7b251ce9ccc55713c618bcbcb718d2b47baa7d0816320617fbcb690623ea929",
+      "final_result_document": "workflow/test/0035.chat_llm/hardwired/conditional_round3/README.md",
+      "final_sha256": "8d3a4899cca952434206748c9faffe08d27d3b6acacca91da5ceeff7d356e0a0",
+      "classification": "Startup-before-training README retained as historical evidence; current README adds final results. It is not a frozen execution dependency; runtime source/data are byte-identical."
+    }
+  ],
+  "executed_proof_program_source_bindings_checked": 50,
+  "model_quality_improved": false,
+  "optimizer_steps": 0,
+  "gpu_work": false,
+  "resource": {
+    "leaf": {
+      "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/run-p145726-i145727.scope",
+      "memory.max": "17179869184",
+      "memory.swap.max": "0",
+      "memory.swap.current": "0",
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+    },
+    "shared_parent": {
+      "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+      "memory.max": "17179869184",
+      "memory.swap.max": "0",
+      "memory.swap.current": "0",
+      "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+    }
+  },
+  "cgroup": "0::/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/run-p145726-i145727.scope",
+  "audit_source_sha256": "35fa86e03c5f48daa842509f568399973883a0ad0090cb5166ece3f06c1d3a51",
+  "fixed_artifacts_sha256": {
+    "compiler": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+    "core": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515",
+    "rom": "39acf81231d2d76d676365716f3db3d7015fc41e5d83160b6aa6bfd853e5d519",
+    "physical": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+    "logical": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+    "manual": "cdced5431a3bc0c3e7406cd8fd0cfb7f93120663cb309b03038242251b4dd830",
+    "auto": "5ea1f2a9fa41434d84757e1b4fcd40d0079c74e8cce3849ff5eba679ffbc7a80",
+    "area": "af061876c174a5f1219eac1e8dc280d6d6f82db4ef262ab893c5cb02a7681141",
+    "hardware": "41f644ec3e47c803d33557c966da25663737869712c3b62364b035d4ab025035",
+    "native": "ef5644369a65ff930e206a764b8654a66ba17968bd2972f0b45cd68c2b367f07",
+    "packager": "fdf6604dbe4ad03702e1791657a9c68f9feb036818478f7b80fb949937199558",
+    "rescale_source": "b911c422ea9c9f81e03d5ec70526afc117bafb49e25d0463bb6814f488aad1cd"
+  }
+}

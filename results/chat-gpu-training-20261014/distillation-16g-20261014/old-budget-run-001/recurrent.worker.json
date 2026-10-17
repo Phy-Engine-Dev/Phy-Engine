@@ -1,0 +1,24 @@
+{
+  "pid": 727,
+  "boot_id": "221c6889-c231-4710-b539-0594afadb4b8",
+  "start_ticks": "168427",
+  "commandline": [
+    "python3",
+    "-u",
+    "/workspace/test/0035.chat_llm/hardwired/training/finish_interrupted_experiments.py",
+    "--kind",
+    "recurrent",
+    "--phase",
+    "/workspace/results/chat-gpu-training-20261014/hardwired-20261013/recurrent-4x8-softclip",
+    "--log",
+    "/workspace/results/chat-gpu-training-20261014/hardwired-20261013/recurrent-4x8-softclip.log",
+    "--initial",
+    "/workspace/results/chat-gpu-training-20261014/hardwired-20261013/recurrent-4x8/weights.json",
+    "--output",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/old-budget-run-001/recurrent",
+    "--device",
+    "1",
+    "--worker-pid-file",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/old-budget-run-001/recurrent.worker.json"
+  ]
+}

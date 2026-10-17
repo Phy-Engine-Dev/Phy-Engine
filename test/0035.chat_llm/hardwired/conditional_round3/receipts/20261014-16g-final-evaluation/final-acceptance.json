@@ -1,0 +1,141 @@
+{
+  "passed": true,
+  "created_utc": "2026-10-14T08:11:48.645987+00:00",
+  "selected_seed": 2049,
+  "selection_frozen_utc": "2026-10-14T08:08:55.598995+00:00",
+  "selection_sha256": "4b73077d01756b8ace4ae4f4d750d9a762f4b74e953f7c514ba7b52459548198",
+  "actual_area_gate_sha256": "af061876c174a5f1219eac1e8dc280d6d6f82db4ef262ab893c5cb02a7681141",
+  "actual_area_gate_completed_before_heldout": true,
+  "choice_frozen_before_any_heldout": true,
+  "no_test_based_switching": true,
+  "neural_model_measured_improvement": false,
+  "model_promoted": false,
+  "actual_whole_sav_components": {
+    "manual_full_native": 9865,
+    "automatic_graph_and_native_bridge": 9867
+  },
+  "manual_full_native_phases": 36525,
+  "automatic_evidence_scope": "Whole-graph checks plus native bridge composition; no full automatic-SAV analog simulation claim.",
+  "cycles": {
+    "input_token": 178,
+    "cold_first_output": 498,
+    "steady_output": 426
+  },
+  "memory_limit_bytes": 17179869184,
+  "memory_swap_max": 0,
+  "measured_final_swap_current": 0,
+  "all_memory_events_zero": true,
+  "source_maps_equal": true,
+  "accepted_model_preserved": true,
+  "additional_optimizer_seconds": 0,
+  "training_receipts_manifest_sha256": "ac7785ec493de6bbb039fc473bc69f97ee16951d1509f7fde0d063f6fec818fa",
+  "raw_generic_evaluator_area_flag": true,
+  "raw_generic_evaluator_area_flag_note": "The sealed generic evaluator retains this flag. The frozen outer launcher validated exact actual SAV/core/compiler/equivalence hashes and area eligibility before freezing selection and opening heldouts; the raw report is preserved unchanged.",
+  "quality_results": [
+    {
+      "kind": "accepted_baseline",
+      "weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+      "seed": null,
+      "selected_before_heldout": false,
+      "teacher_forced_scope": "30 logits includingSEP/BOS; same definition as the accepted baseline",
+      "greedy_scope": "28 legal output tokens excludingSEP/BOS; naturalEOS and literal complete reply required",
+      "independent_test": {
+        "examples": 234,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1957,
+        "next_token_total": 3514,
+        "next_token_accuracy": 0.5569152235984802,
+        "negative_log_likelihood": 1.4122588634490967,
+        "perplexity": 4.105218065627846
+      },
+      "legacy_holdout": {
+        "examples": 5,
+        "exact_complete_replies": 3,
+        "next_token_correct": 60,
+        "next_token_total": 78,
+        "next_token_accuracy": 0.7692307829856873,
+        "negative_log_likelihood": 1.1102443933486938,
+        "perplexity": 3.035100062070456
+      },
+      "teacher_holdout": {
+        "examples": 21,
+        "exact_complete_replies": 0,
+        "next_token_correct": 69,
+        "next_token_total": 329,
+        "next_token_accuracy": 0.20972643792629242,
+        "negative_log_likelihood": 3.38645601272583,
+        "perplexity": 29.56100259305291
+      }
+    },
+    {
+      "kind": "candidate",
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "seed": 2049,
+      "selected_before_heldout": true,
+      "teacher_forced_scope": "30 logits includingSEP/BOS; same definition as the accepted baseline",
+      "greedy_scope": "28 legal output tokens excludingSEP/BOS; naturalEOS and literal complete reply required",
+      "independent_test": {
+        "examples": 234,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1957,
+        "next_token_total": 3514,
+        "next_token_accuracy": 0.5569152235984802,
+        "negative_log_likelihood": 1.4122588634490967,
+        "perplexity": 4.105218065627846
+      },
+      "legacy_holdout": {
+        "examples": 5,
+        "exact_complete_replies": 3,
+        "next_token_correct": 60,
+        "next_token_total": 78,
+        "next_token_accuracy": 0.7692307829856873,
+        "negative_log_likelihood": 1.1102443933486938,
+        "perplexity": 3.035100062070456
+      },
+      "teacher_holdout": {
+        "examples": 21,
+        "exact_complete_replies": 0,
+        "next_token_correct": 69,
+        "next_token_total": 329,
+        "next_token_accuracy": 0.20972643792629242,
+        "negative_log_likelihood": 3.38645601272583,
+        "perplexity": 29.56100259305291
+      }
+    },
+    {
+      "kind": "candidate",
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "seed": 2050,
+      "selected_before_heldout": false,
+      "teacher_forced_scope": "30 logits includingSEP/BOS; same definition as the accepted baseline",
+      "greedy_scope": "28 legal output tokens excludingSEP/BOS; naturalEOS and literal complete reply required",
+      "independent_test": {
+        "examples": 234,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1957,
+        "next_token_total": 3514,
+        "next_token_accuracy": 0.5569152235984802,
+        "negative_log_likelihood": 1.4122588634490967,
+        "perplexity": 4.105218065627846
+      },
+      "legacy_holdout": {
+        "examples": 5,
+        "exact_complete_replies": 3,
+        "next_token_correct": 60,
+        "next_token_total": 78,
+        "next_token_accuracy": 0.7692307829856873,
+        "negative_log_likelihood": 1.1102443933486938,
+        "perplexity": 3.035100062070456
+      },
+      "teacher_holdout": {
+        "examples": 21,
+        "exact_complete_replies": 0,
+        "next_token_correct": 69,
+        "next_token_total": 329,
+        "next_token_accuracy": 0.20972643792629242,
+        "negative_log_likelihood": 3.38645601272583,
+        "perplexity": 29.56100259305291
+      }
+    }
+  ]
+}

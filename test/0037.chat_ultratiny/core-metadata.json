@@ -1,0 +1,49 @@
+{
+  "logical_words": 330,
+  "padded_words": 512,
+  "paired_words": 256,
+  "address_bits": 9,
+  "pair_address_bits": 8,
+  "low_pair_address_bits": 2,
+  "shared_low_patterns": 7,
+  "unreachable_output_control_words_zero": 10,
+  "padding_words_zero": 182,
+  "unknown_address_default_zero": true,
+  "kind": "Dense conditional integer neural inference; paired MAC and fused coefficient bias/argmax",
+  "hidden": 4,
+  "weight_bits": 3,
+  "weight_fraction_bits": 2,
+  "hidden_scale": 64,
+  "accumulator_bits": 13,
+  "input_token_cycles_static": 22,
+  "output_token_cycles_static": 102,
+  "accumulator_guard": {
+    "passed": true,
+    "conservative_prefix_interval_checks": 100820,
+    "raw_prefix_bounds": {
+      "encoder": [
+        -954,
+        892
+      ],
+      "decoder": [
+        -1214,
+        1151
+      ],
+      "scores": [
+        -1136,
+        1021
+      ]
+    },
+    "rounded_addition_checked": true,
+    "accumulator_bits": 13
+  },
+  "static_cycles_pending_actual_RTL_measurement": true,
+  "neural_inference_uses_all_seven_tensors": true,
+  "no_reply_lookup_or_host_inference": true,
+  "weights_source": "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/test/0037.chat_ultratiny/run-artifacts-20261014/training-001/weights.json",
+  "weights_sha256": "87133a11b6e5292996ac94d78eaf04d68c349965acaf28c10771fffa4809a96b",
+  "core_sha256": "3bf84ec0fce147a87f908ff8fe161fd45e1ec9f3a5451d4b2e6ff0aa5e5ab1d1",
+  "rom_sha256": "184e8cc90c88601fa980ace4d6aefe6bf50ee64671781ade36cf86b66ebe11af",
+  "generator_sha256": "149a4a596e6984fdf53ffb7187c9ba844d3d22374f7b09a6e8104630b92871c7",
+  "template_sha256": "b9c83c0ffa6f34cfa96efd98d077a2b1c55fb6d894c3753e147c845f0c908bc9"
+}

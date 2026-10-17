@@ -1,0 +1,19 @@
+{
+  "model": "qwen38-27b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You provide concise accurate answers for offline student model training."
+    },
+    {
+      "role": "user",
+      "content": "Answer these chat questions naturally and helpfully. Each answer must be a very short phrase of at most thirty two characters, using only lowercase English letters and spaces. Do not introduce a model brand or an explanation. No digits or punctuation inside answers. Return one JSON object with a samples array; each item contains the exact integer id and a reply string. Answer the question itself. Do not copy its wording. Questions: [{\"id\": 32, \"question\": \"what is the sum of two and two\"}, {\"id\": 33, \"question\": \"how much is two added to two\"}, {\"id\": 34, \"question\": \"calculate the total of two and two\"}, {\"id\": 35, \"question\": \"what number do you get adding two twice\"}, {\"id\": 36, \"question\": \"i have nothing to do right now\"}, {\"id\": 37, \"question\": \"feeling pretty lonely today\"}, {\"id\": 38, \"question\": \"my day is dragging on slowly\"}, {\"id\": 39, \"question\": \"i am in need of some conversation\"}]"
+    }
+  ],
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "max_tokens": 1024,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

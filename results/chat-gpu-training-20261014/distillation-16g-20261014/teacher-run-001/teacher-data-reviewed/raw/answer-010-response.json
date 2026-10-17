@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-8e620614a35717f4",
+  "object": "chat.completion",
+  "created": 1791949466,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"id\": 80,\n      \"reply\": \"go take a nap\"\n    },\n    {\n      \"id\": 81,\n      \"reply\": \"rest up soon\"\n    },\n    {\n      \"id\": 82,\n      \"reply\": \"take a break\"\n    },\n    {\n      \"id\": 83,\n      \"reply\": \"say hello\"\n    },\n    {\n      \"id\": 84,\n      \"reply\": \"say hi\"\n    },\n    {\n      \"id\": 85,\n      \"reply\": \"hey there\"\n    },\n    {\n      \"id\": 86,\n      \"reply\": \"hey buddy\"\n    },\n    {\n      \"id\": 87,\n      \"reply\": \"they are fun\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 260,
+    "total_tokens": 470,
+    "completion_tokens": 210,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

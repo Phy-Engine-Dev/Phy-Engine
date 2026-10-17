@@ -19,3 +19,8 @@ test/**/*.exe
 .DS_Store
 *.sav
 *.penl
+
+# Vendored source has upstream build/ directories and hidden build metadata.
+# These are source inputs, not generated Phy-Engine build artifacts.
+!third-parties/yosys/
+!third-parties/yosys/**

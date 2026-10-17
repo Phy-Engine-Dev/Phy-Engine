@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "surface": "SSH Linux64GiB trainingDocker CPU PyTorch",
+  "hidden_activation_preactivations": 100001,
+  "integer_recurrent_hidden_values": 65536,
+  "exact_float32_forward_equality": true,
+  "saturated_surrogate_gradients_nonzero_and_finite": true,
+  "weights_sha256": "deed3c5dcf05798712a5a698e31d78977e44fd152f106378d8e67431ba31bccf",
+  "scripts": {
+    "repair_recurrent_surrogate_torch.py": "eeb052b8d1633922e9e463a42b4a7a2c50f5ce25f97dae6b2fc493ddadbd3619",
+    "continue_dense_surrogate_torch.py": "d7431a2efe4faa679a96bdc3278ec7d9862200f6f75a2faad972745443c839df"
+  }
+}

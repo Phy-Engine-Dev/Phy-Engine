@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "scope": "Actual complete SAV area plus independent global RTL and native physical replay; serial arithmetic/protocol timing seal pending",
+  "automatic_elements": 9370,
+  "manual_elements": 9368,
+  "static_output_cycles": 526,
+  "static_input_cycles": 178,
+  "architecture": {
+    "kind": "Exact dense H16 two-product conditional serial experiment",
+    "weight_bits": 5,
+    "weight_fraction_bits": 4,
+    "accumulator_bits": 16,
+    "input_token_cycles_static": 178,
+    "output_token_interval_cycles_static": 526,
+    "paired_rom_single_address_port": true,
+    "paired_rom_words": 1024,
+    "all_original_2048_padded_coefficients_preserved": true,
+    "area_and_correctness_pending": true,
+    "source_sha256": {
+      "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/test/0035.chat_llm/chat_lm.v": "654cdca72e4674e84ad9335d7ac9444a813110565b0f51a7a8ea4f0c87e40e9f",
+      "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/test/0035.chat_llm/model/weights.json": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+      "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/test/0035.chat_llm/model/weights.v": "e99367d85fd55a561c5e7f96171d85d756d9a560b8c6d355134577f7df95d27d",
+      "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/results/chat-gpu-training-20261014/distillation-16g-20261014/paired-rom-probe-20261014/weights-pair-low3.v": "7eb71702a9e1c78179cb39ccd13a086822484484fd1f8411cdfb4de06661f350"
+    },
+    "core_sha256": "2938abbf3fc2ea868492c7c24782aa57ba791f0b6206150f3d62de74f0b38c59",
+    "paired_rom_sha256": "7eb71702a9e1c78179cb39ccd13a086822484484fd1f8411cdfb4de06661f350"
+  },
+  "automatic_sav_sha256": "9e1cc6a3d4117c9385569a07113dfa896ab592e78fba05b528eaa96d632eb41f",
+  "manual_sav_sha256": "2b51308e8b5345ab5fec69de1f52aa0969f3c56711446f3e9981573dd0fb3a14",
+  "native": {
+    "compared_phases": 42549,
+    "complete_sav_elements": 9368,
+    "control_trace_digest": 9945348494718002360,
+    "defined_control_bit_checks": 595672,
+    "display_snapshots": 9,
+    "neural_output_stream": "hellohello friendgoodbyehello",
+    "passed": true,
+    "physical_display_bit_checks": 2304,
+    "save": "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/round2-accepted-h16-int5-q4-paired-mac2-low3/whole-sav/chat-byte-O4.sav",
+    "save_sha256": "2b51308e8b5345ab5fec69de1f52aa0969f3c56711446f3e9981573dd0fb3a14",
+    "seconds": 20.13
+  },
+  "release_promoted": false
+}

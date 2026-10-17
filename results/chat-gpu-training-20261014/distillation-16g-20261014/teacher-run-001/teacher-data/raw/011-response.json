@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-b677f370dd9cab5e",
+  "object": "chat.completion",
+  "created": 1791949298,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"is the sun a star\",\n      \"reply\": \"the sun is a star\"\n    },\n    {\n      \"prompt\": \"what kind of star is the sun\",\n      \"reply\": \"the sun is a star\"\n    },\n    {\n      \"prompt\": \"tell me about the sun\",\n      \"reply\": \"the sun is a star\"\n    },\n    {\n      \"prompt\": \"does the sun count as a star\",\n      \"reply\": \"the sun is a star\"\n    },\n    {\n      \"prompt\": \"i feel very tired\",\n      \"reply\": \"you can take a rest\"\n    },\n    {\n      \"prompt\": \"i am so sleepy right now\",\n      \"reply\": \"you can take a rest\"\n    },\n    {\n      \"prompt\": \"my body feels heavy and tired\",\n      \"reply\": \"you can take a rest\"\n    },\n    {\n      \"prompt\": \"i need to stop working\",\n      \"reply\": \"you can take a rest\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 214,
+    "total_tokens": 472,
+    "completion_tokens": 258,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

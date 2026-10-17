@@ -1,0 +1,5 @@
+{
+  "path": "/sys/fs/cgroup/system.slice/docker-4dd58ad4560fde2ab9b539e4ef9cab1fac531654e99ad554aff1fce8ae0eae37.scope",
+  "memory.max": "68719476736",
+  "memory.swap.max": "0"
+}

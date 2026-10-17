@@ -1,0 +1,19 @@
+{
+  "model": "qwen38-27b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You provide concise accurate answers for offline student model training."
+    },
+    {
+      "role": "user",
+      "content": "Answer these chat questions naturally and helpfully. Each answer must be a very short phrase of at most thirty two characters, using only lowercase English letters and spaces. Do not introduce a model brand or an explanation. No digits or punctuation inside answers. Return one JSON object with a samples array; each item contains the exact integer id and a reply string. Answer the question itself. Do not copy its wording. Questions: [{\"id\": 96, \"question\": \"what are you made of\"}, {\"id\": 97, \"question\": \"is this a real human chat\"}, {\"id\": 98, \"question\": \"tell me the color you love most\"}, {\"id\": 99, \"question\": \"which color do you pick\"}, {\"id\": 100, \"question\": \"what hue do you prefer\"}, {\"id\": 101, \"question\": \"say your favorite color\"}, {\"id\": 102, \"question\": \"how does a computer function\"}, {\"id\": 103, \"question\": \"explain what a computer is\"}]"
+    }
+  ],
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "max_tokens": 1024,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "files": {
+    "cgroup-final.json": "cc2c6c6738b499c67c8ca1123d4a76dd8bddfeeae2096193b45b086d01aea62e",
+    "cgroup-start.json": "9be49ee30e1bbdcb5676c94a52c49f308836c2472eac858256e27b7769034710",
+    "exact-integer-evaluation-summary.json": "6c18c53dc1aa43aa9fe3ff6194bd2249d7235fb1ef2baadb81141c7979b6a10d",
+    "fair-integer-comparison-summary.json": "d55442d4a51e9f81d83c2d241798168401fc24d99ae7cb4e9c211ae169077332",
+    "fair-integer-comparison.json": "e70d4a28c141f1518b9ee13c475c5b1ca0eb1c0ce032df369cd4ac835b0e7f04",
+    "framework-smoke.json": "c42aa0f605dfdedc04835d5c64cc2a8cd208668fc9447f75c3cc80fe1106651f",
+    "gpu-telemetry.csv": "adcc155db7ddd73078ccc65d0ecfa58876de3c56f96e0391642e3811c633b464",
+    "gpu0_full_30min_log.jsonl": "4e4caad02065ba7d1ab8593d875d8e1f3fd8abd1e6304aa5b1f9f3afa6591a32",
+    "gpu0_full_30min_report.json": "4291dbebfb0c460e8d91cc0ef22c6698bae7f8c8c10b4e0b3f3b9ff6b1bdae7b",
+    "phase-duration-ledger.json": "36e491b199f0bdfbd3db22248fde600bdfdbc7d410f137c5eaf358bdc05016fb",
+    "phase1_h24_int3_log.jsonl": "845cf380d7f980c9ec2d82fd84816ed2ee987a8501af6a0d943ee54a3759855c",
+    "phase1_h24_int3_start.json": "fec3cce135424b42627be494812ce2df20cc7d419ed02ab45545035d7325a478",
+    "phase1_h24_int3_weights.json": "f06930d316b8d808fd4e67c5a3a68805c1790b4df2ba67551136a50bbd66d837",
+    "phase2_h16_conditional_int4_log.jsonl": "9208fb22e8a47ff4b255266ae65735475a8e816968c4b37dbefa86a4f5d78b97",
+    "phase2_h16_conditional_int4_start.json": "e6f59a94e91764ad5e7612e38bed5800f514656320143c826a083f710d46bf1f",
+    "phase2_h16_conditional_int4_weights.json": "31ba9b60eadb599ac6425da531a1d29fcc2f4a112cb735153d15bb542fd7c0ae",
+    "phase2_original_training_script.py": "0605d77dd020345bb5ddcb6c7a97e4c6aee05e0c00beecc197adb9e441ef4bb7",
+    "phase2_transfer.json": "1727e004aa45e37c601e41d9c39dfbb4f37eae74999555811c9a765fc2cc9b42",
+    "phase3_h16_conditional_int5_log.jsonl": "9f3a5d50fff367882f079e83896c7dada837346dd23643c429eef13fddc8ef78",
+    "phase3_h16_conditional_int5_start.json": "e07fa22645e8ef465d70772d2b391b74de1b8e54b691fd86178c57a861bec837",
+    "phase3_transfer.json": "72aef405a7f01f11f43cb8b72de60ac47ffd973e39b01f9465cf44e98b63eb4f",
+    "repair_initial_weights.json": "7aec6390ba4e4b087218cfa9b2f1978bdd759e42bfea0383c99e82a7e2d319ad",
+    "repair_log.jsonl": "501f67813ad0a0a43c2aa57faf86890807b67647ff3e627d062a5165d17c048c",
+    "repair_start.json": "38cab4bf0848a5c41ccebc72f6dde8c6b017a99f2981543f0dd5383e9357d2c8",
+    "repair_training_report.json": "a209d7558c324608c6a702f536fc9546c55d8aeb2e0392dbf0ec114530245acf",
+    "requested_30min_training_report.json": "9b9f4f90b1b7dfa21d5ad7e6837691eb17ff7ef529885e15045c574725727eff"
+  },
+  "active_model_files": [
+    "../weights.json",
+    "../weights.v",
+    "../../chat_lm.v"
+  ],
+  "root_level_weight_copies_required": false
+}

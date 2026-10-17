@@ -1,11 +1,13 @@
 ﻿#pragma once
 #include <cmath>
+#include <array>
 #include <complex>
 #include <cstdint>
 #include <chrono>
 #include <cstdlib>
 #include <limits>
 #include <utility>
+#include <vector>
 #include <fast_io/fast_io_dsal/vector.h>
 
 #ifdef PHY_ENGINE_USE_MKL
@@ -312,27 +314,78 @@ namespace phy_engine
                 digital_update_tables.tables.insert(digital_update_tables.always_tables.begin(), digital_update_tables.always_tables.end());
             }
 
-            // Process pending nodes until the queue is empty (combinational settle in one tick).
-            // Use an iteration budget to avoid hanging on oscillating combinational loops.
+            // Each delta round reads one settled input snapshot. A reset path
+            // must not publish a new Q before a simultaneous clock event has
+            // sampled the old Q in another register. Stage combinational writes
+            // as well as explicit FF writes, then publish the round together.
             std::size_t iter_budget{10'000'000};
+            ::std::set<::phy_engine::model::node_t*> current_round{};
+            ::std::vector<::phy_engine::digital::digital_node_update_state> gate_states{};
             while(!digital_update_tables.tables.empty())
             {
-                if(iter_budget-- == 0) { break; }
-
-                auto it = digital_update_tables.tables.begin();
-                auto* node = *it;
-                digital_update_tables.tables.erase(it);
-
-                for(auto p: node->pins)
+                current_round.clear();
+                current_round.swap(digital_update_tables.tables);
+                gate_states.clear();
+                bool exhausted{};
+                for(auto event = current_round.begin(); event != current_round.end(); ++event)
                 {
-                    auto model{p->model};
-                    if(model->ptr->get_device_type() == ::phy_engine::model::model_device_type::digital) [[likely]]
+                    if(iter_budget == 0)
                     {
+                        digital_update_tables.tables.insert(event, current_round.end());
+                        exhausted = true;
+                        break;
+                    }
+                    --iter_budget;
+                    auto* node = *event;
+                    for(auto p: node->pins)
+                    {
+                        auto model{p->model};
+                        if(model->ptr->get_device_type() != ::phy_engine::model::model_device_type::digital) { continue; }
+                        auto const pins = model->ptr->generate_pin_view();
+                        ::std::array<::phy_engine::digital::digital_node_update_state, 16> local_states{};
+                        ::std::vector<::phy_engine::digital::digital_node_update_state> large_states{};
+                        auto* snapshots = local_states.data();
+                        if(pins.size > local_states.size()) { large_states.resize(pins.size); snapshots = large_states.data(); }
+                        ::std::size_t count{};
+                        for(::std::size_t i{}; i < pins.size; ++i)
+                        {
+                            auto* pin_node = pins.pins[i].nodes;
+                            if(pin_node && pin_node->num_of_analog_node == 0)
+                            { snapshots[count++] = {pin_node, pin_node->node_information.dn.state}; }
+                        }
                         auto const rt{
                             model->ptr->update_digital_clk(digital_update_tables, tr_duration, ::phy_engine::model::digital_update_method_t::update_table)};
                         if(rt.need_to_operate_analog_node) { digital_out.push_back(rt); }
+                        for(::std::size_t i{}; i < count; ++i)
+                        {
+                            auto const saved = snapshots[i];
+                            auto& state = saved.node->node_information.dn.state;
+                            if(state != saved.update_statement)
+                            {
+                                gate_states.push_back({saved.node, state});
+                                state = saved.update_statement;
+                            }
+                        }
                     }
                 }
+                for(auto const& update: gate_states)
+                {
+                    if(update.node->node_information.dn.state != update.update_statement)
+                    {
+                        update.node->node_information.dn.state = update.update_statement;
+                        digital_update_tables.tables.insert(update.node);
+                    }
+                }
+                for(auto const& update: digital_update_tables.deferred_states)
+                {
+                    if(update.node->node_information.dn.state != update.update_statement)
+                    {
+                        update.node->node_information.dn.state = update.update_statement;
+                        digital_update_tables.tables.insert(update.node);
+                    }
+                }
+                digital_update_tables.deferred_states.clear();
+                if(exhausted) { break; }
             }
         }
 
@@ -451,6 +504,7 @@ namespace phy_engine
             digital_out.clear();
             digital_update_tables.always_tables.clear();
             digital_update_tables.tables.clear();
+            digital_update_tables.deferred_states.clear();
 
             for(auto i: size_t_to_node_p) { i->node_information.an.voltage = {}; }
             node_counter = 0;
@@ -469,6 +523,7 @@ namespace phy_engine
         {
             digital_update_tables.always_tables.clear();
             digital_update_tables.tables.clear();
+            digital_update_tables.deferred_states.clear();
 
             // node
             node_counter = 0;

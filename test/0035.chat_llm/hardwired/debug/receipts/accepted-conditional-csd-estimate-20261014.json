@@ -1,0 +1,15 @@
+{
+  "scope": "Read-only CSD schedule estimate; no synthesis, runtime proof or model modification",
+  "weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "hidden": 16,
+  "nonzero_coefficients": {
+    "wh": 244,
+    "wc": 237,
+    "wo": 472
+  },
+  "routed_micro_subsequent_static_cycles": 1273,
+  "projected_fused_output_static_cycles": 1217,
+  "best_preserved_serial_static_cycles": 850,
+  "eligible_for_further_screening": false,
+  "reason": "CSD microterms of the accepted dense coefficients are slower than the preserved 850-clock serial derivative; skip area and conditional generator changes"
+}

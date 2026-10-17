@@ -232,10 +232,13 @@ int main()
     auto r = phy_lab_wrapper::pe_to_pl::convert(nl);
 
     assert(r.ex.type() == phy_lab_wrapper::experiment_type::circuit);
-    assert(r.ex.wires().empty());
+    assert(!r.ex.wires().empty()); // The asynchronous-reset bank has internal storage nets.
 
     // This is the number of non-VERILOG_* models added above.
-    assert(r.ex.elements().size() == 33);
+    assert(r.element_by_pe_model.size() == 33);
+    assert(r.ex.elements().size() == 48); // 14 shared reset-bank cells + one output mask.
+    for(auto const& warning:r.warnings)
+    { assert(warning.find("drops async reset")==std::string::npos); }
 
     for(auto const& e : r.ex.elements())
     {
@@ -245,4 +248,3 @@ int main()
 
     return 0;
 }
-

@@ -1,5 +1,6 @@
 #pragma once
 #include <set>
+#include <vector>
 
 #include "../../model/node/node.h"
 
@@ -18,6 +19,11 @@ namespace phy_engine::digital
 
         // Pending nodes scheduled for update in the current tick.
         ::std::set<::phy_engine::model::node_t*> tables{};
+
+        // Stateful outputs are published with the combinational outputs at the
+        // end of a delta round, after all simultaneous events have sampled the
+        // same old node values.
+        ::std::vector<digital_node_update_state> deferred_states{};
     };
 
     struct need_operate_analog_node_t

@@ -814,7 +814,7 @@ namespace phy_engine::phy_lab_wrapper::auto_layout
 
         inline bool is_input_like(std::string_view model_id) noexcept { return model_id == "Logic Input" || model_id == "8bit Input"; }
 
-        inline bool is_output_like(std::string_view model_id) noexcept { return model_id == "Logic Output" || model_id == "8bit Display"; }
+        inline bool is_output_like(std::string_view model_id) noexcept { return model_id == "Logic Output" || model_id == "Eight Bit Display" || model_id == "8bit Display"; }
 
         inline stats layout_cpu_hierarchical(experiment& ex, position corner0, position corner1, double z_fixed, options const& opt)
         {

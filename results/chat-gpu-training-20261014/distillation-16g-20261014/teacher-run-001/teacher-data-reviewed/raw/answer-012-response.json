@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-bc81f879281ac72d",
+  "object": "chat.completion",
+  "created": 1791949489,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"id\": 96,\n      \"reply\": \"code and data\"\n    },\n    {\n      \"id\": 97,\n      \"reply\": \"no it is an ai\"\n    },\n    {\n      \"id\": 98,\n      \"reply\": \"blue\"\n    },\n    {\n      \"id\": 99,\n      \"reply\": \"green\"\n    },\n    {\n      \"id\": 100,\n      \"reply\": \"red\"\n    },\n    {\n      \"id\": 101,\n      \"reply\": \"purple\"\n    },\n    {\n      \"id\": 102,\n      \"reply\": \"it processes data\"\n    },\n    {\n      \"id\": 103,\n      \"reply\": \"a machine that computes\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 254,
+    "total_tokens": 466,
+    "completion_tokens": 212,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

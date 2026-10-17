@@ -1,0 +1,21 @@
+{
+  "test/0035.chat_llm/hardwired/distillation/create_training_cgroup.py": "698fc74e92a8fb8acf502733375db757e2daf33f4690df8aceef4ec88857cc4c",
+  "test/0035.chat_llm/hardwired/distillation/resource_guard.py": "bfee54c2861089bd7e0dd1ca1201c3058e6d2ac18f8caf5e701d26cb6aff75e3",
+  "test/0035.chat_llm/hardwired/distillation/evaluate_frozen.py": "be408a2c7a2d8416e79f6210f4d222e1f7f0a1bbcb38671046efe42b78b8d500",
+  "test/0035.chat_llm/hardwired/distillation/run_linux_pipeline.py": "76181e780130e454643a97ed82911602ca2b537267fab1758bfa9b933a7b077f",
+  "test/0035.chat_llm/hardwired/distillation/test_teacher_filter.py": "f588f7b83387bb82287f821120c5b1a57b238aa7485c98cf4bcd06c85c049a15",
+  "test/0035.chat_llm/hardwired/distillation/train_distilled_tiny.py": "91ccee25ca8697815f7292072982ba2ff577a05620fa1d98d9852e9748b37fb4",
+  "test/0035.chat_llm/hardwired/distillation/teacher_runtime.py": "da759ef5bce044579d418ce3f241a6d97ddb758bc193a16fc36eb41ad73b415f",
+  "test/0035.chat_llm/hardwired/distillation/generate_teacher_data.py": "254e7e90db33607755b632206b799d8c8db3dd53e9da7c4b91395fabe65a7688",
+  "test/0035.chat_llm/train_model_torch.py": "dd88ab5500f2b79ef2c12fa376c40307ba6f43f56567f6aa44f1b31c47ef0412",
+  "test/0035.chat_llm/finetune_context_torch.py": "4efdc441dcddf5c1d1674b5356e21b3f6b8edf8e546133eb91abcdd91aa61e50",
+  "test/0035.chat_llm/hardwired/model_contract.py": "2de013827694047ec0ac87b8a10dbe4a61bd719c218740bc0b6c65d3bd7fae9f",
+  "test/0035.chat_llm/model/weights.json": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "test/0035.chat_llm/model/corpus.tsv": "1b856cd3a69cf2c7ef22bd1f50488a4e66a92b6004a2d9aaa65c2bcd50095eaa",
+  "test/0035.chat_llm/model/training_corpus.tsv": "823e5722ab03926e10696e6cd9767007d01ddf3f2655bb9c71b038028ff92cc6",
+  "test/0035.chat_llm/hardwired/verification/prove_student_forward.py": "744f6d6722e849b1eba2e17f90398e838849e845fb1e00424f18031424d3dc75",
+  "test/0035.chat_llm/hardwired/verification/verify_hardwired.py": "eab13aecadf25717c5624caf1dccd819ceeb97568f531ee1266558a543114a9d",
+  "results/chat-gpu-training-20261014/distillation-16g-20261014/teacher-run-001/teacher-data-reviewed/teacher-train.tsv": "5048070694ce6f0fa318345093ef0ffbb6aee04a6355107a9b4a922ea238e5fd",
+  "results/chat-gpu-training-20261014/distillation-16g-20261014/teacher-run-001/teacher-data-reviewed/teacher-holdout.tsv": "7a31630ce3ec5a092b0f6a53845c10d46c0ac71349ee989f5ffd685cc43227d5",
+  "results/chat-gpu-training-20261014/distillation-16g-20261014/teacher-run-001/teacher-data-reviewed/teacher-data-report.json": "9393cefda4ccd7699ec3a6a782131085f8442a4e58aafe73478b6ec9b0618113"
+}

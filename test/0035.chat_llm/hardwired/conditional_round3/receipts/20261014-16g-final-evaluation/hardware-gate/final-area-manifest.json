@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "seed": 2049,
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "variants": [
+        {
+          "name": "partial8-low2-automatic_sav",
+          "whole_sav_components": 9867,
+          "equivalence_passed": true,
+          "physical_weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+          "input_token_cycles": 178,
+          "cold_first_output_cycles": 498,
+          "steady_output_token_cycles": 426,
+          "sav_path": "partial8-low2-whole-sav/chat-byte-O4-automatic.sav",
+          "sav_sha256": "5ea1f2a9fa41434d84757e1b4fcd40d0079c74e8cce3849ff5eba679ffbc7a80",
+          "core_path": "partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+          "core_sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515",
+          "binary_path": "../../../../build-embedded/share-zero-width-fixed/verilog2plsav",
+          "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+          "equivalence_report_path": "seed2049-automatic-equivalence.json",
+          "equivalence_report_sha256": "6df73076633146a4152dec904a79d41176d1aed5fdaeb010aedf94dd8ab4def3"
+        },
+        {
+          "name": "partial8-low2-manual_sav",
+          "whole_sav_components": 9865,
+          "equivalence_passed": true,
+          "physical_weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+          "input_token_cycles": 178,
+          "cold_first_output_cycles": 498,
+          "steady_output_token_cycles": 426,
+          "sav_path": "partial8-low2-whole-sav/chat-byte-O4.sav",
+          "sav_sha256": "cdced5431a3bc0c3e7406cd8fd0cfb7f93120663cb309b03038242251b4dd830",
+          "core_path": "partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+          "core_sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515",
+          "binary_path": "../../../../build-embedded/share-zero-width-fixed/verilog2plsav",
+          "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+          "equivalence_report_path": "../round3-restart-20261014-1521/model-equivalence/seed2049-partial8-low2.json",
+          "equivalence_report_sha256": "4ee2650d4905e4259e217f8799e0e18277da7fd97b2dea83a2ad04f8179df9da"
+        }
+      ]
+    },
+    {
+      "seed": 2050,
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "variants": [
+        {
+          "name": "partial8-low2-automatic_sav",
+          "whole_sav_components": 9867,
+          "equivalence_passed": true,
+          "physical_weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+          "input_token_cycles": 178,
+          "cold_first_output_cycles": 498,
+          "steady_output_token_cycles": 426,
+          "sav_path": "partial8-low2-whole-sav/chat-byte-O4-automatic.sav",
+          "sav_sha256": "5ea1f2a9fa41434d84757e1b4fcd40d0079c74e8cce3849ff5eba679ffbc7a80",
+          "core_path": "partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+          "core_sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515",
+          "binary_path": "../../../../build-embedded/share-zero-width-fixed/verilog2plsav",
+          "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+          "equivalence_report_path": "seed2050-automatic-equivalence.json",
+          "equivalence_report_sha256": "7db344b4ee8e83233b0dcd0fd5973d5aa805ddf9b442908854659cf43af2ccc4"
+        },
+        {
+          "name": "partial8-low2-manual_sav",
+          "whole_sav_components": 9865,
+          "equivalence_passed": true,
+          "physical_weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+          "input_token_cycles": 178,
+          "cold_first_output_cycles": 498,
+          "steady_output_token_cycles": 426,
+          "sav_path": "partial8-low2-whole-sav/chat-byte-O4.sav",
+          "sav_sha256": "cdced5431a3bc0c3e7406cd8fd0cfb7f93120663cb309b03038242251b4dd830",
+          "core_path": "partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+          "core_sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515",
+          "binary_path": "../../../../build-embedded/share-zero-width-fixed/verilog2plsav",
+          "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+          "equivalence_report_path": "../round3-restart-20261014-1521/model-equivalence/seed2050-partial8-low2.json",
+          "equivalence_report_sha256": "18dab56cb49346b7f5d4591d0a08592ce479bddbff5ed8d3f99d28d130828502"
+        }
+      ]
+    }
+  ],
+  "physical_hardware_manifest_sha256": "41f644ec3e47c803d33557c966da25663737869712c3b62364b035d4ab025035",
+  "training_validation_ranking_sha256": "77e7c255f5e33782a940f541f98655d50b3c030f0ad85933be3f458db678ae9c",
+  "heldout_evaluation_not_started": true,
+  "area_limit": 10000
+}

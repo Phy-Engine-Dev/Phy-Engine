@@ -1,0 +1,291 @@
+[
+  {
+    "prompt": "hi",
+    "input_tokens": [
+      7,
+      8,
+      27
+    ],
+    "output_tokens": [
+      7,
+      4,
+      11,
+      11,
+      14,
+      28
+    ],
+    "text": "hello",
+    "intrinsic_eos": true
+  },
+  {
+    "prompt": "hello",
+    "input_tokens": [
+      7,
+      4,
+      11,
+      11,
+      14,
+      27
+    ],
+    "output_tokens": [
+      7,
+      4,
+      11,
+      11,
+      14,
+      26,
+      5,
+      17,
+      8,
+      4,
+      13,
+      3,
+      28
+    ],
+    "text": "hello friend",
+    "intrinsic_eos": true
+  },
+  {
+    "prompt": "how are you",
+    "input_tokens": [
+      7,
+      14,
+      22,
+      26,
+      0,
+      17,
+      4,
+      26,
+      24,
+      14,
+      20,
+      27
+    ],
+    "output_tokens": [
+      8,
+      26,
+      0,
+      12,
+      26,
+      5,
+      8,
+      13,
+      4,
+      28
+    ],
+    "text": "i am fine",
+    "intrinsic_eos": true
+  },
+  {
+    "prompt": "who are you",
+    "input_tokens": [
+      22,
+      7,
+      14,
+      26,
+      0,
+      17,
+      4,
+      26,
+      24,
+      14,
+      20,
+      27
+    ],
+    "output_tokens": [
+      8,
+      26,
+      0,
+      12,
+      26,
+      0,
+      26,
+      19,
+      8,
+      13,
+      24,
+      26,
+      11,
+      0,
+      13,
+      6,
+      20,
+      0,
+      6,
+      4,
+      26,
+      12,
+      14,
+      3,
+      4,
+      11,
+      28
+    ],
+    "text": "i am a tiny language model",
+    "intrinsic_eos": true
+  },
+  {
+    "prompt": "thanks",
+    "input_tokens": [
+      19,
+      7,
+      0,
+      13,
+      10,
+      18,
+      27
+    ],
+    "output_tokens": [
+      24,
+      14,
+      20,
+      26,
+      0,
+      17,
+      4,
+      26,
+      22,
+      4,
+      11,
+      2,
+      14,
+      12,
+      4,
+      28
+    ],
+    "text": "you are welcome",
+    "intrinsic_eos": true
+  },
+  {
+    "prompt": "one plus one",
+    "input_tokens": [
+      14,
+      13,
+      4,
+      26,
+      15,
+      11,
+      20,
+      18,
+      26,
+      14,
+      13,
+      4,
+      27
+    ],
+    "output_tokens": [
+      19,
+      22,
+      14,
+      28
+    ],
+    "text": "two",
+    "intrinsic_eos": true
+  },
+  {
+    "prompt": "bye",
+    "input_tokens": [
+      1,
+      24,
+      4,
+      27
+    ],
+    "output_tokens": [
+      6,
+      14,
+      14,
+      3,
+      1,
+      24,
+      4,
+      28
+    ],
+    "text": "goodbye",
+    "intrinsic_eos": true
+  },
+  {
+    "prompt": "i feel tired",
+    "input_tokens": [
+      8,
+      26,
+      5,
+      4,
+      4,
+      11,
+      26,
+      19,
+      8,
+      17,
+      4,
+      3,
+      27
+    ],
+    "output_tokens": [
+      24,
+      14,
+      20,
+      26,
+      2,
+      0,
+      13,
+      26,
+      19,
+      0,
+      10,
+      4,
+      26,
+      0,
+      26,
+      17,
+      4,
+      18,
+      19,
+      28
+    ],
+    "text": "you can take a rest",
+    "intrinsic_eos": true
+  },
+  {
+    "prompt": "hello there",
+    "input_tokens": [
+      7,
+      4,
+      11,
+      11,
+      14,
+      26,
+      19,
+      7,
+      4,
+      17,
+      4,
+      27
+    ],
+    "output_tokens": [
+      7,
+      4,
+      11,
+      2,
+      26,
+      0,
+      17,
+      4,
+      26,
+      22,
+      4,
+      11,
+      2,
+      10,
+      0,
+      24,
+      4,
+      13,
+      8,
+      12,
+      4,
+      28
+    ],
+    "text": "helc are welckayenime",
+    "intrinsic_eos": true
+  }
+]

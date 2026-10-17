@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "unit": "phyengine-chat-training16-20261014.slice",
+  "runtime_unit": "/run/user/1000/systemd/user/phyengine-chat-training16-20261014.slice",
+  "parent": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+  "fields": {
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.current": "0",
+    "memory.peak": "0",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "shared_parent_total_memory_bytes": 17179869184,
+  "swap_bytes": 0,
+  "script_sha256": "698fc74e92a8fb8acf502733375db757e2daf33f4690df8aceef4ec88857cc4c"
+}

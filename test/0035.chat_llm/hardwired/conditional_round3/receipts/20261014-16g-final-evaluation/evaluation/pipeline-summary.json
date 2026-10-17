@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "stage": "evaluate",
+  "source_maps_equal": true,
+  "accepted_model_preserved": true,
+  "memory_limit_bytes": 17179869184,
+  "memory_swap_max": 0,
+  "heldout_opened": true,
+  "no_automatic_model_promotion": true
+}

@@ -58,6 +58,6 @@ inline constexpr ::std::string_view jk_flipflop = "JK Flipflop";
 inline constexpr ::std::string_view counter = "Counter";
 inline constexpr ::std::string_view random_generator = "Random Generator";
 inline constexpr ::std::string_view eight_bit_input = "8bit Input";
-inline constexpr ::std::string_view eight_bit_display = "8bit Display";
+inline constexpr ::std::string_view eight_bit_display = "Eight Bit Display";
 inline constexpr ::std::string_view schmitt_trigger = "Schmitt Trigger";
 }  // namespace phy_engine::phy_lab_wrapper::pl_model_id

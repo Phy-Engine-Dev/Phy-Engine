@@ -1,0 +1,66 @@
+{
+  "TRAINING-REPORT.md": {
+    "sha256": "8d3a4899cca952434206748c9faffe08d27d3b6acacca91da5ceeff7d356e0a0",
+    "bytes": 8192
+  },
+  "evaluation/actual-area-audit.json": {
+    "sha256": "46772404bf9e7a45178b70a82840c36eaaf6746943d732dd2e97d5683dc22401",
+    "bytes": 4636
+  },
+  "evaluation/cgroup-final.json": {
+    "sha256": "940f36bea83717798dbab7e6feba1e11c68d930c78b9a543c873e19e5b62f180",
+    "bytes": 896
+  },
+  "evaluation/cgroup-start.json": {
+    "sha256": "940f36bea83717798dbab7e6feba1e11c68d930c78b9a543c873e19e5b62f180",
+    "bytes": 896
+  },
+  "evaluation/final-evaluation/heldout-report.json": {
+    "sha256": "3d800ba08cf88d99d25d53e3a5470d2961eb8c4e6105297dcee6926e5647c993",
+    "bytes": 152807
+  },
+  "evaluation/pipeline-summary.json": {
+    "sha256": "394f75574d5ea0592334e0f452a4d833619ed44b758c84f55c53bfce52d4f119",
+    "bytes": 236
+  },
+  "evaluation/source-after.sha256.json": {
+    "sha256": "e245adaad318fc4a2576f67c90bf23636273fe768356aad3511d53d397fc2ce4",
+    "bytes": 3120
+  },
+  "evaluation/source-before.sha256.json": {
+    "sha256": "e245adaad318fc4a2576f67c90bf23636273fe768356aad3511d53d397fc2ce4",
+    "bytes": 3120
+  },
+  "evaluation/validation-selection.json": {
+    "sha256": "4b73077d01756b8ace4ae4f4d750d9a762f4b74e953f7c514ba7b52459548198",
+    "bytes": 4065
+  },
+  "final-acceptance.json": {
+    "sha256": "2201ad544a87f7e2c106e754dcc775c7102e289c65c80f8602eee687f6ed8a03",
+    "bytes": 5656
+  },
+  "hardware-gate/artifact-copy-index.json": {
+    "sha256": "b42e0138e296451fded73731bdd665cf93842b476e2eaf0e16364d9ba41c323c",
+    "bytes": 5505
+  },
+  "hardware-gate/equivalence/seed2049-automatic-equivalence.json": {
+    "sha256": "6df73076633146a4152dec904a79d41176d1aed5fdaeb010aedf94dd8ab4def3",
+    "bytes": 1366
+  },
+  "hardware-gate/equivalence/seed2049-partial8-low2.json": {
+    "sha256": "4ee2650d4905e4259e217f8799e0e18277da7fd97b2dea83a2ad04f8179df9da",
+    "bytes": 10220
+  },
+  "hardware-gate/equivalence/seed2050-automatic-equivalence.json": {
+    "sha256": "7db344b4ee8e83233b0dcd0fd5973d5aa805ddf9b442908854659cf43af2ccc4",
+    "bytes": 1366
+  },
+  "hardware-gate/equivalence/seed2050-partial8-low2.json": {
+    "sha256": "18dab56cb49346b7f5d4591d0a08592ce479bddbff5ed8d3f99d28d130828502",
+    "bytes": 10220
+  },
+  "hardware-gate/final-area-manifest.json": {
+    "sha256": "af061876c174a5f1219eac1e8dc280d6d6f82db4ef262ab893c5cb02a7681141",
+    "bytes": 4999
+  }
+}

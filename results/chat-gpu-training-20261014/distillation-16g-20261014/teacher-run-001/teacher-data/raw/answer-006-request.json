@@ -1,0 +1,19 @@
+{
+  "model": "qwen38-27b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You provide concise accurate answers for offline student model training."
+    },
+    {
+      "role": "user",
+      "content": "Answer these chat questions naturally and helpfully. Each answer must be a very short phrase of at most thirty two characters, using only lowercase English letters and spaces. Do not introduce a model brand or an explanation. No digits or punctuation inside answers. Return one JSON object with a samples array; each item contains the exact integer id and a reply string. Answer the question itself. Do not copy its wording. Questions: [{\"id\": 48, \"question\": \"can i have one\"}, {\"id\": 49, \"question\": \"are you sure\"}, {\"id\": 50, \"question\": \"define a dog for me\"}, {\"id\": 51, \"question\": \"what category is a dog\"}, {\"id\": 52, \"question\": \"how do you classify a dog\"}, {\"id\": 53, \"question\": \"how do you feel about games\"}, {\"id\": 54, \"question\": \"do you think games are nice\"}, {\"id\": 55, \"question\": \"what is your take on games\"}]"
+    }
+  ],
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "max_tokens": 1024,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

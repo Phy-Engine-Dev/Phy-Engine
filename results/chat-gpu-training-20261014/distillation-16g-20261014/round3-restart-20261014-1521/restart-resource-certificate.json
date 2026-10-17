@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "checked_utc": "2026-10-14T07:26:18.061042+00:00",
+  "boot_id": "518a7b26-33dd-4044-9456-93e75aac9b63",
+  "container_id": "b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f",
+  "container_pid": 16398,
+  "shared_parent": {
+    "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.current": "914604032",
+    "memory.peak": "919961600",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.current": "0"
+  },
+  "framework_leaf": {
+    "path": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f.scope",
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.current": "902991872",
+    "memory.peak": "906665984",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory.swap.current": "0"
+  },
+  "source_sha256": {
+    "test/0035.chat_llm/hardwired/conditional_round3/train_sequence_warmstart.py": "73d1aae4e9dc22b91179d687e1739eb6b4ca3a96c1d05b0afbcf336154cbb129",
+    "test/0035.chat_llm/hardwired/conditional_round3/resource_guard_sequence.py": "3105ad6aabc77b4e7912108a27bda55aca5c1b29f1b831116efbf6f64cbea2bf",
+    "test/0035.chat_llm/hardwired/conditional_round3/parallel_sequence.py": "8d609557139a8eb0d1636bb94eee65ab53ef3e168a72f377e4c54a48086fd2b6",
+    "test/0035.chat_llm/hardwired/conditional_round3/run_linux_sequence.py": "f757e39feb3d25080bb956465d24ba51717fa779bef32637d8cb919c3886f52c",
+    "test/0035.chat_llm/hardwired/verification/prove_sequence_forward.py": "5dcc7b415fa2338bdb63c41ad2d02f37ab78d294dd3dbc44871a657fff14985a",
+    "test/0035.chat_llm/hardwired/verification/prove_sequence_training.py": "aa34043f8f627a9568ff90922738b5fa8fd29f5dff7e8dcc63646026e14ad481"
+  },
+  "new_optimizer_work_started": false
+}

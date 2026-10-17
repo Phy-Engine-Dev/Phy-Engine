@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-a9305ab6aa535bf7",
+  "object": "chat.completion",
+  "created": 1791949255,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"how do you feel about games\",\n      \"reply\": \"games are fun\"\n    },\n    {\n      \"prompt\": \"do you think games are nice\",\n      \"reply\": \"games are fun\"\n    },\n    {\n      \"prompt\": \"what is your take on games\",\n      \"reply\": \"games are fun\"\n    },\n    {\n      \"prompt\": \"are games worth playing\",\n      \"reply\": \"games are fun\"\n    },\n    {\n      \"prompt\": \"i am leaving now\",\n      \"reply\": \"goodbye\"\n    },\n    {\n      \"prompt\": \"see you later\",\n      \"reply\": \"goodbye\"\n    },\n    {\n      \"prompt\": \"time to go\",\n      \"reply\": \"goodbye\"\n    },\n    {\n      \"prompt\": \"i have to leave\",\n      \"reply\": \"goodbye\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 199,
+    "total_tokens": 428,
+    "completion_tokens": 229,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

@@ -1,0 +1,49 @@
+{
+  "source_architecture": "H16 conditional encoder/decoder int4 Q3",
+  "target_architecture": "same H16 conditional encoder/decoder int5 Q4; preserve all encoder/decoder and reply-position parameters",
+  "credited_actual_optimizer_seconds": 1380.4445387609712,
+  "source_phase_actual_optimizer_seconds": 510.3092015100028,
+  "source_last_metric": {
+    "step": 13661,
+    "actual_optimizer_seconds": 510.3092015100028,
+    "elapsed_seconds": 511.0337657360001,
+    "loss": 1.316824197769165,
+    "qat": true,
+    "validation_exact": 10,
+    "validation_examples": 199,
+    "validation_token_accuracy": 0.5359817743301392
+  },
+  "weights_file": "/results/h16-conditional-int4/candidate-weights.json",
+  "weights_sha256": "31ba9b60eadb599ac6425da531a1d29fcc2f4a112cb735153d15bb542fd7c0ae",
+  "checkpoint_file": "/results/h16-conditional-int4/best.pt",
+  "checkpoint_sha256": "11ac8dfdfe1aa84fa3acdf32af6432147c25be78fe8a72a27c3e0f506dd85a0d",
+  "source_script_sha256": "0605d77dd020345bb5ddcb6c7a97e4c6aee05e0c00beecc197adb9e441ef4bb7",
+  "previous_phase": {
+    "source_architecture": "H24 Elman RNN int3 Q2",
+    "target_architecture": "H16 prompt encoder/conditional decoder int4 Q3; retain first sixteen units, add six reply-position embeddings",
+    "credited_actual_optimizer_seconds": 870.1353372509683,
+    "source_last_metric": {
+      "step": 56347,
+      "actual_optimizer_seconds": 870.1353372509683,
+      "elapsed_seconds": 871.0824943300001,
+      "loss": 0.8194999098777771,
+      "qat": true,
+      "validation_exact": 5,
+      "validation_examples": 199,
+      "validation_token_accuracy": 0.7372191548347473
+    },
+    "weights_file": "/results/h24-int3/candidate-weights.json",
+    "weights_sha256": "f06930d316b8d808fd4e67c5a3a68805c1790b4df2ba67551136a50bbd66d837",
+    "checkpoint_file": "/results/h24-int3/best.pt",
+    "checkpoint_sha256": "5792bc3df4ef9a371583c38c65983b96432a58c26d480bf1dbe316b838d69ead",
+    "source_script_sha256": "dd88ab5500f2b79ef2c12fa376c40307ba6f43f56567f6aa44f1b31c47ef0412",
+    "transfer_utc": "2026-10-13T12:00:00.577508+00:00",
+    "remaining_actual_optimizer_seconds": 929.8646627490317,
+    "quantization_transfer": "Dequantize Q2 values, crop Wx/Wh/Bh/Wo to first sixteen units, preserve Bo, train Q3 int4 with STE. Adam state reinitialized. Weight precision and decoder architecture changed as a documented training phase.",
+    "terminated_process": 156
+  },
+  "transfer_utc": "2026-10-13T12:09:07.859953+00:00",
+  "remaining_actual_optimizer_seconds": 419.5554612390288,
+  "quantization_transfer": "Dequantize learned Q3 core and WP weights, retain all sixteen units, continue finer Q4 int5 STE. Adam state reinitialized.",
+  "terminated_process": 597
+}

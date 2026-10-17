@@ -1,0 +1,76 @@
+{
+  "selected_seed": 2049,
+  "candidates": [
+    {
+      "seed": 2049,
+      "weights": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/sequence-round3-run-002/student-2049/weights.json",
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "training_report_sha256": "3a26e675a7f76c5ea551041859d53e8cbe7fbdca79177c55b0195fef00323254",
+      "canonical_exact": 5,
+      "validation_exact": 25,
+      "validation_negative_log_likelihood": 1.3430882692337036,
+      "actual_optimizer_seconds": 1800.0012942119654,
+      "selected_checkpoint_optimizer_seconds": 0.0,
+      "weight_bits": 6,
+      "weight_fraction_bits": 5
+    },
+    {
+      "seed": 2050,
+      "weights": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/sequence-round3-run-002/student-2050/weights.json",
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "training_report_sha256": "b4b3451ee7273cb71a5bbcf6c56da5e20747607698bef3d19047d3452872d654",
+      "canonical_exact": 5,
+      "validation_exact": 25,
+      "validation_negative_log_likelihood": 1.3430882692337036,
+      "actual_optimizer_seconds": 1800.0009531300109,
+      "selected_checkpoint_optimizer_seconds": 0.0,
+      "weight_bits": 6,
+      "weight_fraction_bits": 5
+    }
+  ],
+  "frozen_utc": "2026-10-14T08:08:55.598995+00:00",
+  "selection_uses_only_train_and_validation": true,
+  "canonical_product_eligible": true,
+  "actual_whole_sav_area_eligible": true,
+  "validation_ranking_sha256": "77e7c255f5e33782a940f541f98655d50b3c030f0ad85933be3f458db678ae9c",
+  "actual_area_manifest_sha256": "af061876c174a5f1219eac1e8dc280d6d6f82db4ef262ab893c5cb02a7681141",
+  "accepted_baseline_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "teacher_holdout_sha256": "7a31630ce3ec5a092b0f6a53845c10d46c0ac71349ee989f5ffd685cc43227d5",
+  "selected_actual_area_variants": [
+    {
+      "name": "partial8-low2-automatic_sav",
+      "whole_sav_components": 9867,
+      "equivalence_passed": true,
+      "physical_weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+      "input_token_cycles": 178,
+      "cold_first_output_cycles": 498,
+      "steady_output_token_cycles": 426,
+      "sav_path": "partial8-low2-whole-sav/chat-byte-O4-automatic.sav",
+      "sav_sha256": "5ea1f2a9fa41434d84757e1b4fcd40d0079c74e8cce3849ff5eba679ffbc7a80",
+      "core_path": "partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+      "core_sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515",
+      "binary_path": "../../../../build-embedded/share-zero-width-fixed/verilog2plsav",
+      "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+      "equivalence_report_path": "seed2049-automatic-equivalence.json",
+      "equivalence_report_sha256": "6df73076633146a4152dec904a79d41176d1aed5fdaeb010aedf94dd8ab4def3"
+    },
+    {
+      "name": "partial8-low2-manual_sav",
+      "whole_sav_components": 9865,
+      "equivalence_passed": true,
+      "physical_weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+      "input_token_cycles": 178,
+      "cold_first_output_cycles": 498,
+      "steady_output_token_cycles": 426,
+      "sav_path": "partial8-low2-whole-sav/chat-byte-O4.sav",
+      "sav_sha256": "cdced5431a3bc0c3e7406cd8fd0cfb7f93120663cb309b03038242251b4dd830",
+      "core_path": "partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+      "core_sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515",
+      "binary_path": "../../../../build-embedded/share-zero-width-fixed/verilog2plsav",
+      "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+      "equivalence_report_path": "../round3-restart-20261014-1521/model-equivalence/seed2049-partial8-low2.json",
+      "equivalence_report_sha256": "4ee2650d4905e4259e217f8799e0e18277da7fd97b2dea83a2ad04f8179df9da"
+    }
+  ],
+  "no_test_based_switching": true
+}

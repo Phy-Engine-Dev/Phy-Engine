@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "timestamp_utc": "2026-10-14T04:35:34.293275+00:00",
+  "memory_limit_bytes": 17179869184,
+  "swap_limit_bytes": 0,
+  "all_new_teacher_and_student_jobs_share_one_parent": true,
+  "parent": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+  "parent_fields": {
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.current": "10245550080",
+    "memory.peak": "17184137216",
+    "memory.swap.current": "0",
+    "memory.events": "low 0\nhigh 0\nmax 4681\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "framework_leaf": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f.scope",
+  "framework_fields": {
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.current": "1242603520",
+    "memory.peak": "4154114048",
+    "memory.swap.current": "0",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "training_audit_sha256": "85e41505ac0f938831c1fd38d8c34f10279ccbbb09bdf811d6beb471d998a93d",
+  "authorized_v100_uuids": [
+    "GPU-d9f81762-6dcc-0537-8ee0-06c789fb7287",
+    "GPU-7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c"
+  ],
+  "post_training_v100_compute_processes": [],
+  "scope": "This run: teacher distillation, old-budget continuation and both new1800-second students. Earlier64GiB historical runs are preserved separately; native functional compiler tests retain their authorized64GiB boundary."
+}

@@ -1,0 +1,339 @@
+{
+  "passed": true,
+  "scope": "Exact model arithmetic rescale and immutable existing RTL/native hardware binding only; no new training, quality improvement, synthesis or replay claim",
+  "physical_model_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "logical_model_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+  "physical_format": {
+    "weight_bits": 5,
+    "weight_fraction_bits": 4
+  },
+  "logical_format": {
+    "weight_bits": 6,
+    "weight_fraction_bits": 5
+  },
+  "physical_core_rom_and_sav_unchanged": true,
+  "native_acceptance_reused_only_for_same_sav": true,
+  "logical_model_rejected_unless_all_seven_tensors_exact_double": true,
+  "legal_reply_token_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28
+  ],
+  "special_tokens": {
+    "separator": 27,
+    "eos": 28,
+    "bos": 29
+  },
+  "maximum_outputs_including_eos": 64,
+  "native_bound_source_roles": {
+    "physical_weights": "test/0035.chat_llm/model/weights.json",
+    "core": "test/0035.chat_llm/chat_lm.v",
+    "rom": "test/0035.chat_llm/model/weights.v"
+  },
+  "native_compared_phases": 36525,
+  "whole_sav_components": 9865,
+  "arithmetic": {
+    "tensor_exact_double_checks": {
+      "wx": 480,
+      "wh": 256,
+      "bh": 16,
+      "wo": 480,
+      "bo": 30,
+      "wp": 96,
+      "wc": 256
+    },
+    "total_coefficients": 1614,
+    "signed_raw_floor_checks": 65536,
+    "full_domain_floor_checks_use_unbounded_integer_algebra": true,
+    "finite_hardware_rounding_ranges_checked_separately": true,
+    "q6_clip_checks": 65536,
+    "negative_half_tie_checks": 2048,
+    "positive_half_tie_checks": 2048,
+    "reachable_prefix_interval_checks": 777630,
+    "reachable_physical_prefix_bounds": {
+      "encoder": [
+        -8567,
+        8027
+      ],
+      "decoder": [
+        -11342,
+        12005
+      ],
+      "scores": [
+        -15271,
+        16294
+      ]
+    },
+    "score_interval_bounds": [
+      {
+        "token": 0,
+        "physical_minimum": -12669,
+        "physical_maximum": 14128,
+        "logical_minimum": -25338,
+        "logical_maximum": 28256
+      },
+      {
+        "token": 1,
+        "physical_minimum": -11842,
+        "physical_maximum": 9748,
+        "logical_minimum": -23684,
+        "logical_maximum": 19496
+      },
+      {
+        "token": 2,
+        "physical_minimum": -12411,
+        "physical_maximum": 10576,
+        "logical_minimum": -24822,
+        "logical_maximum": 21152
+      },
+      {
+        "token": 3,
+        "physical_minimum": -11539,
+        "physical_maximum": 13480,
+        "logical_minimum": -23078,
+        "logical_maximum": 26960
+      },
+      {
+        "token": 4,
+        "physical_minimum": -13302,
+        "physical_maximum": 13876,
+        "logical_minimum": -26604,
+        "logical_maximum": 27752
+      },
+      {
+        "token": 5,
+        "physical_minimum": -13597,
+        "physical_maximum": 11549,
+        "logical_minimum": -27194,
+        "logical_maximum": 23098
+      },
+      {
+        "token": 6,
+        "physical_minimum": -15271,
+        "physical_maximum": 14193,
+        "logical_minimum": -30542,
+        "logical_maximum": 28386
+      },
+      {
+        "token": 7,
+        "physical_minimum": -14162,
+        "physical_maximum": 13651,
+        "logical_minimum": -28324,
+        "logical_maximum": 27302
+      },
+      {
+        "token": 8,
+        "physical_minimum": -13410,
+        "physical_maximum": 12117,
+        "logical_minimum": -26820,
+        "logical_maximum": 24234
+      },
+      {
+        "token": 9,
+        "physical_minimum": -14184,
+        "physical_maximum": 12105,
+        "logical_minimum": -28368,
+        "logical_maximum": 24210
+      },
+      {
+        "token": 10,
+        "physical_minimum": -12324,
+        "physical_maximum": 10282,
+        "logical_minimum": -24648,
+        "logical_maximum": 20564
+      },
+      {
+        "token": 11,
+        "physical_minimum": -12389,
+        "physical_maximum": 14408,
+        "logical_minimum": -24778,
+        "logical_maximum": 28816
+      },
+      {
+        "token": 12,
+        "physical_minimum": -12640,
+        "physical_maximum": 14411,
+        "logical_minimum": -25280,
+        "logical_maximum": 28822
+      },
+      {
+        "token": 13,
+        "physical_minimum": -12418,
+        "physical_maximum": 13109,
+        "logical_minimum": -24836,
+        "logical_maximum": 26218
+      },
+      {
+        "token": 14,
+        "physical_minimum": -13498,
+        "physical_maximum": 14061,
+        "logical_minimum": -26996,
+        "logical_maximum": 28122
+      },
+      {
+        "token": 15,
+        "physical_minimum": -11701,
+        "physical_maximum": 9635,
+        "logical_minimum": -23402,
+        "logical_maximum": 19270
+      },
+      {
+        "token": 16,
+        "physical_minimum": -11135,
+        "physical_maximum": 9058,
+        "logical_minimum": -22270,
+        "logical_maximum": 18116
+      },
+      {
+        "token": 17,
+        "physical_minimum": -13256,
+        "physical_maximum": 11128,
+        "logical_minimum": -26512,
+        "logical_maximum": 22256
+      },
+      {
+        "token": 18,
+        "physical_minimum": -10654,
+        "physical_maximum": 11444,
+        "logical_minimum": -21308,
+        "logical_maximum": 22888
+      },
+      {
+        "token": 19,
+        "physical_minimum": -11370,
+        "physical_maximum": 13014,
+        "logical_minimum": -22740,
+        "logical_maximum": 26028
+      },
+      {
+        "token": 20,
+        "physical_minimum": -12493,
+        "physical_maximum": 12018,
+        "logical_minimum": -24986,
+        "logical_maximum": 24036
+      },
+      {
+        "token": 21,
+        "physical_minimum": -11566,
+        "physical_maximum": 9516,
+        "logical_minimum": -23132,
+        "logical_maximum": 19032
+      },
+      {
+        "token": 22,
+        "physical_minimum": -13515,
+        "physical_maximum": 11504,
+        "logical_minimum": -27030,
+        "logical_maximum": 23008
+      },
+      {
+        "token": 23,
+        "physical_minimum": -13725,
+        "physical_maximum": 11675,
+        "logical_minimum": -27450,
+        "logical_maximum": 23350
+      },
+      {
+        "token": 24,
+        "physical_minimum": -12521,
+        "physical_maximum": 11101,
+        "logical_minimum": -25042,
+        "logical_maximum": 22202
+      },
+      {
+        "token": 25,
+        "physical_minimum": -14184,
+        "physical_maximum": 12105,
+        "logical_minimum": -28368,
+        "logical_maximum": 24210
+      },
+      {
+        "token": 26,
+        "physical_minimum": -14313,
+        "physical_maximum": 16294,
+        "logical_minimum": -28626,
+        "logical_maximum": 32588
+      },
+      {
+        "token": 27,
+        "physical_minimum": -14184,
+        "physical_maximum": 12105,
+        "logical_minimum": -28368,
+        "logical_maximum": 24210
+      },
+      {
+        "token": 28,
+        "physical_minimum": -14750,
+        "physical_maximum": 13825,
+        "logical_minimum": -29500,
+        "logical_maximum": 27650
+      },
+      {
+        "token": 29,
+        "physical_minimum": -14184,
+        "physical_maximum": 12105,
+        "logical_minimum": -28368,
+        "logical_maximum": 24210
+      }
+    ],
+    "all_output_scores_exact_multiplier": 2,
+    "induction": [
+      "Both hidden banks begin with the same Q6 zero state and consume BOS29.",
+      "For every Q6 state and token0..29, all seven exact doubled tensors double each raw encoder/decoder prefix.",
+      "Q5 rounding and clipping equal Q4 for every raw integer; all reachable prefixes and rounding additions fit signed16/signed17.",
+      "Frozen prompt context therefore remains equal for every finite prompt including SEP27.",
+      "For every previous token0..29 and six-bit reply position0..63, decoder Q6 state remains equal.",
+      "Every legal output score is exactly doubled without overflow, so strict greater-than order and first-token ties are unchanged.",
+      "Greedy feedback, natural EOS28 and forced EOS28 in slot63 follow the same sequence."
+    ],
+    "all_prompt_states_inductively_equivalent": true
+  },
+  "new_model_quality_improvement_claim": false,
+  "training_completion_claim": false,
+  "optimizer_steps": 0,
+  "gpu_work": false,
+  "memory_max": 17179869184,
+  "memory_swap_max": 0,
+  "resource": {
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.swap.current": "0",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "cgroup": "0::/",
+  "sources_sha256": {
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-model/test/0035.chat_llm/model/weights.json": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/sequence-round3-run-002/student-2049/weights.json": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-model/test/0035.chat_llm/chat_lm.v": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-model/test/0035.chat_llm/model/weights.v": "39acf81231d2d76d676365716f3db3d7015fc41e5d83160b6aa6bfd853e5d519",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-whole-sav/chat-byte-O4.sav": "cdced5431a3bc0c3e7406cd8fd0cfb7f93120663cb309b03038242251b4dd830",
+    "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-saved-replay/chat-acceptance-summary.json": "ef5644369a65ff930e206a764b8654a66ba17968bd2972f0b45cd68c2b367f07",
+    "/workspace/test/0035.chat_llm/hardwired/debug/prove_exact_model_rescale.py": "b911c422ea9c9f81e03d5ec70526afc117bafb49e25d0463bb6814f488aad1cd"
+  },
+  "seconds": 0.377
+}

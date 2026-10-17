@@ -1,0 +1,83 @@
+train	say hi	hi there
+train	how do you greet someone	say hello
+train	what is a casual greeting	hey buddy
+train	start a conversation with a word	hello
+train	i am stuck and need a hand	let me help
+train	i require your support	i am here
+train	i appreciate the help	you are welcome
+train	thanks a lot for that	glad to help
+train	really grateful for this	happy to assist
+train	many thanks for your time	anytime
+train	refuse the request please	i cannot do that
+train	give a negative response	no
+train	decline the offer kindly	sorry no
+train	answer with a denial	i refuse
+train	what state is water in	liquid
+train	is water a solid or liquid	liquid
+train	tell me about the form of water	liquid
+train	what kind of substance is water	compound
+train	i feel very happy today	that is great
+train	i am so glad to hear that	i am glad too
+train	i am really happy about this	wonderful
+train	i feel like chatting with you	i would love to chat too
+train	shall we have a conversation now	yes i am ready to talk
+train	can you tell me what a bird is	a bird is a warm blooded animal
+train	how do you classify a bird	birds are classified as animals
+train	what is the sum of two and two	four
+train	how much is two added to two	four
+train	calculate the total of two and two	four
+train	i have nothing to do right now	try a new hobby
+train	feeling pretty lonely today	i am here for you
+train	my day is dragging on slowly	take a short walk
+train	i am in need of some conversation	i am listening
+train	does music sound lovely	yes it does
+train	what do you think of music	i love it
+train	can music be lovely	yes it can
+train	can you see the moon	no i cannot
+train	do you want to go	yes please
+train	is this good	yes it is
+train	can i have one	yes please
+train	are you sure	yes i am
+train	define a dog for me	a loyal pet
+train	what category is a dog	mammal
+train	how do you classify a dog	canine
+train	do you think games are nice	yes they are
+train	what is your take on games	fun and engaging
+train	i am leaving now	goodbye have a nice day
+train	time to go	take care and bye
+train	what should i call you	call me your helper
+train	describe yourself	i am a helpful assistant
+train	are you a bot	yes i am an ai
+train	how do you feel today	i feel ready to help
+train	are you doing good	i am doing well
+train	what is your status	i am ready to help
+train	add one to one	two
+train	sum of one and one	two
+train	one added with one	two
+train	my stomach is empty	eat some fruit
+train	i am so hungry right now	eat something warm
+train	i could really use a meal	try a simple sandwich
+train	i am feeling very down	take a deep breath
+train	i am feeling quite sad	you are not alone
+train	i am feeling pretty unhappy	go for a short walk
+train	what kind of star is the sun	it is a yellow dwarf
+train	does the sun count as a star	yes it is a star
+train	i am so sleepy right now	go take a nap
+train	my body feels heavy and tired	rest up soon
+train	what do you say to a new buddy	say hello
+train	how do you greet a mate	say hi
+train	what is a casual way to say hi	hey there
+train	how do you feel about reading	i love it very much
+train	what do you say about paper books	they have a nice smell
+train	tell me what a cat is	a furry little friend
+train	how do you define a cat	a small domestic feline
+train	what is a cat really	a cute and loyal pet
+train	are you a real person	no i am not human
+train	what are you made of	code and data
+train	is this a real human chat	no it is an ai
+train	tell me the color you love most	blue
+train	how does a computer function	it processes data
+train	what is a computer made of	chips and wires
+train	give me a tale to read	a dragon flew away
+train	write a brief story for me	the sun set low
+train	invent a small story now	a bird sang loud

@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-bc58248f4a3bb96b",
+  "object": "chat.completion",
+  "created": 1791949499,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"id\": 104,\n      \"reply\": \"chips and wires\"\n    },\n    {\n      \"id\": 105,\n      \"reply\": \"a machine that thinks\"\n    },\n    {\n      \"id\": 106,\n      \"reply\": \"the cat sat down\"\n    },\n    {\n      \"id\": 107,\n      \"reply\": \"a dragon flew away\"\n    },\n    {\n      \"id\": 108,\n      \"reply\": \"the sun set low\"\n    },\n    {\n      \"id\": 109,\n      \"reply\": \"a bird sang loud\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 223,
+    "total_tokens": 398,
+    "completion_tokens": 175,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

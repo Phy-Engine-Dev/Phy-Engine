@@ -1,0 +1,84 @@
+{
+  "manifest_sha256": "f28a033fed065633f9e830d84c20d5ac40b30b57a2864481f7bcaad7f6ab244a",
+  "candidates": [
+    {
+      "seed": 2047,
+      "valid_variants": [
+        {
+          "name": "minimum",
+          "whole_sav_components": 8858,
+          "manual_sav_components": 8856,
+          "output_token_cycles": 878,
+          "sav_path": "../../../../build-embedded/round2-accepted-h16-int5-q4-factored-rom/whole-sav/chat-byte-O4-automatic.sav",
+          "sav_sha256": "0a6e45ce40ff3da8c27174bc889d9b66e3a61617d824923b06c754ae61cc4fa7",
+          "core_path": "../../../../build-embedded/round2-accepted-h16-int5-q4-factored-rom/test/0035.chat_llm/chat_lm.v",
+          "core_sha256": "654cdca72e4674e84ad9335d7ac9444a813110565b0f51a7a8ea4f0c87e40e9f",
+          "binary_path": "../../../../build-embedded/share-zero-width-fixed/verilog2plsav",
+          "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+          "equivalence_report_path": "student-2047-minimum-exact-model-binding.json",
+          "equivalence_report_sha256": "5a9805e0f1d8b3a92a290b039e872adc62bef6abca46406fb76889c5eef4c884",
+          "equivalence_passed": true,
+          "rom_path": "../../../../build-embedded/round2-accepted-h16-int5-q4-factored-rom/test/0035.chat_llm/model/weights.v",
+          "rom_sha256": "af6b657487ba36c4a7a1047088dbb575bc7e2951a0296a8c3aa3ba9e6470424f",
+          "independent_core_proof_path": "../../../../build-embedded/chat-16g-proofs/conditional-round2-q4-factored-serial/summary.json",
+          "independent_core_proof_sha256": "9aa08d2fb48c406fb4be448e4fcdc6ad957df1229eaf3b7adcc10df81cd84a93",
+          "native_actual_manual_sav_proof_path": "../../../../build-embedded/round2-accepted-h16-int5-q4-factored-rom/saved-replay/chat-acceptance-summary.json",
+          "native_actual_manual_sav_proof_sha256": "d610de46457f27aec369f768de1dacc77c62fef914295756a37653ea10e87708",
+          "automatic_clock_scope": "Same separately proven native ideal square source/threshold bridge; full neural native replay uses the manual digital-clock SAV",
+          "all_integer_tensors_identical_to_proven_model": true
+        },
+        {
+          "name": "faster",
+          "whole_sav_components": 9401,
+          "manual_sav_components": 9399,
+          "output_token_cycles": 498,
+          "sav_path": "../../../../build-embedded/round2-accepted-h16-int5-q4-paired-mac2-bias-low3/whole-sav/chat-byte-O4-automatic.sav",
+          "sav_sha256": "222673726887bfa44ab2a58c04a28627cb829194cc59098d6dc39874888e36aa",
+          "core_path": "../../../../build-embedded/round2-accepted-h16-int5-q4-paired-mac2-bias-low3/test/0035.chat_llm/chat_lm.v",
+          "core_sha256": "1bc2c96e424e5628eef525dfcd0e724f783af4c06ad74c827347fdcf75a2ed8c",
+          "binary_path": "../../../../build-embedded/share-zero-width-fixed/verilog2plsav",
+          "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+          "equivalence_report_path": "student-2047-faster-exact-model-binding.json",
+          "equivalence_report_sha256": "d93bc4edbea66d69521c2ac4c159bb9a89bfbdb82c293a85ac9f7dd03ce2a7e8",
+          "equivalence_passed": true,
+          "rom_path": "../../../../build-embedded/round2-accepted-h16-int5-q4-paired-mac2-bias-low3/test/0035.chat_llm/model/weights.v",
+          "rom_sha256": "7eb71702a9e1c78179cb39ccd13a086822484484fd1f8411cdfb4de06661f350",
+          "independent_core_proof_path": "../../../../build-embedded/chat-16g-proofs/conditional-round2-q4-paired-bias-serial/summary.json",
+          "independent_core_proof_sha256": "6ad5d1fd27c2e26e0a67e04c429def1fbb6fef8a147d84d10b399fdc1d902d17",
+          "native_actual_manual_sav_proof_path": "../../../../build-embedded/round2-accepted-h16-int5-q4-paired-mac2-bias-low3/saved-replay/chat-acceptance-summary.json",
+          "native_actual_manual_sav_proof_sha256": "df3d80f3c76f2c8899c56f5c4f75d01c29646bef1109b9f18792fa93ebded702",
+          "automatic_clock_scope": "Same separately proven native ideal square source/threshold bridge; full neural native replay uses the manual digital-clock SAV",
+          "all_integer_tensors_identical_to_proven_model": true
+        }
+      ]
+    },
+    {
+      "seed": 2048,
+      "valid_variants": [
+        {
+          "name": "minimum",
+          "whole_sav_components": 8861,
+          "manual_sav_components": 8859,
+          "output_token_cycles": 878,
+          "sav_path": "../../../../build-embedded/round2-initial-h16-int6-q5-factored-rom/whole-sav/chat-byte-O4-automatic.sav",
+          "sav_sha256": "9157141196b26e0d6a03c64cd0ea695feccace07beb911158feb6b81a4a9c98e",
+          "core_path": "../../../../build-embedded/round2-initial-h16-int6-q5-factored-rom-v2/test/0035.chat_llm/chat_lm.v",
+          "core_sha256": "cbc2fb69a99c521ea5672e72b0928445f23180bfd842a8b69f817aa0f83535da",
+          "binary_path": "../../../../build-embedded/share-zero-width-fixed/verilog2plsav",
+          "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+          "equivalence_report_path": "student-2048-minimum-exact-model-binding.json",
+          "equivalence_report_sha256": "3d4b866449ba5d1e0c7cf1f0359caf0922d51f796e0403deb3f6bfb71445ce52",
+          "equivalence_passed": true,
+          "rom_path": "../../../../build-embedded/round2-initial-h16-int6-q5-factored-rom-v2/test/0035.chat_llm/model/weights.v",
+          "rom_sha256": "cbcb631b05a7bd57bba6d821b926fbd4d65ab91dbb1827d615e4efe4127a32d8",
+          "independent_core_proof_path": "../../../../build-embedded/chat-16g-proofs/conditional-round2-q5-factored-v2-serial-extended/summary.json",
+          "independent_core_proof_sha256": "c0e546f9d346cae6518736ec05a1c25936bf086dce0f3959e511e2267a1e4f29",
+          "native_actual_manual_sav_proof_path": "../../../../build-embedded/round2-initial-h16-int6-q5-factored-rom-v2/saved-replay/chat-acceptance-summary.json",
+          "native_actual_manual_sav_proof_sha256": "f3f6391f1dd173ede5aec8cd440b6fd64685e8593279aff625bbbd3b748466b1",
+          "automatic_clock_scope": "Same separately proven native ideal square source/threshold bridge; full neural native replay uses the manual digital-clock SAV",
+          "all_integer_tensors_identical_to_proven_model": true
+        }
+      ]
+    }
+  ]
+}

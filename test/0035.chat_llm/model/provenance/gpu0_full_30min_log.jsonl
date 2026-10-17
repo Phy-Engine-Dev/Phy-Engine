@@ -1,0 +1,127 @@
+/task/train_model_torch.py:213: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  entry=dict(step=step,actual_optimizer_seconds=optimizer_seconds,elapsed_seconds=time.monotonic()-start,loss=float(loss),qat=qat,validation_exact=metric['exact_complete_replies'],validation_examples=len(validation),validation_token_accuracy=metric['next_token_accuracy'])
+{"step": 2299, "actual_optimizer_seconds": 29.9876698240015, "elapsed_seconds": 30.078293542000097, "loss": 0.7685044407844543, "qat": false, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.6392054557800293}
+{"step": 4640, "actual_optimizer_seconds": 59.99852392899652, "elapsed_seconds": 60.1198299990001, "loss": 0.7395444512367249, "qat": false, "validation_exact": 3, "validation_examples": 199, "validation_token_accuracy": 0.6590687036514282}
+{"step": 6980, "actual_optimizer_seconds": 90.00250687499465, "elapsed_seconds": 90.15367699600006, "loss": 0.7415851354598999, "qat": false, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.6177141070365906}
+{"step": 9314, "actual_optimizer_seconds": 120.00140069299346, "elapsed_seconds": 120.1821961490001, "loss": 0.7260286211967468, "qat": false, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.6913057565689087}
+{"step": 11331, "actual_optimizer_seconds": 150.00205307099247, "elapsed_seconds": 150.213136071, "loss": 1.0179932117462158, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7310322523117065}
+{"step": 13320, "actual_optimizer_seconds": 180.00089506898905, "elapsed_seconds": 180.24487591800005, "loss": 0.9119169116020203, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7561054825782776}
+{"step": 15319, "actual_optimizer_seconds": 210.00757533398723, "elapsed_seconds": 210.28331139800002, "loss": 0.8388819098472595, "qat": true, "validation_exact": 8, "validation_examples": 199, "validation_token_accuracy": 0.777922511100769}
+{"step": 17305, "actual_optimizer_seconds": 240.0132067399869, "elapsed_seconds": 240.32234768400008, "loss": 0.852948784828186, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7668511867523193}
+{"step": 19253, "actual_optimizer_seconds": 270.02186944398693, "elapsed_seconds": 270.3620292940001, "loss": 0.9471462965011597, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7499185800552368}
+{"step": 21209, "actual_optimizer_seconds": 300.02089096898624, "elapsed_seconds": 300.39398937500005, "loss": 0.948549747467041, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.7661999464035034}
+{"step": 23174, "actual_optimizer_seconds": 330.0327171779862, "elapsed_seconds": 330.436871688, "loss": 0.9326722621917725, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7714099884033203}
+{"step": 25171, "actual_optimizer_seconds": 360.0360899659853, "elapsed_seconds": 360.4709645700001, "loss": 0.9223831295967102, "qat": true, "validation_exact": 4, "validation_examples": 199, "validation_token_accuracy": 0.7762943506240845}
+{"step": 27164, "actual_optimizer_seconds": 390.047622609987, "elapsed_seconds": 390.5131519030001, "loss": 0.8065277338027954, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.7655487060546875}
+{"step": 29119, "actual_optimizer_seconds": 420.0493865749813, "elapsed_seconds": 420.54626624900004, "loss": 0.920431911945343, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7704330682754517}
+{"step": 31099, "actual_optimizer_seconds": 450.0617223569757, "elapsed_seconds": 450.58911514, "loss": 0.7794396281242371, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7196353077888489}
+{"step": 33096, "actual_optimizer_seconds": 480.06633483597443, "elapsed_seconds": 480.62483639799996, "loss": 0.8596435785293579, "qat": true, "validation_exact": 5, "validation_examples": 199, "validation_token_accuracy": 0.7841094136238098}
+{"step": 35009, "actual_optimizer_seconds": 510.0713181269807, "elapsed_seconds": 510.66165887600016, "loss": 0.8970015048980713, "qat": true, "validation_exact": 4, "validation_examples": 199, "validation_token_accuracy": 0.7665255665779114}
+{"step": 36976, "actual_optimizer_seconds": 540.08343199498, "elapsed_seconds": 540.704609798, "loss": 0.8349465727806091, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7837837934494019}
+{"step": 38957, "actual_optimizer_seconds": 570.0947434839718, "elapsed_seconds": 570.74683786, "loss": 0.8733280301094055, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.7704330682754517}
+{"step": 40944, "actual_optimizer_seconds": 600.0958301089645, "elapsed_seconds": 600.778585254, "loss": 0.8742502927780151, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.7964832186698914}
+{"step": 42931, "actual_optimizer_seconds": 630.1024392309564, "elapsed_seconds": 630.8162143780002, "loss": 0.8752500414848328, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7955063581466675}
+{"step": 44868, "actual_optimizer_seconds": 660.1037127399591, "elapsed_seconds": 660.849487265, "loss": 0.9172606468200684, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7717356085777283}
+{"step": 46770, "actual_optimizer_seconds": 690.1042154639549, "elapsed_seconds": 690.8813275870001, "loss": 0.8921183347702026, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7398241758346558}
+{"step": 48738, "actual_optimizer_seconds": 720.1066965629586, "elapsed_seconds": 720.915327391, "loss": 0.8742038607597351, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.7808531522750854}
+{"step": 50706, "actual_optimizer_seconds": 750.1074282749576, "elapsed_seconds": 750.947596931, "loss": 0.8755605816841125, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7681536674499512}
+{"step": 52658, "actual_optimizer_seconds": 780.1191131949599, "elapsed_seconds": 780.9895061820001, "loss": 0.912980318069458, "qat": true, "validation_exact": 6, "validation_examples": 199, "validation_token_accuracy": 0.7567567825317383}
+{"step": 54623, "actual_optimizer_seconds": 810.1230953329532, "elapsed_seconds": 811.0244231780001, "loss": 0.8669065833091736, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.7684793472290039}
+{"step": 56602, "actual_optimizer_seconds": 840.1227050549596, "elapsed_seconds": 841.054635842, "loss": 0.9520099759101868, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.7570824027061462}
+{"step": 58614, "actual_optimizer_seconds": 870.1278787129606, "elapsed_seconds": 871.089389698, "loss": 0.8152891397476196, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7531748414039612}
+{"step": 60610, "actual_optimizer_seconds": 900.1347860199603, "elapsed_seconds": 901.127353214, "loss": 0.9322631359100342, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.7173559069633484}
+{"step": 62570, "actual_optimizer_seconds": 930.1388470629608, "elapsed_seconds": 931.163066511, "loss": 0.8374071717262268, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7821556329727173}
+{"step": 64543, "actual_optimizer_seconds": 960.1381347799579, "elapsed_seconds": 961.192538705, "loss": 0.8656313419342041, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.7834581732749939}
+{"step": 66528, "actual_optimizer_seconds": 990.148603661961, "elapsed_seconds": 991.2337465080001, "loss": 0.8899478316307068, "qat": true, "validation_exact": 8, "validation_examples": 199, "validation_token_accuracy": 0.7961575984954834}
+{"step": 68472, "actual_optimizer_seconds": 1020.1591685409658, "elapsed_seconds": 1021.281144019, "loss": 0.8392088413238525, "qat": true, "validation_exact": 3, "validation_examples": 199, "validation_token_accuracy": 0.7710843086242676}
+{"step": 70396, "actual_optimizer_seconds": 1050.1676676769634, "elapsed_seconds": 1051.322153996, "loss": 0.8605128526687622, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.7714099884033203}
+{"step": 72330, "actual_optimizer_seconds": 1080.1747435469583, "elapsed_seconds": 1081.361347827, "loss": 0.9482023119926453, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.7665255665779114}
+{"step": 74274, "actual_optimizer_seconds": 1110.1729421739624, "elapsed_seconds": 1111.3917191760002, "loss": 0.8843875527381897, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.774014949798584}
+{"step": 76216, "actual_optimizer_seconds": 1140.1810676059595, "elapsed_seconds": 1141.431678085, "loss": 0.920974612236023, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.7655487060546875}
+{"step": 78128, "actual_optimizer_seconds": 1170.180294309965, "elapsed_seconds": 1171.4640088209999, "loss": 0.8538917303085327, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7717356085777283}
+{"step": 80042, "actual_optimizer_seconds": 1200.1809557379697, "elapsed_seconds": 1201.497598086, "loss": 0.8805468678474426, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.7639205455780029}
+{"step": 82000, "actual_optimizer_seconds": 1230.18541596397, "elapsed_seconds": 1231.532662102, "loss": 0.8551005125045776, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.8091827034950256}
+{"step": 83960, "actual_optimizer_seconds": 1260.1897317449677, "elapsed_seconds": 1261.5675019640003, "loss": 0.8891445994377136, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7661999464035034}
+{"step": 85942, "actual_optimizer_seconds": 1290.1897116699708, "elapsed_seconds": 1291.5984537600002, "loss": 0.8505200743675232, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.733962893486023}
+{"step": 87904, "actual_optimizer_seconds": 1320.1957924979686, "elapsed_seconds": 1321.6353434030002, "loss": 0.8853940963745117, "qat": true, "validation_exact": 4, "validation_examples": 199, "validation_token_accuracy": 0.7948551177978516}
+{"step": 89883, "actual_optimizer_seconds": 1350.201977786971, "elapsed_seconds": 1351.6719757810001, "loss": 0.8850400447845459, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7658743262290955}
+{"step": 91868, "actual_optimizer_seconds": 1380.2073106109715, "elapsed_seconds": 1381.707692474, "loss": 0.8002757430076599, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7854118943214417}
+{"step": 93847, "actual_optimizer_seconds": 1410.2076243859763, "elapsed_seconds": 1411.738866134, "loss": 0.8453969359397888, "qat": true, "validation_exact": 7, "validation_examples": 199, "validation_token_accuracy": 0.7775968909263611}
+{"step": 95851, "actual_optimizer_seconds": 1440.214981745974, "elapsed_seconds": 1441.776883293, "loss": 0.9024214148521423, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.7580592632293701}
+{"step": 97877, "actual_optimizer_seconds": 1470.227658341967, "elapsed_seconds": 1471.818686526, "loss": 0.9799160957336426, "qat": true, "validation_exact": 3, "validation_examples": 199, "validation_token_accuracy": 0.7958319783210754}
+{"step": 99918, "actual_optimizer_seconds": 1500.2291255609657, "elapsed_seconds": 1501.8494812959998, "loss": 0.7916920781135559, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.812113344669342}
+{"step": 101956, "actual_optimizer_seconds": 1530.2352290699732, "elapsed_seconds": 1531.8848781699999, "loss": 0.8873763084411621, "qat": true, "validation_exact": 5, "validation_examples": 199, "validation_token_accuracy": 0.7919244766235352}
+{"step": 103964, "actual_optimizer_seconds": 1560.247682933977, "elapsed_seconds": 1561.9281507679998, "loss": 0.8395377397537231, "qat": true, "validation_exact": 3, "validation_examples": 199, "validation_token_accuracy": 0.7834581732749939}
+{"step": 105959, "actual_optimizer_seconds": 1590.2569472489822, "elapsed_seconds": 1591.9680201719998, "loss": 0.8656042814254761, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.7847606539726257}
+{"step": 107919, "actual_optimizer_seconds": 1620.2561699189819, "elapsed_seconds": 1621.997817128, "loss": 0.9291317462921143, "qat": true, "validation_exact": 2, "validation_examples": 199, "validation_token_accuracy": 0.7495929598808289}
+{"step": 109892, "actual_optimizer_seconds": 1650.267084610989, "elapsed_seconds": 1652.038773703, "loss": 0.840285062789917, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7766199707984924}
+{"step": 111874, "actual_optimizer_seconds": 1680.2713530999931, "elapsed_seconds": 1682.073640868, "loss": 0.8518725037574768, "qat": true, "validation_exact": 0, "validation_examples": 199, "validation_token_accuracy": 0.7505698204040527}
+{"step": 113858, "actual_optimizer_seconds": 1710.2786465610016, "elapsed_seconds": 1712.1115597869998, "loss": 0.8218502402305603, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.8091827034950256}
+{"step": 115856, "actual_optimizer_seconds": 1740.2793143209801, "elapsed_seconds": 1742.140785124, "loss": 0.8595477938652039, "qat": true, "validation_exact": 1, "validation_examples": 199, "validation_token_accuracy": 0.7704330682754517}
+{"step": 117862, "actual_optimizer_seconds": 1770.2889491519768, "elapsed_seconds": 1772.180658963, "loss": 0.866590678691864, "qat": true, "validation_exact": 3, "validation_examples": 199, "validation_token_accuracy": 0.7710843086242676}
+{
+  "passed": true,
+  "framework": "PyTorch",
+  "torch_version": "2.9.1+cu128",
+  "cuda_version": "12.8",
+  "gpu": "Tesla V100-SXM2-16GB",
+  "gpu_uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287",
+  "seed": 2035,
+  "hidden": 16,
+  "weight_bits": 4,
+  "weight_fraction_bits": 3,
+  "optimizer_steps": 119852,
+  "requested_actual_training_seconds": 1800.0,
+  "actual_optimizer_seconds": 1800.0036471449725,
+  "evaluation_seconds": 1.7707916200016598,
+  "wall_seconds": 1801.897684767,
+  "start_utc": "2026-10-13T11:45:08.355548+00:00",
+  "end_training_utc": "2026-10-13T12:15:10.252379+00:00",
+  "split_examples": {
+    "train": 1583,
+    "validation": 199,
+    "test": 234,
+    "legacy_holdout": 5
+  },
+  "corpus_sha256": "3b6ca90be5a4294ead8286ebe741a5cf61533b293b7978a3b1827fcf5c851b93",
+  "script_sha256": "dd88ab5500f2b79ef2c12fa376c40307ba6f43f56567f6aa44f1b31c47ef0412"
+}
+{
+  "training": {
+    "examples": 1583,
+    "exact_complete_replies": 29,
+    "next_token_correct": 18175,
+    "next_token_total": 23522,
+    "next_token_accuracy": 0.7726808786392212,
+    "negative_log_likelihood": 0.8143709897994995,
+    "perplexity": 2.2577550746391353
+  },
+  "validation": {
+    "examples": 199,
+    "exact_complete_replies": 8,
+    "next_token_correct": 2445,
+    "next_token_total": 3071,
+    "next_token_accuracy": 0.7961575984954834,
+    "negative_log_likelihood": 0.7434041500091553,
+    "perplexity": 2.1030825512861044
+  },
+  "independent_test": {
+    "examples": 234,
+    "exact_complete_replies": 3,
+    "next_token_correct": 2787,
+    "next_token_total": 3514,
+    "next_token_accuracy": 0.7931132316589355,
+    "negative_log_likelihood": 0.7434966564178467,
+    "perplexity": 2.1032771088988795
+  },
+  "legacy_holdout": {
+    "examples": 5,
+    "exact_complete_replies": 0,
+    "next_token_correct": 60,
+    "next_token_total": 78,
+    "next_token_accuracy": 0.7692307829856873,
+    "negative_log_likelihood": 0.7704134583473206,
+    "perplexity": 2.1606594117998985
+  }
+}

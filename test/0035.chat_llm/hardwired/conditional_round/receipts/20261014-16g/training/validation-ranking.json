@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "seed": 2047,
+      "weights": "student-2047/weights.json",
+      "weights_sha256": "57f1b7040dd52517d578f79c1b278f5eb0b7e1b2aad075589ad5c0220af34fd4",
+      "training_report_sha256": "b6524f6bf16b12f0efbdaee4743d473c96d59a1a8b0e6a0c238fd85cd3d5d982",
+      "canonical_exact": 5,
+      "validation_exact": 25,
+      "validation_negative_log_likelihood": 1.3430882692337036,
+      "actual_optimizer_seconds": 1800.0028043379843,
+      "selected_checkpoint_optimizer_seconds": 0.0,
+      "weight_bits": 5,
+      "weight_fraction_bits": 4
+    },
+    {
+      "seed": 2048,
+      "weights": "student-2048/weights.json",
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "training_report_sha256": "2805ce508b32a12b3f156bca16d9e51878ef66d9ed4e58c541fab9dd1add22bb",
+      "canonical_exact": 5,
+      "validation_exact": 25,
+      "validation_negative_log_likelihood": 1.3430882692337036,
+      "actual_optimizer_seconds": 1800.0016337568932,
+      "selected_checkpoint_optimizer_seconds": 0.0,
+      "weight_bits": 6,
+      "weight_fraction_bits": 5
+    }
+  ],
+  "ranking_frozen_utc": "2026-10-14T05:37:36.492596+00:00",
+  "accepted_baseline_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "teacher_holdout_sha256": "7a31630ce3ec5a092b0f6a53845c10d46c0ac71349ee989f5ffd685cc43227d5",
+  "proof_receipt_sha256": "5e3a81d00cd112541c6e485305584ba5a5b5062c2a0a676a89b5e56eeac1b8b2",
+  "source_maps_equal": true,
+  "selection_uses_only_train_and_validation": true,
+  "heldout_evaluation_not_started": true,
+  "declared_area_rule": "Among candidates with five canonical TRAIN replies and actual equivalent whole SAV <=10000, select highest pre-frozen validation rank. Never switch on test results."
+}

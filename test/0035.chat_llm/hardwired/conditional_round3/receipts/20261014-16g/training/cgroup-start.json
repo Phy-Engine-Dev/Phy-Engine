@@ -1,0 +1,31 @@
+{
+  "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f.scope",
+  "memory_max": 17179869184,
+  "memory_swap_max": 0,
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+  "memory_peak": 1746030592,
+  "container_id": "b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f",
+  "shared_parent": {
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory_peak": 1760591872
+  },
+  "framework": {
+    "torch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "Tesla V100-SXM2-16GB",
+        "uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287"
+      },
+      {
+        "index": 1,
+        "name": "Tesla V100-SXM2-16GB",
+        "uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c"
+      }
+    ]
+  }
+}

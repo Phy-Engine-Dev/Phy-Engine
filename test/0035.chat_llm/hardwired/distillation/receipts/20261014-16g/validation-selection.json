@@ -1,0 +1,39 @@
+{
+  "selected_seed": 2046,
+  "candidates": [
+    {
+      "seed": 2045,
+      "weights": "student-2045/weights.json",
+      "weights_sha256": "da919df6c6ba62bfcf63464a7a689c8388a2421c15c0572d9a21bd06bfbcc292",
+      "report_sha256": "1e24ee371bfa0e51db14d3c1136ccd9101e8ea207eed0780446820b5ccc1cda8",
+      "canonical_exact": 1,
+      "validation_exact": 3,
+      "validation_negative_log_likelihood": 1.8831868171691895,
+      "actual_optimizer_seconds": 1800.0140423479986,
+      "teacher_repeat": 2,
+      "canonical_repeat": 50,
+      "fixed_residual_diagonal": 4,
+      "eos_loss_weight": 1.5
+    },
+    {
+      "seed": 2046,
+      "weights": "student-2046/weights.json",
+      "weights_sha256": "280a22acca95a3c3044c896b7cf6cd2250e42152fcc61fa0edf22304befc82fe",
+      "report_sha256": "bdea1b9f56f63121cb9b69f0b0cd055f65c0d70806747b85d48021e803c41e4d",
+      "canonical_exact": 1,
+      "validation_exact": 8,
+      "validation_negative_log_likelihood": 1.7678831815719604,
+      "actual_optimizer_seconds": 1800.01366342796,
+      "teacher_repeat": 1,
+      "canonical_repeat": 80,
+      "fixed_residual_diagonal": 3,
+      "eos_loss_weight": 2.0
+    }
+  ],
+  "frozen_utc": "2026-10-14T04:24:05.054808+00:00",
+  "selection_uses_only_train_and_validation": true,
+  "canonical_product_eligible": false,
+  "teacher_holdout_sha256": "7a31630ce3ec5a092b0f6a53845c10d46c0ac71349ee989f5ffd685cc43227d5",
+  "accepted_baseline_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "rule": "Canonical TRAIN eligibility/count then fixed199validation complete replies and loss; never test or teacher holdout."
+}

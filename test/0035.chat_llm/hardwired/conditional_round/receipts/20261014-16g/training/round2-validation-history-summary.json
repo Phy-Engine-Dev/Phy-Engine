@@ -1,0 +1,86 @@
+[
+  {
+    "seed": 2047,
+    "initial_validation": {
+      "examples": 199,
+      "exact_complete_replies": 25,
+      "next_token_correct": 1812,
+      "next_token_total": 3071,
+      "next_token_accuracy": 0.5900357961654663,
+      "negative_log_likelihood": 1.3430882692337036,
+      "perplexity": 3.8308559705742162
+    },
+    "selected_validation": {
+      "examples": 199,
+      "exact_complete_replies": 25,
+      "next_token_correct": 1812,
+      "next_token_total": 3071,
+      "next_token_accuracy": 0.5900357961654663,
+      "negative_log_likelihood": 1.3430882692337036,
+      "perplexity": 3.8308559705742162
+    },
+    "final_current_validation": {
+      "examples": 199,
+      "exact_complete_replies": 13,
+      "next_token_correct": 1891,
+      "next_token_total": 3071,
+      "next_token_accuracy": 0.615760326385498,
+      "negative_log_likelihood": 1.2636476755142212,
+      "perplexity": 3.5383045633578933
+    },
+    "final_current_canonical": 5,
+    "maximum_validation_complete": 22,
+    "maximum_canonical_eligible_validation_complete": 22,
+    "actual_optimizer_seconds": 1800.0028043379843,
+    "optimizer_steps": 93351,
+    "selected_checkpoint_seconds": 0.0,
+    "wall_seconds": 1802.5272082290012,
+    "evaluation_seconds": 2.417362090998722,
+    "gpu_uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287",
+    "training_report_sha256": "b6524f6bf16b12f0efbdaee4743d473c96d59a1a8b0e6a0c238fd85cd3d5d982",
+    "selected_weights_sha256": "57f1b7040dd52517d578f79c1b278f5eb0b7e1b2aad075589ad5c0220af34fd4",
+    "latest_checkpoint_preserved_on_ssh": true
+  },
+  {
+    "seed": 2048,
+    "initial_validation": {
+      "examples": 199,
+      "exact_complete_replies": 25,
+      "next_token_correct": 1812,
+      "next_token_total": 3071,
+      "next_token_accuracy": 0.5900357961654663,
+      "negative_log_likelihood": 1.3430882692337036,
+      "perplexity": 3.8308559705742162
+    },
+    "selected_validation": {
+      "examples": 199,
+      "exact_complete_replies": 25,
+      "next_token_correct": 1812,
+      "next_token_total": 3071,
+      "next_token_accuracy": 0.5900357961654663,
+      "negative_log_likelihood": 1.3430882692337036,
+      "perplexity": 3.8308559705742162
+    },
+    "final_current_validation": {
+      "examples": 199,
+      "exact_complete_replies": 22,
+      "next_token_correct": 1994,
+      "next_token_total": 3071,
+      "next_token_accuracy": 0.6492999196052551,
+      "negative_log_likelihood": 1.1998265981674194,
+      "perplexity": 3.3195412582898407
+    },
+    "final_current_canonical": 5,
+    "maximum_validation_complete": 23,
+    "maximum_canonical_eligible_validation_complete": 23,
+    "actual_optimizer_seconds": 1800.0016337568932,
+    "optimizer_steps": 92477,
+    "selected_checkpoint_seconds": 0.0,
+    "wall_seconds": 1802.559221688999,
+    "evaluation_seconds": 2.4481732970007215,
+    "gpu_uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c",
+    "training_report_sha256": "2805ce508b32a12b3f156bca16d9e51878ef66d9ed4e58c541fab9dd1add22bb",
+    "selected_weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+    "latest_checkpoint_preserved_on_ssh": true
+  }
+]

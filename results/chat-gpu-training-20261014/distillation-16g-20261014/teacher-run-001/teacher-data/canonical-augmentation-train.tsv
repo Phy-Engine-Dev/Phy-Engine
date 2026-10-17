@@ -1,0 +1,110 @@
+train	say hi	hello
+train	how do you greet someone	hello
+train	what is a casual greeting	hello
+train	start a conversation with a word	hello
+train	i need assistance	i will try to help
+train	can you support me	i will try to help
+train	i am stuck and need a hand	i will try to help
+train	i require your support	i will try to help
+train	i appreciate the help	you are welcome
+train	thanks a lot for that	you are welcome
+train	really grateful for this	you are welcome
+train	many thanks for your time	you are welcome
+train	refuse the request please	no
+train	give a negative response	no
+train	decline the offer kindly	no
+train	answer with a denial	no
+train	what state is water in	water is a liquid
+train	is water a solid or liquid	water is a liquid
+train	tell me about the form of water	water is a liquid
+train	what kind of substance is water	water is a liquid
+train	i feel very happy today	that is good
+train	i am so glad to hear that	that is good
+train	i am feeling quite pleased	that is good
+train	i am really happy about this	that is good
+train	do you want to talk with me	yes let us chat
+train	i feel like chatting with you	yes let us chat
+train	are you up for a quick chat	yes let us chat
+train	shall we have a conversation now	yes let us chat
+train	is a bird considered an animal	a bird is an animal
+train	can you tell me what a bird is	a bird is an animal
+train	how do you classify a bird	a bird is an animal
+train	what category does a bird belong to	a bird is an animal
+train	what is the sum of two and two	four
+train	how much is two added to two	four
+train	calculate the total of two and two	four
+train	what number do you get adding two twice	four
+train	i have nothing to do right now	we can chat
+train	feeling pretty lonely today	we can chat
+train	my day is dragging on slowly	we can chat
+train	i am in need of some conversation	we can chat
+train	does music sound lovely	music is lovely
+train	what do you think of music	music is lovely
+train	can music be lovely	music is lovely
+train	can you see the moon	the moon is in the sky
+train	what is above us at night	the moon is in the sky
+train	where did the moon go	the moon is in the sky
+train	do you want to go	yes
+train	is this good	yes
+train	can i have one	yes
+train	are you sure	yes
+train	define a dog for me	a dog is an animal
+train	what category is a dog	a dog is an animal
+train	how do you classify a dog	a dog is an animal
+train	how do you feel about games	games are fun
+train	do you think games are nice	games are fun
+train	what is your take on games	games are fun
+train	are games worth playing	games are fun
+train	i am leaving now	goodbye
+train	time to go	goodbye
+train	i have to leave	goodbye
+train	what should i call you	my name is tiny chat
+train	describe yourself	i am a tiny language model
+train	are you a bot	i am a tiny language model
+train	how do you feel today	i am fine
+train	are you doing good	i am fine
+train	what is your status	i am fine
+train	check in on your mood	i am fine
+train	add one to one	two
+train	sum of one and one	two
+train	one added with one	two
+train	i need something to eat	you can have some food
+train	my stomach is empty	you can have some food
+train	i am so hungry right now	you can have some food
+train	i could really use a meal	you can have some food
+train	i am feeling very down	i hope you feel better
+train	i am feeling quite sad	i hope you feel better
+train	i am feeling very blue	i hope you feel better
+train	i am feeling pretty unhappy	i hope you feel better
+train	what kind of star is the sun	the sun is a star
+train	does the sun count as a star	the sun is a star
+train	i am so sleepy right now	you can take a rest
+train	my body feels heavy and tired	you can take a rest
+train	i need to stop working	you can take a rest
+train	what do you say to a new buddy	hello friend
+train	how do you greet a mate	hello friend
+train	what is a casual way to say hi	hello friend
+train	how do you address a pal	hello friend
+train	what do you think of reading novels	books are lovely
+train	how do you feel about reading	books are lovely
+train	what is your view on literature	books are lovely
+train	what do you say about paper books	books are lovely
+train	tell me what a cat is	a cat is an animal
+train	how do you define a cat	a cat is an animal
+train	what is a cat really	a cat is an animal
+train	do you exist as a human	i am a small model
+train	are you a real person	i am a small model
+train	what are you made of	i am a small model
+train	is this a real human chat	i am a small model
+train	tell me the color you love most	i like blue
+train	which color do you pick	i like blue
+train	what hue do you prefer	i like blue
+train	say your favorite color	i like blue
+train	how does a computer function	a computer works with data
+train	explain what a computer is	a computer works with data
+train	what is a computer made of	a computer works with data
+train	define a computer simply	a computer works with data
+train	can you share a short story	a little bird flew home
+train	give me a tale to read	a little bird flew home
+train	write a brief story for me	a little bird flew home
+train	invent a small story now	a little bird flew home

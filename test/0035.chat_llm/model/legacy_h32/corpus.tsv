@@ -1,0 +1,77 @@
+# Original tiny educational English dialogue corpus. TAB columns: split, prompt, reply.
+train	hi	hello
+train	hello	hello friend
+train	hey	hello
+train	hi there	hello friend
+train	good morning	good morning
+train	good evening	good evening
+train	how are you	i am fine
+train	how do you feel	i feel good
+train	are you okay	yes i am fine
+train	who are you	i am a tiny language model
+train	what are you	i am a small language model
+train	what is your name	my name is tiny chat
+train	your name	my name is tiny chat
+train	what can you do	i can chat with you
+train	can you chat	yes let us chat
+train	talk to me	what would you like to say
+train	what do you like	i like words and ideas
+train	do you like music	yes music is lovely
+train	do you like books	yes i like books
+train	do you like games	yes games are fun
+train	what is a cat	a cat is an animal
+train	what is a dog	a dog is an animal
+train	what is a bird	a bird is an animal
+train	what is the sun	the sun is a star
+train	what is the moon	the moon is in the sky
+train	what is water	water is a liquid
+train	what is one plus one	one plus one is two
+train	what is two plus two	two plus two is four
+train	one plus one	two
+train	two plus two	four
+train	i am happy	that is good
+train	i feel happy	that is good
+train	i am sad	i hope you feel better
+train	i feel sad	i hope you feel better
+train	i am tired	you can take a rest
+train	i am hungry	you can have some food
+train	i am bored	we can chat
+train	i like you	thank you
+train	i like music	music is lovely
+train	i like books	books are lovely
+train	tell me a joke	a small cat wore a big hat
+train	say something nice	you are a good friend
+train	tell me a story	a little bird flew home
+train	say hello	hello
+train	say yes	yes
+train	say no	no
+train	say good night	good night
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	please help	i will try to help
+train	can you help me	i will try to help
+train	are you real	i am a small model
+train	are you a robot	i am a small model
+train	are you human	no i am a model
+train	where are you	i am on this screen
+train	where do you live	i live in a circuit
+train	what is this	this is a chat demo
+train	how does this work	i predict the next letter
+train	what is language	language is made of words
+train	what is a computer	a computer works with data
+train	what is your favorite color	i like blue
+train	what color do you like	i like blue
+train	what time is it	i do not know the time
+train	what is the weather	i do not know the weather
+train	why	can you say more
+train	yes	okay
+train	no	okay
+train	okay	okay friend
+train	bye	goodbye
+train	goodbye	goodbye friend
+train	good night	good night friend
+heldout	hello there	hello friend
+heldout	hi friend	hello friend
+heldout	thanks friend	you are welcome
+heldout	i feel tired	you can take a rest
+heldout	can we chat	yes let us chat

@@ -1,0 +1,5962 @@
+{
+  "passed": true,
+  "start_utc": "2026-10-14T05:07:33.473432+00:00",
+  "requested_actual_training_seconds": 1800.0,
+  "seed": 2048,
+  "recipe": {
+    "seed": 2048,
+    "bits": 6,
+    "fraction": 5,
+    "teacher_repeat": 2,
+    "canonical_repeat": 100,
+    "eos_loss_weight": 1.5,
+    "auxiliary_weight": 0.05,
+    "learning_rates": [
+      0.0006,
+      0.0003,
+      0.00015
+    ],
+    "sampling_max": 0.1,
+    "hidden": 16
+  },
+  "hashes": {
+    "initial_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+    "teacher_train_sha256": "5048070694ce6f0fa318345093ef0ffbb6aee04a6355107a9b4a922ea238e5fd",
+    "teacher_holdout_sha256": "7a31630ce3ec5a092b0f6a53845c10d46c0ac71349ee989f5ffd685cc43227d5",
+    "teacher_report_sha256": "9393cefda4ccd7699ec3a6a782131085f8442a4e58aafe73478b6ec9b0618113",
+    "original_splits_sha256": "3b6ca90be5a4294ead8286ebe741a5cf61533b293b7978a3b1827fcf5c851b93"
+  },
+  "confirmed_prior_optimizer_seconds": 0.0,
+  "gpu_uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c",
+  "gpu": "Tesla V100-SXM2-16GB",
+  "torch_version": "2.10.0+cu128",
+  "cuda_version": "12.8",
+  "memory_cgroup_start": {
+    "cgroup": "/sys/fs/cgroup",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_current": 1843634176,
+    "memory_peak": 4154114048,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "per_gpu_process_lock": "/workspace/test/0035.chat_llm/hardwired/training/.gpu-locks/GPU-7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c.lock",
+  "teacher_runtime_dependency": false,
+  "initialization": "All accepted tensors including independent Wc; 6/Q5 doubles every integer and scale exactly.",
+  "derivative": "Direct hardclip derivative and Q6 rounding straight-through; no softsign surrogate.",
+  "initial_canonical": {
+    "examples": 5,
+    "exact_complete_replies": 5,
+    "next_token_correct": 53,
+    "next_token_total": 53,
+    "next_token_accuracy": 1.0,
+    "negative_log_likelihood": 0.36790695786476135,
+    "perplexity": 1.4447076140391788,
+    "outputs": [
+      {
+        "prompt": "bye",
+        "expected": "goodbye",
+        "text": "goodbye",
+        "terminated": true
+      },
+      {
+        "prompt": "hello",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "how are you",
+        "expected": "i am fine",
+        "text": "i am fine",
+        "terminated": true
+      },
+      {
+        "prompt": "thanks",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      }
+    ]
+  },
+  "initial_validation": {
+    "examples": 199,
+    "exact_complete_replies": 25,
+    "next_token_correct": 1812,
+    "next_token_total": 3071,
+    "next_token_accuracy": 0.5900357961654663,
+    "negative_log_likelihood": 1.3430882692337036,
+    "perplexity": 3.8308559705742162,
+    "outputs": [
+      {
+        "prompt": "are books lovely my friend",
+        "expected": "books are lovely",
+        "text": "you are wen is the cod",
+        "terminated": true
+      },
+      {
+        "prompt": "are books lovely please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "are games fun please",
+        "expected": "games are fun",
+        "text": "you are wellome",
+        "terminated": true
+      },
+      {
+        "prompt": "are you feeling good please",
+        "expected": "i am fine",
+        "text": "you are ame imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "can we have a chat my friend",
+        "expected": "yes let us chat",
+        "text": "you are wes loon hathe thelloood watare are loonop",
+        "terminated": true
+      },
+      {
+        "prompt": "can we talk my friend",
+        "expected": "yes let us chat",
+        "text": "you are wes loonop",
+        "terminated": true
+      },
+      {
+        "prompt": "can you add two and two please",
+        "expected": "four",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "can you help me please",
+        "expected": "i will try to help",
+        "text": "hello ino fis fr",
+        "terminated": true
+      },
+      {
+        "prompt": "do you have a name my friend",
+        "expected": "my name is tiny chat",
+        "text": "y is is is tinin ct",
+        "terminated": true
+      },
+      {
+        "prompt": "do you like music my friend",
+        "expected": "music is lovely",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "goodbye my friend",
+        "expected": "goodbye",
+        "text": "ye c a tiende",
+        "terminated": true
+      },
+      {
+        "prompt": "hello add one and one",
+        "expected": "two",
+        "text": "two",
+        "terminated": true
+      },
+      {
+        "prompt": "hello add one and one please",
+        "expected": "two",
+        "text": "hello is and",
+        "terminated": true
+      },
+      {
+        "prompt": "hello add two and two my friend",
+        "expected": "four",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello are books lovely my friend",
+        "expected": "books are lovely",
+        "text": "you fre wen frent",
+        "terminated": true
+      },
+      {
+        "prompt": "hello are you well please",
+        "expected": "i am fine",
+        "text": "i am a a an iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello bye my friend",
+        "expected": "goodbye",
+        "text": "i will tiend",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you add two and two please",
+        "expected": "four",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you describe a dog my friend",
+        "expected": "a dog is an animal",
+        "text": "you ame wes imen fod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you describe the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you say hello my friend",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you say no",
+        "expected": "no",
+        "text": "i fr fine frin",
+        "terminated": true
+      },
+      {
+        "prompt": "hello do you like music",
+        "expected": "music is lovely",
+        "text": "hello fre freren",
+        "terminated": true
+      },
+      {
+        "prompt": "hello do you want to chat please",
+        "expected": "yes let us chat",
+        "text": "you are are any u t",
+        "terminated": true
+      },
+      {
+        "prompt": "hello hey friend my friend",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hello how do you feel please",
+        "expected": "i am fine",
+        "text": "i am a a an iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i am hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i am very happy please",
+        "expected": "that is good",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel glad please",
+        "expected": "that is good",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes aninare b",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel sleepy my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very good my friend",
+        "expected": "that is good",
+        "text": "you are wes any",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very hungry my friend",
+        "expected": "you can have some food",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes aninarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very tired my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i have nothing to do my friend",
+        "expected": "we can chat",
+        "text": "ye came ame imen fod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i must go",
+        "expected": "goodbye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i must go my friend",
+        "expected": "goodbye",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i need a rest please",
+        "expected": "you can take a rest",
+        "text": "you are wes ime be comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i need some food my friend",
+        "expected": "you can have some food",
+        "text": "you are wes any",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i want some food",
+        "expected": "you can have some food",
+        "text": "you are wes loome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i want to talk",
+        "expected": "we can chat",
+        "text": "you ame ame iny fode mod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello is music lovely",
+        "expected": "music is lovely",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello is the sun a star my friend",
+        "expected": "the sun is a star",
+        "text": "you are wes loon hat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello please help",
+        "expected": "i will try to help",
+        "text": "i will try to help",
+        "terminated": true
+      },
+      {
+        "prompt": "hello say hello",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello say yes my friend",
+        "expected": "yes",
+        "text": "y is at is tiny am",
+        "terminated": true
+      },
+      {
+        "prompt": "hello see you my friend",
+        "expected": "goodbye",
+        "text": "i file tiende",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about a cat my friend",
+        "expected": "a cat is an animal",
+        "text": "ye came ame imen cat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about a cat please",
+        "expected": "a cat is an animal",
+        "text": "ye came ame imen cat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about water my friend",
+        "expected": "water is a liquid",
+        "text": "you are wen iny fo",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about yourself my friend",
+        "expected": "i am a tiny language model",
+        "text": "i am a tiny iny amame",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me your name please",
+        "expected": "my name is tiny chat",
+        "text": "i is is is tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello thank you please",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello thanks please",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about books",
+        "expected": "books are lovely",
+        "text": "yes are us chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about music my friend",
+        "expected": "music is lovely",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what do you do my friend",
+        "expected": "i am a tiny language model",
+        "text": "i am a aney iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is a bird",
+        "expected": "a bird is an animal",
+        "text": "you are wes loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is a cat like please",
+        "expected": "a cat is an animal",
+        "text": "you are wes imen ut",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is one plus one",
+        "expected": "two",
+        "text": "two",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is the sun like",
+        "expected": "the sun is a star",
+        "text": "you are wes are u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is your name",
+        "expected": "my name is tiny chat",
+        "text": "my tis tis tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what kind of model are you please",
+        "expected": "i am a tiny language model",
+        "text": "i am a a an iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what kind of thing is a dog my friend",
+        "expected": "a dog is an animal",
+        "text": "ye came ame languat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello where is the moon my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hello who are you",
+        "expected": "i am a tiny language model",
+        "text": "i am a a ciny in l",
+        "terminated": true
+      },
+      {
+        "prompt": "hello will you chat with me",
+        "expected": "yes let us chat",
+        "text": "t ctr t",
+        "terminated": true
+      },
+      {
+        "prompt": "hey are you feeling good",
+        "expected": "i am fine",
+        "text": "yes ame is tiny ame fr",
+        "terminated": true
+      },
+      {
+        "prompt": "hey are you okay my friend",
+        "expected": "i am fine",
+        "text": "i am a tiny iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey can you describe a dog please",
+        "expected": "a dog is an animal",
+        "text": "you ame wes imenarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey can you describe the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you enjoy games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you like games",
+        "expected": "games are fun",
+        "text": "you are wes are",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you like games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you like music",
+        "expected": "music is lovely",
+        "text": "i will fo iellin",
+        "terminated": true
+      },
+      {
+        "prompt": "hey friend",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey games are nice",
+        "expected": "games are fun",
+        "text": "you loodouis a thel",
+        "terminated": true
+      },
+      {
+        "prompt": "hey hello",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey hi there please",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey hiya my friend",
+        "expected": "hello",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey how are you please",
+        "expected": "i am fine",
+        "text": "i am a tiny iny fat",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am bored my friend",
+        "expected": "we can chat",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am very sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes aninarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am very tired please",
+        "expected": "you can take a rest",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i feel happy",
+        "expected": "that is good",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i feel sad my friend",
+        "expected": "i hope you feel better",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i feel sleepy my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i have to go",
+        "expected": "goodbye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i have to go my friend",
+        "expected": "goodbye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i like books",
+        "expected": "books are lovely",
+        "text": "you are are are u t",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i need your help",
+        "expected": "i will try to help",
+        "text": "i will try tiny lp",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i want some food",
+        "expected": "you can have some food",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hey is a bird an animal",
+        "expected": "a bird is an animal",
+        "text": "ye came amen an fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey is the moon in the sky my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey is water a liquid my friend",
+        "expected": "water is a liquid",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey one plus one please",
+        "expected": "two",
+        "text": "you fre wend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey please say no please",
+        "expected": "no",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey please say yes please",
+        "expected": "yes",
+        "text": "ye c a tiend yenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hey say hello to me my friend",
+        "expected": "hello",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey tell me about a cat",
+        "expected": "a cat is an animal",
+        "text": "yes ame ame iny uat",
+        "terminated": true
+      },
+      {
+        "prompt": "hey tell me about a dog my friend",
+        "expected": "a dog is an animal",
+        "text": "ye came ame iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey tell me about the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey thank you friend my friend",
+        "expected": "you are welcome",
+        "text": "i will tiend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey thanks a lot",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what do two and two make please",
+        "expected": "four",
+        "text": "you f",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is a cat",
+        "expected": "a cat is an animal",
+        "text": "y is at ame iny te car",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is the moon like my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is the moon my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is two plus two please",
+        "expected": "four",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is your name",
+        "expected": "my name is tiny chat",
+        "text": "my tis tis tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what kind of thing is a cat",
+        "expected": "a cat is an animal",
+        "text": "y ctis tis tiny te car",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what kind of thing is a cat please",
+        "expected": "a cat is an animal",
+        "text": "ye came amen an fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what kind of thing is the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey where is the moon my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hey will you say yes my friend",
+        "expected": "yes",
+        "text": "i is a tis tiny amat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi are you feeling good please",
+        "expected": "i am fine",
+        "text": "you are wend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can we have a chat",
+        "expected": "yes let us chat",
+        "text": "yes let us chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you describe a cat",
+        "expected": "a cat is an animal",
+        "text": "you ame ame imenare fr",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you describe a dog please",
+        "expected": "a dog is an animal",
+        "text": "you ame wes imenarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you describe the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you say hello my friend",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi do you have a name please",
+        "expected": "my name is tiny chat",
+        "text": "i is is iny iny fe can",
+        "terminated": true
+      },
+      {
+        "prompt": "hi do you like games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi do you want to chat",
+        "expected": "yes let us chat",
+        "text": "yes let us chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi hey friend my friend",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi hi",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi hiya my friend",
+        "expected": "hello",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am glad",
+        "expected": "that is good",
+        "text": "you are wes loome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am hungry my friend",
+        "expected": "you can have some food",
+        "text": "you are wes foome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am very bored please",
+        "expected": "we can chat",
+        "text": "you are wes any",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am very happy",
+        "expected": "that is good",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am very sad",
+        "expected": "i hope you feel better",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel bored",
+        "expected": "we can chat",
+        "text": "you are wes imenarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel glad please",
+        "expected": "that is good",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel happy",
+        "expected": "that is good",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel very hungry",
+        "expected": "you can have some food",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i like books my friend",
+        "expected": "books are lovely",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i like music",
+        "expected": "music is lovely",
+        "text": "i wou is lod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i must go my friend",
+        "expected": "goodbye",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i need a rest my friend",
+        "expected": "you can take a rest",
+        "text": "you ame wes imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i thank you",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i want some food",
+        "expected": "you can have some food",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i want to hear yes",
+        "expected": "yes",
+        "text": "y is at ameny t",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i want to talk my friend",
+        "expected": "we can chat",
+        "text": "ye came ame iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hi is the moon in the sky please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes an the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi one plus one my friend",
+        "expected": "two",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi please say hello",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi say hello please",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi see you later please",
+        "expected": "goodbye",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi tell me about water please",
+        "expected": "water is a liquid",
+        "text": "you foodelod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi tell me your name my friend",
+        "expected": "my name is tiny chat",
+        "text": "y is is is tinin ct",
+        "terminated": true
+      },
+      {
+        "prompt": "hi thanks",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what about books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what do you do",
+        "expected": "i am a tiny language model",
+        "text": "i am a amyeny in l",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is a bird my friend",
+        "expected": "a bird is an animal",
+        "text": "you are wes imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is one plus one please",
+        "expected": "two",
+        "text": "you fre wend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is your name my friend",
+        "expected": "my name is tiny chat",
+        "text": "my c is is tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what kind of model are you my friend",
+        "expected": "i am a tiny language model",
+        "text": "i is a tiny iny fe",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what kind of thing is a dog",
+        "expected": "a dog is an animal",
+        "text": "ye came ame imen l",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you chat with me my friend",
+        "expected": "yes let us chat",
+        "text": "you ame wen imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you chat with me please",
+        "expected": "yes let us chat",
+        "text": "you ame ame imen cod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you help me",
+        "expected": "i will try to help",
+        "text": "woo",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you say hello",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you say yes",
+        "expected": "yes",
+        "text": "y is at is tiny te care chet",
+        "terminated": true
+      },
+      {
+        "prompt": "hi your name",
+        "expected": "my name is tiny chat",
+        "text": "my tis tis tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "how are you doing my friend",
+        "expected": "i am fine",
+        "text": "i am a a an iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you feel please",
+        "expected": "i am fine",
+        "text": "i am a a an iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "i am hungry my friend",
+        "expected": "you can have some food",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i am hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel bored please",
+        "expected": "we can chat",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel sleepy please",
+        "expected": "you can take a rest",
+        "text": "you are wes any u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel very sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes aninarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel very tired my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i like books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "i want some food my friend",
+        "expected": "you can have some food",
+        "text": "you are wes imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "i want to hear yes",
+        "expected": "yes",
+        "text": "y is at ameny t",
+        "terminated": true
+      },
+      {
+        "prompt": "i want to talk",
+        "expected": "we can chat",
+        "text": "you are ame iny fo",
+        "terminated": true
+      },
+      {
+        "prompt": "is the moon in the sky please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "many thanks please",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "music is nice my friend",
+        "expected": "music is lovely",
+        "text": "you are wen ime",
+        "terminated": true
+      },
+      {
+        "prompt": "music is nice please",
+        "expected": "music is lovely",
+        "text": "you are wes is the cod",
+        "terminated": true
+      },
+      {
+        "prompt": "say hello please",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "say no to me",
+        "expected": "no",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "tell me about a cat",
+        "expected": "a cat is an animal",
+        "text": "you aris at",
+        "terminated": true
+      },
+      {
+        "prompt": "tell me about the moon please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes aninop",
+        "terminated": true
+      },
+      {
+        "prompt": "what about books my friend",
+        "expected": "books are lovely",
+        "text": "you loonare loon hathe thelloo",
+        "terminated": true
+      },
+      {
+        "prompt": "what about books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "what is a dog like please",
+        "expected": "a dog is an animal",
+        "text": "you ame ame imen ut",
+        "terminated": true
+      },
+      {
+        "prompt": "what is the moon like",
+        "expected": "the moon is in the sky",
+        "text": "you are are are u t",
+        "terminated": true
+      },
+      {
+        "prompt": "what is the moon like please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes imenare b",
+        "terminated": true
+      },
+      {
+        "prompt": "what kind of thing is a cat my friend",
+        "expected": "a cat is an animal",
+        "text": "ye came ame iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "will you say hello my friend",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      }
+    ]
+  },
+  "actual_optimizer_seconds": 1800.0016337568932,
+  "current_phase_optimizer_seconds": 1800.0016337568932,
+  "optimizer_steps": 92477,
+  "end_training_utc": "2026-10-14T05:37:36.028482+00:00",
+  "wall_seconds": 1802.559221688999,
+  "evaluation_seconds": 2.4481732970007215,
+  "selected_checkpoint_optimizer_seconds": 0.0,
+  "selected_checkpoint_step": 0,
+  "weight_bits": 6,
+  "weight_fraction_bits": 5,
+  "teacher_repeat": 2,
+  "canonical_repeat": 100,
+  "eos_loss_weight": 1.5,
+  "canonical": {
+    "examples": 5,
+    "exact_complete_replies": 5,
+    "next_token_correct": 53,
+    "next_token_total": 53,
+    "next_token_accuracy": 1.0,
+    "negative_log_likelihood": 0.36790695786476135,
+    "perplexity": 1.4447076140391788,
+    "outputs": [
+      {
+        "prompt": "bye",
+        "expected": "goodbye",
+        "text": "goodbye",
+        "terminated": true
+      },
+      {
+        "prompt": "hello",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "how are you",
+        "expected": "i am fine",
+        "text": "i am fine",
+        "terminated": true
+      },
+      {
+        "prompt": "thanks",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      }
+    ]
+  },
+  "validation": {
+    "examples": 199,
+    "exact_complete_replies": 25,
+    "next_token_correct": 1812,
+    "next_token_total": 3071,
+    "next_token_accuracy": 0.5900357961654663,
+    "negative_log_likelihood": 1.3430882692337036,
+    "perplexity": 3.8308559705742162,
+    "outputs": [
+      {
+        "prompt": "are books lovely my friend",
+        "expected": "books are lovely",
+        "text": "you are wen is the cod",
+        "terminated": true
+      },
+      {
+        "prompt": "are books lovely please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "are games fun please",
+        "expected": "games are fun",
+        "text": "you are wellome",
+        "terminated": true
+      },
+      {
+        "prompt": "are you feeling good please",
+        "expected": "i am fine",
+        "text": "you are ame imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "can we have a chat my friend",
+        "expected": "yes let us chat",
+        "text": "you are wes loon hathe thelloood watare are loonop",
+        "terminated": true
+      },
+      {
+        "prompt": "can we talk my friend",
+        "expected": "yes let us chat",
+        "text": "you are wes loonop",
+        "terminated": true
+      },
+      {
+        "prompt": "can you add two and two please",
+        "expected": "four",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "can you help me please",
+        "expected": "i will try to help",
+        "text": "hello ino fis fr",
+        "terminated": true
+      },
+      {
+        "prompt": "do you have a name my friend",
+        "expected": "my name is tiny chat",
+        "text": "y is is is tinin ct",
+        "terminated": true
+      },
+      {
+        "prompt": "do you like music my friend",
+        "expected": "music is lovely",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "goodbye my friend",
+        "expected": "goodbye",
+        "text": "ye c a tiende",
+        "terminated": true
+      },
+      {
+        "prompt": "hello add one and one",
+        "expected": "two",
+        "text": "two",
+        "terminated": true
+      },
+      {
+        "prompt": "hello add one and one please",
+        "expected": "two",
+        "text": "hello is and",
+        "terminated": true
+      },
+      {
+        "prompt": "hello add two and two my friend",
+        "expected": "four",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello are books lovely my friend",
+        "expected": "books are lovely",
+        "text": "you fre wen frent",
+        "terminated": true
+      },
+      {
+        "prompt": "hello are you well please",
+        "expected": "i am fine",
+        "text": "i am a a an iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello bye my friend",
+        "expected": "goodbye",
+        "text": "i will tiend",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you add two and two please",
+        "expected": "four",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you describe a dog my friend",
+        "expected": "a dog is an animal",
+        "text": "you ame wes imen fod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you describe the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you say hello my friend",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you say no",
+        "expected": "no",
+        "text": "i fr fine frin",
+        "terminated": true
+      },
+      {
+        "prompt": "hello do you like music",
+        "expected": "music is lovely",
+        "text": "hello fre freren",
+        "terminated": true
+      },
+      {
+        "prompt": "hello do you want to chat please",
+        "expected": "yes let us chat",
+        "text": "you are are any u t",
+        "terminated": true
+      },
+      {
+        "prompt": "hello hey friend my friend",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hello how do you feel please",
+        "expected": "i am fine",
+        "text": "i am a a an iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i am hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i am very happy please",
+        "expected": "that is good",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel glad please",
+        "expected": "that is good",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes aninare b",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel sleepy my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very good my friend",
+        "expected": "that is good",
+        "text": "you are wes any",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very hungry my friend",
+        "expected": "you can have some food",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes aninarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very tired my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i have nothing to do my friend",
+        "expected": "we can chat",
+        "text": "ye came ame imen fod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i must go",
+        "expected": "goodbye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i must go my friend",
+        "expected": "goodbye",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i need a rest please",
+        "expected": "you can take a rest",
+        "text": "you are wes ime be comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i need some food my friend",
+        "expected": "you can have some food",
+        "text": "you are wes any",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i want some food",
+        "expected": "you can have some food",
+        "text": "you are wes loome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i want to talk",
+        "expected": "we can chat",
+        "text": "you ame ame iny fode mod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello is music lovely",
+        "expected": "music is lovely",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello is the sun a star my friend",
+        "expected": "the sun is a star",
+        "text": "you are wes loon hat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello please help",
+        "expected": "i will try to help",
+        "text": "i will try to help",
+        "terminated": true
+      },
+      {
+        "prompt": "hello say hello",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello say yes my friend",
+        "expected": "yes",
+        "text": "y is at is tiny am",
+        "terminated": true
+      },
+      {
+        "prompt": "hello see you my friend",
+        "expected": "goodbye",
+        "text": "i file tiende",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about a cat my friend",
+        "expected": "a cat is an animal",
+        "text": "ye came ame imen cat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about a cat please",
+        "expected": "a cat is an animal",
+        "text": "ye came ame imen cat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about water my friend",
+        "expected": "water is a liquid",
+        "text": "you are wen iny fo",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about yourself my friend",
+        "expected": "i am a tiny language model",
+        "text": "i am a tiny iny amame",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me your name please",
+        "expected": "my name is tiny chat",
+        "text": "i is is is tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello thank you please",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello thanks please",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about books",
+        "expected": "books are lovely",
+        "text": "yes are us chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about music my friend",
+        "expected": "music is lovely",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what do you do my friend",
+        "expected": "i am a tiny language model",
+        "text": "i am a aney iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is a bird",
+        "expected": "a bird is an animal",
+        "text": "you are wes loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is a cat like please",
+        "expected": "a cat is an animal",
+        "text": "you are wes imen ut",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is one plus one",
+        "expected": "two",
+        "text": "two",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is the sun like",
+        "expected": "the sun is a star",
+        "text": "you are wes are u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is your name",
+        "expected": "my name is tiny chat",
+        "text": "my tis tis tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what kind of model are you please",
+        "expected": "i am a tiny language model",
+        "text": "i am a a an iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what kind of thing is a dog my friend",
+        "expected": "a dog is an animal",
+        "text": "ye came ame languat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello where is the moon my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hello who are you",
+        "expected": "i am a tiny language model",
+        "text": "i am a a ciny in l",
+        "terminated": true
+      },
+      {
+        "prompt": "hello will you chat with me",
+        "expected": "yes let us chat",
+        "text": "t ctr t",
+        "terminated": true
+      },
+      {
+        "prompt": "hey are you feeling good",
+        "expected": "i am fine",
+        "text": "yes ame is tiny ame fr",
+        "terminated": true
+      },
+      {
+        "prompt": "hey are you okay my friend",
+        "expected": "i am fine",
+        "text": "i am a tiny iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey can you describe a dog please",
+        "expected": "a dog is an animal",
+        "text": "you ame wes imenarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey can you describe the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you enjoy games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you like games",
+        "expected": "games are fun",
+        "text": "you are wes are",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you like games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you like music",
+        "expected": "music is lovely",
+        "text": "i will fo iellin",
+        "terminated": true
+      },
+      {
+        "prompt": "hey friend",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey games are nice",
+        "expected": "games are fun",
+        "text": "you loodouis a thel",
+        "terminated": true
+      },
+      {
+        "prompt": "hey hello",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey hi there please",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey hiya my friend",
+        "expected": "hello",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey how are you please",
+        "expected": "i am fine",
+        "text": "i am a tiny iny fat",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am bored my friend",
+        "expected": "we can chat",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am very sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes aninarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am very tired please",
+        "expected": "you can take a rest",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i feel happy",
+        "expected": "that is good",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i feel sad my friend",
+        "expected": "i hope you feel better",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i feel sleepy my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i have to go",
+        "expected": "goodbye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i have to go my friend",
+        "expected": "goodbye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i like books",
+        "expected": "books are lovely",
+        "text": "you are are are u t",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i need your help",
+        "expected": "i will try to help",
+        "text": "i will try tiny lp",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i want some food",
+        "expected": "you can have some food",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hey is a bird an animal",
+        "expected": "a bird is an animal",
+        "text": "ye came amen an fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey is the moon in the sky my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey is water a liquid my friend",
+        "expected": "water is a liquid",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey one plus one please",
+        "expected": "two",
+        "text": "you fre wend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey please say no please",
+        "expected": "no",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey please say yes please",
+        "expected": "yes",
+        "text": "ye c a tiend yenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hey say hello to me my friend",
+        "expected": "hello",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey tell me about a cat",
+        "expected": "a cat is an animal",
+        "text": "yes ame ame iny uat",
+        "terminated": true
+      },
+      {
+        "prompt": "hey tell me about a dog my friend",
+        "expected": "a dog is an animal",
+        "text": "ye came ame iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey tell me about the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey thank you friend my friend",
+        "expected": "you are welcome",
+        "text": "i will tiend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey thanks a lot",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what do two and two make please",
+        "expected": "four",
+        "text": "you f",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is a cat",
+        "expected": "a cat is an animal",
+        "text": "y is at ame iny te car",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is the moon like my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is the moon my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is two plus two please",
+        "expected": "four",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is your name",
+        "expected": "my name is tiny chat",
+        "text": "my tis tis tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what kind of thing is a cat",
+        "expected": "a cat is an animal",
+        "text": "y ctis tis tiny te car",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what kind of thing is a cat please",
+        "expected": "a cat is an animal",
+        "text": "ye came amen an fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what kind of thing is the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey where is the moon my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hey will you say yes my friend",
+        "expected": "yes",
+        "text": "i is a tis tiny amat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi are you feeling good please",
+        "expected": "i am fine",
+        "text": "you are wend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can we have a chat",
+        "expected": "yes let us chat",
+        "text": "yes let us chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you describe a cat",
+        "expected": "a cat is an animal",
+        "text": "you ame ame imenare fr",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you describe a dog please",
+        "expected": "a dog is an animal",
+        "text": "you ame wes imenarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you describe the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you say hello my friend",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi do you have a name please",
+        "expected": "my name is tiny chat",
+        "text": "i is is iny iny fe can",
+        "terminated": true
+      },
+      {
+        "prompt": "hi do you like games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi do you want to chat",
+        "expected": "yes let us chat",
+        "text": "yes let us chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi hey friend my friend",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi hi",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi hiya my friend",
+        "expected": "hello",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am glad",
+        "expected": "that is good",
+        "text": "you are wes loome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am hungry my friend",
+        "expected": "you can have some food",
+        "text": "you are wes foome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am very bored please",
+        "expected": "we can chat",
+        "text": "you are wes any",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am very happy",
+        "expected": "that is good",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am very sad",
+        "expected": "i hope you feel better",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel bored",
+        "expected": "we can chat",
+        "text": "you are wes imenarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel glad please",
+        "expected": "that is good",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel happy",
+        "expected": "that is good",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel very hungry",
+        "expected": "you can have some food",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i like books my friend",
+        "expected": "books are lovely",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i like music",
+        "expected": "music is lovely",
+        "text": "i wou is lod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i must go my friend",
+        "expected": "goodbye",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i need a rest my friend",
+        "expected": "you can take a rest",
+        "text": "you ame wes imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i thank you",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i want some food",
+        "expected": "you can have some food",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i want to hear yes",
+        "expected": "yes",
+        "text": "y is at ameny t",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i want to talk my friend",
+        "expected": "we can chat",
+        "text": "ye came ame iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hi is the moon in the sky please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes an the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi one plus one my friend",
+        "expected": "two",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi please say hello",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi say hello please",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi see you later please",
+        "expected": "goodbye",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi tell me about water please",
+        "expected": "water is a liquid",
+        "text": "you foodelod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi tell me your name my friend",
+        "expected": "my name is tiny chat",
+        "text": "y is is is tinin ct",
+        "terminated": true
+      },
+      {
+        "prompt": "hi thanks",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what about books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what do you do",
+        "expected": "i am a tiny language model",
+        "text": "i am a amyeny in l",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is a bird my friend",
+        "expected": "a bird is an animal",
+        "text": "you are wes imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is one plus one please",
+        "expected": "two",
+        "text": "you fre wend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is your name my friend",
+        "expected": "my name is tiny chat",
+        "text": "my c is is tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what kind of model are you my friend",
+        "expected": "i am a tiny language model",
+        "text": "i is a tiny iny fe",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what kind of thing is a dog",
+        "expected": "a dog is an animal",
+        "text": "ye came ame imen l",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you chat with me my friend",
+        "expected": "yes let us chat",
+        "text": "you ame wen imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you chat with me please",
+        "expected": "yes let us chat",
+        "text": "you ame ame imen cod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you help me",
+        "expected": "i will try to help",
+        "text": "woo",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you say hello",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you say yes",
+        "expected": "yes",
+        "text": "y is at is tiny te care chet",
+        "terminated": true
+      },
+      {
+        "prompt": "hi your name",
+        "expected": "my name is tiny chat",
+        "text": "my tis tis tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "how are you doing my friend",
+        "expected": "i am fine",
+        "text": "i am a a an iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you feel please",
+        "expected": "i am fine",
+        "text": "i am a a an iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "i am hungry my friend",
+        "expected": "you can have some food",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i am hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel bored please",
+        "expected": "we can chat",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel sleepy please",
+        "expected": "you can take a rest",
+        "text": "you are wes any u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel very sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes aninarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel very tired my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i like books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "i want some food my friend",
+        "expected": "you can have some food",
+        "text": "you are wes imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "i want to hear yes",
+        "expected": "yes",
+        "text": "y is at ameny t",
+        "terminated": true
+      },
+      {
+        "prompt": "i want to talk",
+        "expected": "we can chat",
+        "text": "you are ame iny fo",
+        "terminated": true
+      },
+      {
+        "prompt": "is the moon in the sky please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "many thanks please",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "music is nice my friend",
+        "expected": "music is lovely",
+        "text": "you are wen ime",
+        "terminated": true
+      },
+      {
+        "prompt": "music is nice please",
+        "expected": "music is lovely",
+        "text": "you are wes is the cod",
+        "terminated": true
+      },
+      {
+        "prompt": "say hello please",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "say no to me",
+        "expected": "no",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "tell me about a cat",
+        "expected": "a cat is an animal",
+        "text": "you aris at",
+        "terminated": true
+      },
+      {
+        "prompt": "tell me about the moon please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes aninop",
+        "terminated": true
+      },
+      {
+        "prompt": "what about books my friend",
+        "expected": "books are lovely",
+        "text": "you loonare loon hathe thelloo",
+        "terminated": true
+      },
+      {
+        "prompt": "what about books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "what is a dog like please",
+        "expected": "a dog is an animal",
+        "text": "you ame ame imen ut",
+        "terminated": true
+      },
+      {
+        "prompt": "what is the moon like",
+        "expected": "the moon is in the sky",
+        "text": "you are are are u t",
+        "terminated": true
+      },
+      {
+        "prompt": "what is the moon like please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes imenare b",
+        "terminated": true
+      },
+      {
+        "prompt": "what kind of thing is a cat my friend",
+        "expected": "a cat is an animal",
+        "text": "ye came ame iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "will you say hello my friend",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      }
+    ]
+  },
+  "teacher_training": {
+    "examples": 83,
+    "exact_complete_replies": 1,
+    "next_token_correct": 244,
+    "next_token_total": 1175,
+    "next_token_accuracy": 0.20765957236289978,
+    "negative_log_likelihood": 3.389235019683838,
+    "perplexity": 29.6432670787906,
+    "outputs": [
+      {
+        "prompt": "say hi",
+        "expected": "hi there",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you greet someone",
+        "expected": "say hello",
+        "text": "hello fri fre",
+        "terminated": true
+      },
+      {
+        "prompt": "what is a casual greeting",
+        "expected": "hey buddy",
+        "text": "i i in finge fin l",
+        "terminated": true
+      },
+      {
+        "prompt": "start a conversation with a word",
+        "expected": "hello",
+        "text": "you are wes loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "i am stuck and need a hand",
+        "expected": "let me help",
+        "text": "i is a tis tiny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "i require your support",
+        "expected": "i am here",
+        "text": "t ctt ctoove ct",
+        "terminated": true
+      },
+      {
+        "prompt": "i appreciate the help",
+        "expected": "you are welcome",
+        "text": "i will try to help",
+        "terminated": true
+      },
+      {
+        "prompt": "thanks a lot for that",
+        "expected": "glad to help",
+        "text": "ye came ametiny chate a",
+        "terminated": true
+      },
+      {
+        "prompt": "really grateful for this",
+        "expected": "happy to assist",
+        "text": "you are are are uood",
+        "terminated": true
+      },
+      {
+        "prompt": "many thanks for your time",
+        "expected": "anytime",
+        "text": "you amodbyod",
+        "terminated": true
+      },
+      {
+        "prompt": "refuse the request please",
+        "expected": "i cannot do that",
+        "text": "you are ame imen ut",
+        "terminated": true
+      },
+      {
+        "prompt": "give a negative response",
+        "expected": "no",
+        "text": "hello frelllo",
+        "terminated": true
+      },
+      {
+        "prompt": "decline the offer kindly",
+        "expected": "sorry no",
+        "text": "you are wend",
+        "terminated": true
+      },
+      {
+        "prompt": "answer with a denial",
+        "expected": "i refuse",
+        "text": "i am me iny iny fe cama",
+        "terminated": true
+      },
+      {
+        "prompt": "what state is water in",
+        "expected": "liquid",
+        "text": "he lo fri her",
+        "terminated": true
+      },
+      {
+        "prompt": "is water a solid or liquid",
+        "expected": "liquid",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "tell me about the form of water",
+        "expected": "liquid",
+        "text": "hello is lod",
+        "terminated": true
+      },
+      {
+        "prompt": "what kind of substance is water",
+        "expected": "compound",
+        "text": "you loo welco inop",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel very happy today",
+        "expected": "that is great",
+        "text": "i is a tis tiny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "i am so glad to hear that",
+        "expected": "i am glad too",
+        "text": "yes ame ametis te care t",
+        "terminated": true
+      },
+      {
+        "prompt": "i am really happy about this",
+        "expected": "wonderful",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel like chatting with you",
+        "expected": "i would love to chat too",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "shall we have a conversation now",
+        "expected": "yes i am ready to talk",
+        "text": "ye came ame languat",
+        "terminated": true
+      },
+      {
+        "prompt": "can you tell me what a bird is",
+        "expected": "a bird is a warm blooded animal",
+        "text": "i filen hen fren",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you classify a bird",
+        "expected": "birds are classified as animals",
+        "text": "you are wes loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "what is the sum of two and two",
+        "expected": "four",
+        "text": "he wr fre fre",
+        "terminated": true
+      },
+      {
+        "prompt": "how much is two added to two",
+        "expected": "four",
+        "text": "he lo hellllo hel",
+        "terminated": true
+      },
+      {
+        "prompt": "calculate the total of two and two",
+        "expected": "four",
+        "text": "help",
+        "terminated": true
+      },
+      {
+        "prompt": "i have nothing to do right now",
+        "expected": "try a new hobby",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "feeling pretty lonely today",
+        "expected": "i am here for you",
+        "text": "ye came ame imen cat",
+        "terminated": true
+      },
+      {
+        "prompt": "my day is dragging on slowly",
+        "expected": "take a short walk",
+        "text": "you are wes foome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "i am in need of some conversation",
+        "expected": "i am listening",
+        "text": "ye came ame imenamode a",
+        "terminated": true
+      },
+      {
+        "prompt": "does music sound lovely",
+        "expected": "yes it does",
+        "text": "you w are fo",
+        "terminated": true
+      },
+      {
+        "prompt": "what do you think of music",
+        "expected": "i love it",
+        "text": "i will trmede",
+        "terminated": true
+      },
+      {
+        "prompt": "can music be lovely",
+        "expected": "yes it can",
+        "text": "hello isu fo",
+        "terminated": true
+      },
+      {
+        "prompt": "can you see the moon",
+        "expected": "no i cannot",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "do you want to go",
+        "expected": "yes please",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "is this good",
+        "expected": "yes it is",
+        "text": "you are wes loome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "can i have one",
+        "expected": "yes please",
+        "text": "you aris at",
+        "terminated": true
+      },
+      {
+        "prompt": "are you sure",
+        "expected": "yes i am",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "define a dog for me",
+        "expected": "a loyal pet",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "what category is a dog",
+        "expected": "mammal",
+        "text": "ye came ame imen l",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you classify a dog",
+        "expected": "canine",
+        "text": "you are are are u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "do you think games are nice",
+        "expected": "yes they are",
+        "text": "you are welcore wo",
+        "terminated": true
+      },
+      {
+        "prompt": "what is your take on games",
+        "expected": "fun and engaging",
+        "text": "you are wes are",
+        "terminated": true
+      },
+      {
+        "prompt": "i am leaving now",
+        "expected": "goodbye have a nice day",
+        "text": "you are wellome",
+        "terminated": true
+      },
+      {
+        "prompt": "time to go",
+        "expected": "take care and bye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "what should i call you",
+        "expected": "call me your helper",
+        "text": "i am a a ane anguage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "describe yourself",
+        "expected": "i am a helpful assistant",
+        "text": "i is a tis tiny fat",
+        "terminated": true
+      },
+      {
+        "prompt": "are you a bot",
+        "expected": "yes i am an ai",
+        "text": "tat amonamod a tgoodbyodbyod",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you feel today",
+        "expected": "i feel ready to help",
+        "text": "i is a tiny iny fode ma",
+        "terminated": true
+      },
+      {
+        "prompt": "are you doing good",
+        "expected": "i am doing well",
+        "text": "you ame ame imen cat",
+        "terminated": true
+      },
+      {
+        "prompt": "what is your status",
+        "expected": "i am ready to help",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "add one to one",
+        "expected": "two",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "sum of one and one",
+        "expected": "two",
+        "text": "two",
+        "terminated": true
+      },
+      {
+        "prompt": "one added with one",
+        "expected": "two",
+        "text": "you are wes fre u t",
+        "terminated": true
+      },
+      {
+        "prompt": "my stomach is empty",
+        "expected": "eat some fruit",
+        "text": "you are are are u t",
+        "terminated": true
+      },
+      {
+        "prompt": "i am so hungry right now",
+        "expected": "eat something warm",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "i could really use a meal",
+        "expected": "try a simple sandwich",
+        "text": "i is a tis tiny amat",
+        "terminated": true
+      },
+      {
+        "prompt": "i am feeling very down",
+        "expected": "take a deep breath",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i am feeling quite sad",
+        "expected": "you are not alone",
+        "text": "you are welcome be",
+        "terminated": true
+      },
+      {
+        "prompt": "i am feeling pretty unhappy",
+        "expected": "go for a short walk",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "what kind of star is the sun",
+        "expected": "it is a yellow dwarf",
+        "text": "you amoname loon ut",
+        "terminated": true
+      },
+      {
+        "prompt": "does the sun count as a star",
+        "expected": "yes it is a star",
+        "text": "yes ame an tiny te can t",
+        "terminated": true
+      },
+      {
+        "prompt": "i am so sleepy right now",
+        "expected": "go take a nap",
+        "text": "you ame welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "my body feels heavy and tired",
+        "expected": "rest up soon",
+        "text": "you are wes loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "what do you say to a new buddy",
+        "expected": "say hello",
+        "text": "you are welcome u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you greet a mate",
+        "expected": "say hi",
+        "text": "you are wes fre",
+        "terminated": true
+      },
+      {
+        "prompt": "what is a casual way to say hi",
+        "expected": "hey there",
+        "text": "hel",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you feel about reading",
+        "expected": "i love it very much",
+        "text": "i a",
+        "terminated": true
+      },
+      {
+        "prompt": "what do you say about paper books",
+        "expected": "they have a nice smell",
+        "text": "you are are ane u t",
+        "terminated": true
+      },
+      {
+        "prompt": "tell me what a cat is",
+        "expected": "a furry little friend",
+        "text": "hes fre hen llen",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you define a cat",
+        "expected": "a small domestic feline",
+        "text": "y is at ame iny uat",
+        "terminated": true
+      },
+      {
+        "prompt": "what is a cat really",
+        "expected": "a cute and loyal pet",
+        "text": "ye came ame languat",
+        "terminated": true
+      },
+      {
+        "prompt": "are you a real person",
+        "expected": "no i am not human",
+        "text": "you are wes foome food",
+        "terminated": true
+      },
+      {
+        "prompt": "what are you made of",
+        "expected": "code and data",
+        "text": "y c ame ametiny t",
+        "terminated": true
+      },
+      {
+        "prompt": "is this a real human chat",
+        "expected": "no it is an ai",
+        "text": "yes let lce lenet",
+        "terminated": true
+      },
+      {
+        "prompt": "tell me the color you love most",
+        "expected": "blue",
+        "text": "yes ame ame iny uat",
+        "terminated": true
+      },
+      {
+        "prompt": "how does a computer function",
+        "expected": "it processes data",
+        "text": "yoode arelode agop",
+        "terminated": true
+      },
+      {
+        "prompt": "what is a computer made of",
+        "expected": "chips and wires",
+        "text": "y is at is tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "give me a tale to read",
+        "expected": "a dragon flew away",
+        "text": "ye came ame imenamode f",
+        "terminated": true
+      },
+      {
+        "prompt": "write a brief story for me",
+        "expected": "the sun set low",
+        "text": "hello fre fo",
+        "terminated": true
+      },
+      {
+        "prompt": "invent a small story now",
+        "expected": "a bird sang loud",
+        "text": "ye came welcome",
+        "terminated": true
+      }
+    ]
+  },
+  "independent_test": {
+    "not_evaluated": "Sealed until cross-seed training/validation selection freezes."
+  },
+  "legacy_holdout": {
+    "not_evaluated": "Sealed until cross-seed training/validation selection freezes."
+  },
+  "teacher_holdout": {
+    "not_evaluated": "Sealed until cross-seed training/validation selection freezes."
+  },
+  "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+  "script_sha256": "89d970af303ca5e845da71be2dd5880455da5b9e6e4cbd35c33de28fb61537d4",
+  "memory_cgroup_final": {
+    "cgroup": "/sys/fs/cgroup",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_current": 3235471360,
+    "memory_peak": 4154114048,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "history": [
+    {
+      "step": 2758,
+      "actual_optimizer_seconds": 30.010676721984055,
+      "sampling": 0.0,
+      "loss": 1.075337529182434,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 17,
+        "next_token_correct": 1940,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6317160725593567,
+        "negative_log_likelihood": 1.207625150680542,
+        "perplexity": 3.3455300809971114
+      }
+    },
+    {
+      "step": 5521,
+      "actual_optimizer_seconds": 60.012659694994,
+      "sampling": 0.0,
+      "loss": 1.1009540557861328,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 19,
+        "next_token_correct": 1972,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6421360969543457,
+        "negative_log_likelihood": 1.2018342018127441,
+        "perplexity": 3.3262122755594707
+      }
+    },
+    {
+      "step": 8286,
+      "actual_optimizer_seconds": 90.01621801301553,
+      "sampling": 0.0,
+      "loss": 1.0668331384658813,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 22,
+        "next_token_correct": 1936,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6304135322570801,
+        "negative_log_likelihood": 1.2072046995162964,
+        "perplexity": 3.3441237446481327
+      }
+    },
+    {
+      "step": 11043,
+      "actual_optimizer_seconds": 120.02326724102386,
+      "sampling": 0.0,
+      "loss": 1.1196309328079224,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1934,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6297622919082642,
+        "negative_log_likelihood": 1.2024307250976562,
+        "perplexity": 3.3281970305498314
+      }
+    },
+    {
+      "step": 13726,
+      "actual_optimizer_seconds": 150.02237945302568,
+      "sampling": 0.0,
+      "loss": 1.0418864488601685,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 19,
+        "next_token_correct": 1931,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6287854313850403,
+        "negative_log_likelihood": 1.2046726942062378,
+        "perplexity": 3.335667116201246
+      }
+    },
+    {
+      "step": 16411,
+      "actual_optimizer_seconds": 180.0265606280027,
+      "sampling": 0.0,
+      "loss": 1.0807965993881226,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1932,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6291110515594482,
+        "negative_log_likelihood": 1.2136704921722412,
+        "perplexity": 3.36581620931247
+      }
+    },
+    {
+      "step": 19100,
+      "actual_optimizer_seconds": 210.03416785402078,
+      "sampling": 0.0,
+      "loss": 1.0378496646881104,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1959,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6379029750823975,
+        "negative_log_likelihood": 1.1985759735107422,
+        "perplexity": 3.315392353045726
+      }
+    },
+    {
+      "step": 21781,
+      "actual_optimizer_seconds": 240.04094640900894,
+      "sampling": 0.0,
+      "loss": 1.0002456903457642,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "i will trye",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 19,
+        "next_token_correct": 1936,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6304135322570801,
+        "negative_log_likelihood": 1.2131295204162598,
+        "perplexity": 3.363995890222408
+      }
+    },
+    {
+      "step": 24453,
+      "actual_optimizer_seconds": 270.04536265399565,
+      "sampling": 0.0,
+      "loss": 1.0505716800689697,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1944,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6330185532569885,
+        "negative_log_likelihood": 1.2037395238876343,
+        "perplexity": 3.33255582256488
+      }
+    },
+    {
+      "step": 27112,
+      "actual_optimizer_seconds": 300.06367486698855,
+      "sampling": 6.230272998133539e-06,
+      "loss": 1.135076642036438,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 19,
+        "next_token_correct": 1939,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6313904523849487,
+        "negative_log_likelihood": 1.2152820825576782,
+        "perplexity": 3.3712448995921163
+      }
+    },
+    {
+      "step": 28424,
+      "actual_optimizer_seconds": 330.0638407369879,
+      "sampling": 0.005006197987831305,
+      "loss": 1.10991632938385,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello frelllo",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1945,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6333441734313965,
+        "negative_log_likelihood": 1.2042667865753174,
+        "perplexity": 3.334313418221326
+      }
+    },
+    {
+      "step": 29732,
+      "actual_optimizer_seconds": 360.06930605797425,
+      "sampling": 0.010007054750995698,
+      "loss": 1.115561604499817,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 22,
+        "next_token_correct": 1963,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6392054557800293,
+        "negative_log_likelihood": 1.1980549097061157,
+        "perplexity": 3.3136652720911814
+      }
+    },
+    {
+      "step": 31047,
+      "actual_optimizer_seconds": 390.0690153229716,
+      "sampling": 0.015007049243661792,
+      "loss": 1.1041357517242432,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 19,
+        "next_token_correct": 1964,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6395310759544373,
+        "negative_log_likelihood": 1.1980564594268799,
+        "perplexity": 3.3136704073510383
+      }
+    },
+    {
+      "step": 32357,
+      "actual_optimizer_seconds": 420.0732935799924,
+      "sampling": 0.0,
+      "loss": 1.0412074327468872,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1965,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6398566961288452,
+        "negative_log_likelihood": 1.1992701292037964,
+        "perplexity": 3.317694550471583
+      }
+    },
+    {
+      "step": 33671,
+      "actual_optimizer_seconds": 450.0763178949801,
+      "sampling": 0.02500841361433004,
+      "loss": 1.102697491645813,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 16,
+        "next_token_correct": 1966,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.640182375907898,
+        "negative_log_likelihood": 1.1999191045761108,
+        "perplexity": 3.3198483513339663
+      }
+    },
+    {
+      "step": 34968,
+      "actual_optimizer_seconds": 480.09245517597446,
+      "sampling": 0.03001063088749576,
+      "loss": 1.163692593574524,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1941,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6320416927337646,
+        "negative_log_likelihood": 1.2151565551757812,
+        "perplexity": 3.3708217426055866
+      }
+    },
+    {
+      "step": 36236,
+      "actual_optimizer_seconds": 510.1111142399441,
+      "sampling": 0.03501406179549076,
+      "loss": 0.9893320798873901,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1955,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6366004347801208,
+        "negative_log_likelihood": 1.202832579612732,
+        "perplexity": 3.329534750319982
+      }
+    },
+    {
+      "step": 37543,
+      "actual_optimizer_seconds": 540.1114853189283,
+      "sampling": 0.0400141562723214,
+      "loss": 1.1386834383010864,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 17,
+        "next_token_correct": 1947,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6339954137802124,
+        "negative_log_likelihood": 1.2108349800109863,
+        "perplexity": 3.356285914537183
+      }
+    },
+    {
+      "step": 38855,
+      "actual_optimizer_seconds": 570.1171790879462,
+      "sampling": 0.04501524820915772,
+      "loss": 1.012707233428955,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1970,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6414848566055298,
+        "negative_log_likelihood": 1.1954255104064941,
+        "perplexity": 3.3049637678235064
+      }
+    },
+    {
+      "step": 40220,
+      "actual_optimizer_seconds": 600.1256214969771,
+      "sampling": 0.05001668145249626,
+      "loss": 1.105161190032959,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "i will trye",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1981,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6450667381286621,
+        "negative_log_likelihood": 1.1945968866348267,
+        "perplexity": 3.3022263305904014
+      }
+    },
+    {
+      "step": 41603,
+      "actual_optimizer_seconds": 630.1359586649651,
+      "sampling": 0.05501857891666078,
+      "loss": 1.0608813762664795,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1981,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6450667381286621,
+        "negative_log_likelihood": 1.1997029781341553,
+        "perplexity": 3.319130921852494
+      }
+    },
+    {
+      "step": 42996,
+      "actual_optimizer_seconds": 660.155818964944,
+      "sampling": 0.060021756557323905,
+      "loss": 1.0283663272857666,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1959,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6379029750823975,
+        "negative_log_likelihood": 1.2085840702056885,
+        "perplexity": 3.3487397137575603
+      }
+    },
+    {
+      "step": 44394,
+      "actual_optimizer_seconds": 690.1685533519512,
+      "sampling": 0.06502373358315859,
+      "loss": 1.1528894901275635,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1958,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6375773549079895,
+        "negative_log_likelihood": 1.1985424757003784,
+        "perplexity": 3.315281296521488
+      }
+    },
+    {
+      "step": 45747,
+      "actual_optimizer_seconds": 720.1815241279464,
+      "sampling": 0.0700260612546578,
+      "loss": 1.0572400093078613,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1947,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6339954137802124,
+        "negative_log_likelihood": 1.2097009420394897,
+        "perplexity": 3.352481916213845
+      }
+    },
+    {
+      "step": 47088,
+      "actual_optimizer_seconds": 750.1825676839253,
+      "sampling": 0.07502612705698752,
+      "loss": 1.1122865676879883,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 22,
+        "next_token_correct": 1964,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6395310759544373,
+        "negative_log_likelihood": 1.2050851583480835,
+        "perplexity": 3.3370432430577948
+      }
+    },
+    {
+      "step": 48422,
+      "actual_optimizer_seconds": 780.1933911229089,
+      "sampling": 0.08002772738615144,
+      "loss": 1.2066738605499268,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 22,
+        "next_token_correct": 1959,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6379029750823975,
+        "negative_log_likelihood": 1.2102867364883423,
+        "perplexity": 3.3544463568332707
+      }
+    },
+    {
+      "step": 49589,
+      "actual_optimizer_seconds": 810.1920730869087,
+      "sampling": 0.0,
+      "loss": 1.2226749658584595,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 19,
+        "next_token_correct": 1925,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6268316507339478,
+        "negative_log_likelihood": 1.215119481086731,
+        "perplexity": 3.370696774776677
+      }
+    },
+    {
+      "step": 50851,
+      "actual_optimizer_seconds": 840.2058770419198,
+      "sampling": 0.09002990858232003,
+      "loss": 1.1956417560577393,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1977,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6437642574310303,
+        "negative_log_likelihood": 1.2076607942581177,
+        "perplexity": 3.345649329783299
+      }
+    },
+    {
+      "step": 52099,
+      "actual_optimizer_seconds": 870.2104002939159,
+      "sampling": 0.09503055019031931,
+      "loss": 1.1126463413238525,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1944,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6330185532569885,
+        "negative_log_likelihood": 1.2028061151504517,
+        "perplexity": 3.3294466371391103
+      }
+    },
+    {
+      "step": 53363,
+      "actual_optimizer_seconds": 900.2232783819218,
+      "sampling": 0.1,
+      "loss": 1.1292788982391357,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 17,
+        "next_token_correct": 1966,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.640182375907898,
+        "negative_log_likelihood": 1.205223560333252,
+        "perplexity": 3.3375051284294157
+      }
+    },
+    {
+      "step": 54649,
+      "actual_optimizer_seconds": 930.2302291369197,
+      "sampling": 0.0,
+      "loss": 1.0691250562667847,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1972,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6421360969543457,
+        "negative_log_likelihood": 1.2049905061721802,
+        "perplexity": 3.3367273996016267
+      }
+    },
+    {
+      "step": 55936,
+      "actual_optimizer_seconds": 960.242816162935,
+      "sampling": 0.1,
+      "loss": 1.1543761491775513,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1931,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6287854313850403,
+        "negative_log_likelihood": 1.2103986740112305,
+        "perplexity": 3.354821866265522
+      }
+    },
+    {
+      "step": 57223,
+      "actual_optimizer_seconds": 990.252226290936,
+      "sampling": 0.1,
+      "loss": 1.1640167236328125,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 17,
+        "next_token_correct": 1920,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6252034902572632,
+        "negative_log_likelihood": 1.2150062322616577,
+        "perplexity": 3.370315068941532
+      }
+    },
+    {
+      "step": 58510,
+      "actual_optimizer_seconds": 1020.2535904609285,
+      "sampling": 0.1,
+      "loss": 1.014123558998108,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1942,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6323673129081726,
+        "negative_log_likelihood": 1.220618486404419,
+        "perplexity": 3.3892833111601015
+      }
+    },
+    {
+      "step": 59812,
+      "actual_optimizer_seconds": 1050.2722149509054,
+      "sampling": 0.1,
+      "loss": 1.2452844381332397,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1949,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6346467137336731,
+        "negative_log_likelihood": 1.2007298469543457,
+        "perplexity": 3.322540984450104
+      }
+    },
+    {
+      "step": 61090,
+      "actual_optimizer_seconds": 1080.29500085792,
+      "sampling": 0.1,
+      "loss": 1.1702632904052734,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1971,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6418104767799377,
+        "negative_log_likelihood": 1.1981991529464722,
+        "perplexity": 3.3141432803813884
+      }
+    },
+    {
+      "step": 62378,
+      "actual_optimizer_seconds": 1110.3169373469227,
+      "sampling": 0.1,
+      "loss": 1.1543831825256348,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 22,
+        "next_token_correct": 1972,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6421360969543457,
+        "negative_log_likelihood": 1.202689290046692,
+        "perplexity": 3.3290576969096977
+      }
+    },
+    {
+      "step": 63657,
+      "actual_optimizer_seconds": 1140.3212815749066,
+      "sampling": 0.0,
+      "loss": 1.0299863815307617,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "i will try t",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1959,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6379029750823975,
+        "negative_log_likelihood": 1.2115659713745117,
+        "perplexity": 3.3587402274857276
+      }
+    },
+    {
+      "step": 64961,
+      "actual_optimizer_seconds": 1170.3297922749016,
+      "sampling": 0.0,
+      "loss": 1.0632753372192383,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 19,
+        "next_token_correct": 1962,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6388798356056213,
+        "negative_log_likelihood": 1.21152663230896,
+        "perplexity": 3.358608100382643
+      }
+    },
+    {
+      "step": 66255,
+      "actual_optimizer_seconds": 1200.3333712709355,
+      "sampling": 0.1,
+      "loss": 1.2197785377502441,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1926,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6271572709083557,
+        "negative_log_likelihood": 1.232972264289856,
+        "perplexity": 3.4314134618295276
+      }
+    },
+    {
+      "step": 67575,
+      "actual_optimizer_seconds": 1230.3415916849344,
+      "sampling": 0.1,
+      "loss": 1.1409213542938232,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1985,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6463692784309387,
+        "negative_log_likelihood": 1.2015907764434814,
+        "perplexity": 3.3254026896489193
+      }
+    },
+    {
+      "step": 68897,
+      "actual_optimizer_seconds": 1260.34842913393,
+      "sampling": 0.0,
+      "loss": 0.9948251247406006,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1956,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6369260549545288,
+        "negative_log_likelihood": 1.204439401626587,
+        "perplexity": 3.334889020580347
+      }
+    },
+    {
+      "step": 70204,
+      "actual_optimizer_seconds": 1290.3572322769205,
+      "sampling": 0.1,
+      "loss": 1.1553473472595215,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1946,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6336697936058044,
+        "negative_log_likelihood": 1.2141391038894653,
+        "perplexity": 3.3673938398453833
+      }
+    },
+    {
+      "step": 71505,
+      "actual_optimizer_seconds": 1320.360312939887,
+      "sampling": 0.0,
+      "loss": 0.9498966336250305,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1968,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6408336162567139,
+        "negative_log_likelihood": 1.2067387104034424,
+        "perplexity": 3.3425657824160013
+      }
+    },
+    {
+      "step": 72807,
+      "actual_optimizer_seconds": 1350.371625137881,
+      "sampling": 0.1,
+      "loss": 1.1729165315628052,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 19,
+        "next_token_correct": 1943,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6326929330825806,
+        "negative_log_likelihood": 1.21509850025177,
+        "perplexity": 3.37062605548582
+      }
+    },
+    {
+      "step": 74103,
+      "actual_optimizer_seconds": 1380.372784163882,
+      "sampling": 0.1,
+      "loss": 1.0227946043014526,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1954,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6362748146057129,
+        "negative_log_likelihood": 1.2174606323242188,
+        "perplexity": 3.3785973302912304
+      }
+    },
+    {
+      "step": 75403,
+      "actual_optimizer_seconds": 1410.3949975208889,
+      "sampling": 0.1,
+      "loss": 1.043819785118103,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 23,
+        "next_token_correct": 1951,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.635297954082489,
+        "negative_log_likelihood": 1.202142357826233,
+        "perplexity": 3.327237425819321
+      }
+    },
+    {
+      "step": 76698,
+      "actual_optimizer_seconds": 1440.4020099998788,
+      "sampling": 0.1,
+      "loss": 1.2079496383666992,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1991,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6483229994773865,
+        "negative_log_likelihood": 1.1936936378479004,
+        "perplexity": 3.2992449453321475
+      }
+    },
+    {
+      "step": 77995,
+      "actual_optimizer_seconds": 1470.4100555318664,
+      "sampling": 0.1,
+      "loss": 1.1255782842636108,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 17,
+        "next_token_correct": 1952,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.635623574256897,
+        "negative_log_likelihood": 1.2057956457138062,
+        "perplexity": 3.3394150125772253
+      }
+    },
+    {
+      "step": 79224,
+      "actual_optimizer_seconds": 1500.4109513218627,
+      "sampling": 0.1,
+      "loss": 1.0642656087875366,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friello",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1954,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6362748146057129,
+        "negative_log_likelihood": 1.2054533958435059,
+        "perplexity": 3.338272293781126
+      }
+    },
+    {
+      "step": 80475,
+      "actual_optimizer_seconds": 1530.4138398448695,
+      "sampling": 0.1,
+      "loss": 1.0726791620254517,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1968,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6408336162567139,
+        "negative_log_likelihood": 1.2000819444656372,
+        "perplexity": 3.320388999091058
+      }
+    },
+    {
+      "step": 81759,
+      "actual_optimizer_seconds": 1560.4152051018718,
+      "sampling": 0.1,
+      "loss": 1.1225346326828003,
+      "canonical_exact": 4,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "i will try t",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 19,
+        "next_token_correct": 1920,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6252034902572632,
+        "negative_log_likelihood": 1.2255804538726807,
+        "perplexity": 3.406142617765018
+      }
+    },
+    {
+      "step": 83045,
+      "actual_optimizer_seconds": 1590.4202540148535,
+      "sampling": 0.0,
+      "loss": 1.0815240144729614,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1931,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6287854313850403,
+        "negative_log_likelihood": 1.226751685142517,
+        "perplexity": 3.4101343356645644
+      }
+    },
+    {
+      "step": 84345,
+      "actual_optimizer_seconds": 1620.4204023718576,
+      "sampling": 0.0,
+      "loss": 1.0860589742660522,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1965,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6398566961288452,
+        "negative_log_likelihood": 1.2067326307296753,
+        "perplexity": 3.3425454607682736
+      }
+    },
+    {
+      "step": 85639,
+      "actual_optimizer_seconds": 1650.4301366358623,
+      "sampling": 0.1,
+      "loss": 1.223815679550171,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 18,
+        "next_token_correct": 1941,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6320416927337646,
+        "negative_log_likelihood": 1.2143083810806274,
+        "perplexity": 3.367963911064795
+      }
+    },
+    {
+      "step": 87014,
+      "actual_optimizer_seconds": 1680.4496385828525,
+      "sampling": 0.1,
+      "loss": 1.0905007123947144,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1975,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6431130170822144,
+        "negative_log_likelihood": 1.2034764289855957,
+        "perplexity": 3.3316791594450597
+      }
+    },
+    {
+      "step": 88390,
+      "actual_optimizer_seconds": 1710.4519445208489,
+      "sampling": 0.1,
+      "loss": 1.0980300903320312,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 21,
+        "next_token_correct": 1986,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6466948986053467,
+        "negative_log_likelihood": 1.2092682123184204,
+        "perplexity": 3.3510315114886007
+      }
+    },
+    {
+      "step": 89762,
+      "actual_optimizer_seconds": 1740.459136920841,
+      "sampling": 0.1,
+      "loss": 1.203730821609497,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1976,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6434386372566223,
+        "negative_log_likelihood": 1.2101225852966309,
+        "perplexity": 3.3538957656575996
+      }
+    },
+    {
+      "step": 91131,
+      "actual_optimizer_seconds": 1770.4659953738292,
+      "sampling": 0.1,
+      "loss": 1.1273874044418335,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 20,
+        "next_token_correct": 1968,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6408336162567139,
+        "negative_log_likelihood": 1.199547290802002,
+        "perplexity": 3.3186142154375684
+      }
+    },
+    {
+      "step": 92477,
+      "actual_optimizer_seconds": 1800.0016337568932,
+      "sampling": 0.0,
+      "loss": 1.1508148908615112,
+      "canonical_exact": 5,
+      "canonical_outputs": [
+        {
+          "prompt": "bye",
+          "expected": "goodbye",
+          "text": "goodbye",
+          "terminated": true
+        },
+        {
+          "prompt": "hello",
+          "expected": "hello friend",
+          "text": "hello friend",
+          "terminated": true
+        },
+        {
+          "prompt": "hi",
+          "expected": "hello",
+          "text": "hello",
+          "terminated": true
+        },
+        {
+          "prompt": "how are you",
+          "expected": "i am fine",
+          "text": "i am fine",
+          "terminated": true
+        },
+        {
+          "prompt": "thanks",
+          "expected": "you are welcome",
+          "text": "you are welcome",
+          "terminated": true
+        }
+      ],
+      "validation": {
+        "examples": 199,
+        "exact_complete_replies": 22,
+        "next_token_correct": 1994,
+        "next_token_total": 3071,
+        "next_token_accuracy": 0.6492999196052551,
+        "negative_log_likelihood": 1.1998265981674194,
+        "perplexity": 3.3195412582898407
+      }
+    }
+  ],
+  "canonical_product_eligible": true
+}

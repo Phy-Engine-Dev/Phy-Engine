@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-83198dbcc222a653",
+  "object": "chat.completion",
+  "created": 1791949346,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"how does a computer function\",\n      \"reply\": \"a computer works with data\"\n    },\n    {\n      \"prompt\": \"explain what a computer is\",\n      \"reply\": \"a computer works with data\"\n    },\n    {\n      \"prompt\": \"what is a computer made of\",\n      \"reply\": \"a computer works with data\"\n    },\n    {\n      \"prompt\": \"define a computer simply\",\n      \"reply\": \"a computer works with data\"\n    },\n    {\n      \"prompt\": \"can you share a short story\",\n      \"reply\": \"a little bird flew home\"\n    },\n    {\n      \"prompt\": \"give me a tale to read\",\n      \"reply\": \"a little bird flew home\"\n    },\n    {\n      \"prompt\": \"write a brief story for me\",\n      \"reply\": \"a little bird flew home\"\n    },\n    {\n      \"prompt\": \"invent a small story now\",\n      \"reply\": \"a little bird flew home\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 190,
+    "total_tokens": 446,
+    "completion_tokens": 256,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

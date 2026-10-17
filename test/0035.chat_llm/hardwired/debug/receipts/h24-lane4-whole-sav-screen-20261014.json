@@ -1,0 +1,47 @@
+{
+  "scope": "Actual whole automatic SAV area screening; functional and model-quality acceptance separate",
+  "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+  "cgroup_before": {
+    "path": "/sys/fs/cgroup/system.slice/docker-4dd58ad4560fde2ab9b539e4ef9cab1fac531654e99ad554aff1fce8ae0eae37.scope",
+    "memory.max": "68719476736",
+    "memory.swap.max": "0",
+    "memory.current": "4452282368",
+    "memory.peak": "4944941056",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "area_limit": 10000,
+  "candidates": [
+    {
+      "name": "lane4-fused-rows-factored",
+      "core_sha256": "7f3ef676aa09df30d19c35d0887f11e61611bfcf790b498ab2a007c2c9d2de0f",
+      "weights_sha256": "7d329db7c065a38a96ab4879aa294cf8313cd728b7e0558ae051fda7725617e0",
+      "manual_elements": 10163,
+      "automatic_elements": 10165,
+      "automatic_wires": 21135,
+      "within_10000": false,
+      "subsequent_token_interval_static_cycles": 130,
+      "first_output_compute_static_cycles": 56,
+      "area_only": true,
+      "seconds": 55.382,
+      "automatic_sav_sha256": "7efb2a60345c515b6e81cb796c010d41ea2316681829ae7acd6f715bb013c054",
+      "export_receipt_sha256": "6ac02effc2a00ed17adf3f69c52ffba090525a68f11e6cf056bacab2218d0f8c"
+    }
+  ],
+  "passed": true,
+  "sources_sha256": {
+    "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/share-zero-width-fixed/verilog2plsav": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+    "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/test/0035.chat_llm/export_chat.py": "bf03b190cfdddf5b8269e455471d0219a15655b0c7bc2a90bb51ce3db5213f29",
+    "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/chat-fast-micro-20261014/lane4-fused-rows-factored/chat_lm.v": "7f3ef676aa09df30d19c35d0887f11e61611bfcf790b498ab2a007c2c9d2de0f",
+    "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/chat-fast-micro-20261014/lane4-fused-rows-factored/chat_top.v": "3d1fd134c2537ddda5c26f937c2326c6a51f3229dd6d00c151ba8259eb39ed55",
+    "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/chat-fast-micro-20261014/lane4-fused-rows-factored/weights.json": "7d329db7c065a38a96ab4879aa294cf8313cd728b7e0558ae051fda7725617e0"
+  },
+  "source_and_binary_stable": true,
+  "cgroup_after": {
+    "path": "/sys/fs/cgroup/system.slice/docker-4dd58ad4560fde2ab9b539e4ef9cab1fac531654e99ad554aff1fce8ae0eae37.scope",
+    "memory.max": "68719476736",
+    "memory.swap.max": "0",
+    "memory.current": "4477571072",
+    "memory.peak": "4944941056",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  }
+}

@@ -1,0 +1,4409 @@
+train	add one and one	two
+train	add one and one my friend	two
+train	add one and one please	two
+train	add two and two	four
+train	add two and two my friend	four
+train	add two and two please	four
+train	are games fun	games are fun
+train	are games fun my friend	games are fun
+train	are you a language model	i am a tiny language model
+train	are you a language model my friend	i am a tiny language model
+train	are you a language model please	i am a tiny language model
+train	are you a robot	i am a small model
+train	are you human	no i am a model
+train	are you okay	yes i am fine
+train	are you okay my friend	i am fine
+train	are you okay please	i am fine
+train	are you real	i am a small model
+train	are you well	i am fine
+train	are you well my friend	i am fine
+train	are you well please	i am fine
+train	books are nice	books are lovely
+train	books are nice my friend	books are lovely
+train	books are nice please	books are lovely
+train	bye	goodbye
+train	bye my friend	goodbye
+train	bye please	goodbye
+train	can we have a chat	yes let us chat
+train	can we have a chat please	yes let us chat
+train	can we talk	yes let us chat
+train	can we talk please	yes let us chat
+train	can you add one and one	two
+train	can you add one and one my friend	two
+train	can you add two and two my friend	four
+train	can you chat	yes let us chat
+train	can you chat my friend	yes let us chat
+train	can you chat please	yes let us chat
+train	can you describe a bird	a bird is an animal
+train	can you describe a bird my friend	a bird is an animal
+train	can you describe a bird please	a bird is an animal
+train	can you describe a cat	a cat is an animal
+train	can you describe a dog	a dog is an animal
+train	can you describe a dog please	a dog is an animal
+train	can you describe the moon	the moon is in the sky
+train	can you describe the moon my friend	the moon is in the sky
+train	can you describe the moon please	the moon is in the sky
+train	can you describe the sun	the sun is a star
+train	can you describe the sun please	the sun is a star
+train	can you describe water	water is a liquid
+train	can you describe water my friend	water is a liquid
+train	can you describe water please	water is a liquid
+train	can you help me	i will try to help
+train	can you help me my friend	i will try to help
+train	can you say hello	hello
+train	can you say hello my friend	hello
+train	can you say hello please	hello
+train	can you say no	no
+train	can you say no my friend	no
+train	can you say no please	no
+train	can you say yes	yes
+train	can you say yes my friend	yes
+train	can you say yes please	yes
+train	can you say your name my friend	my name is tiny chat
+train	can you say your name please	my name is tiny chat
+train	do you enjoy books	books are lovely
+train	do you enjoy books please	books are lovely
+train	do you enjoy games	games are fun
+train	do you enjoy games my friend	games are fun
+train	do you enjoy games please	games are fun
+train	do you enjoy music	music is lovely
+train	do you enjoy music my friend	music is lovely
+train	do you enjoy music please	music is lovely
+train	do you have a name please	my name is tiny chat
+train	do you like books	yes i like books
+train	do you like books my friend	books are lovely
+train	do you like books please	books are lovely
+train	do you like games	yes games are fun
+train	do you like games please	games are fun
+train	do you like music	yes music is lovely
+train	do you like music please	music is lovely
+train	do you want to chat	yes let us chat
+train	do you want to chat my friend	yes let us chat
+train	do you want to chat please	yes let us chat
+train	games are nice	games are fun
+train	games are nice my friend	games are fun
+train	good evening	good evening
+train	good morning	good morning
+train	good night	good night friend
+train	goodbye	goodbye friend
+train	goodbye please	goodbye
+train	greetings	hello
+train	greetings my friend	hello
+train	greetings please	hello
+train	hello	hello friend
+train	hello add one and one my friend	two
+train	hello add two and two	four
+train	hello add two and two please	four
+train	hello are books lovely	books are lovely
+train	hello are books lovely please	books are lovely
+train	hello are games fun	games are fun
+train	hello are games fun my friend	games are fun
+train	hello are games fun please	games are fun
+train	hello are you a language model	i am a tiny language model
+train	hello are you a language model my friend	i am a tiny language model
+train	hello are you feeling good	i am fine
+train	hello are you feeling good my friend	i am fine
+train	hello are you feeling good please	i am fine
+train	hello are you okay	i am fine
+train	hello are you okay my friend	i am fine
+train	hello are you okay please	i am fine
+train	hello are you well	i am fine
+train	hello are you well my friend	i am fine
+train	hello books are nice	books are lovely
+train	hello books are nice my friend	books are lovely
+train	hello books are nice please	books are lovely
+train	hello bye	goodbye
+train	hello bye please	goodbye
+train	hello can we have a chat	yes let us chat
+train	hello can we have a chat my friend	yes let us chat
+train	hello can we have a chat please	yes let us chat
+train	hello can we talk	yes let us chat
+train	hello can we talk my friend	yes let us chat
+train	hello can we talk please	yes let us chat
+train	hello can you add one and one	two
+train	hello can you add one and one my friend	two
+train	hello can you add one and one please	two
+train	hello can you add two and two	four
+train	hello can you add two and two my friend	four
+train	hello can you chat	yes let us chat
+train	hello can you chat my friend	yes let us chat
+train	hello can you chat please	yes let us chat
+train	hello can you describe a bird my friend	a bird is an animal
+train	hello can you describe a bird please	a bird is an animal
+train	hello can you describe a cat	a cat is an animal
+train	hello can you describe a cat my friend	a cat is an animal
+train	hello can you describe a cat please	a cat is an animal
+train	hello can you describe a dog	a dog is an animal
+train	hello can you describe a dog please	a dog is an animal
+train	hello can you describe the moon	the moon is in the sky
+train	hello can you describe the moon my friend	the moon is in the sky
+train	hello can you describe the moon please	the moon is in the sky
+train	hello can you describe the sun please	the sun is a star
+train	hello can you describe water	water is a liquid
+train	hello can you describe water my friend	water is a liquid
+train	hello can you describe water please	water is a liquid
+train	hello can you help me	i will try to help
+train	hello can you help me my friend	i will try to help
+train	hello can you help me please	i will try to help
+train	hello can you say hello	hello
+train	hello can you say hello please	hello
+train	hello can you say no my friend	no
+train	hello can you say no please	no
+train	hello can you say yes	yes
+train	hello can you say yes my friend	yes
+train	hello can you say yes please	yes
+train	hello can you say your name	my name is tiny chat
+train	hello can you say your name my friend	my name is tiny chat
+train	hello can you say your name please	my name is tiny chat
+train	hello do you enjoy books	books are lovely
+train	hello do you enjoy books my friend	books are lovely
+train	hello do you enjoy books please	books are lovely
+train	hello do you enjoy games	games are fun
+train	hello do you enjoy games my friend	games are fun
+train	hello do you enjoy games please	games are fun
+train	hello do you enjoy music please	music is lovely
+train	hello do you have a name	my name is tiny chat
+train	hello do you have a name please	my name is tiny chat
+train	hello do you like books	books are lovely
+train	hello do you like books my friend	books are lovely
+train	hello do you like books please	books are lovely
+train	hello do you like games please	games are fun
+train	hello do you like music my friend	music is lovely
+train	hello do you like music please	music is lovely
+train	hello do you want to chat	yes let us chat
+train	hello friend	hello friend
+train	hello friend my friend	hello friend
+train	hello games are nice	games are fun
+train	hello games are nice my friend	games are fun
+train	hello games are nice please	games are fun
+train	hello goodbye	goodbye
+train	hello goodbye my friend	goodbye
+train	hello goodbye please	goodbye
+train	hello greetings	hello
+train	hello greetings friend	hello friend
+train	hello greetings friend my friend	hello friend
+train	hello greetings friend please	hello friend
+train	hello greetings please	hello
+train	hello hello	hello friend
+train	hello hello friend	hello friend
+train	hello hello friend my friend	hello friend
+train	hello hello friend please	hello friend
+train	hello hello my friend	hello friend
+train	hello hello my friend my friend	hello friend
+train	hello hello my friend please	hello friend
+train	hello hello please	hello friend
+train	hello hey	hello
+train	hello hey friend	hello friend
+train	hello hey friend please	hello friend
+train	hello hey my friend	hello
+train	hello hey please	hello
+train	hello hi	hello
+train	hello hi my friend	hello
+train	hello hi please	hello
+train	hello hi there	hello friend
+train	hello hi there my friend	hello friend
+train	hello hi there please	hello friend
+train	hello hiya	hello
+train	hello hiya my friend	hello
+train	hello how are you	i am fine
+train	hello how are you doing	i am fine
+train	hello how are you doing my friend	i am fine
+train	hello how are you my friend	i am fine
+train	hello how are you please	i am fine
+train	hello how do you feel my friend	i am fine
+train	hello i am bored	we can chat
+train	hello i am bored my friend	we can chat
+train	hello i am bored please	we can chat
+train	hello i am glad	that is good
+train	hello i am glad my friend	that is good
+train	hello i am glad please	that is good
+train	hello i am happy	that is good
+train	hello i am happy my friend	that is good
+train	hello i am happy please	that is good
+train	hello i am hungry	you can have some food
+train	hello i am hungry my friend	you can have some food
+train	hello i am sad	i hope you feel better
+train	hello i am sad please	i hope you feel better
+train	hello i am sleepy	you can take a rest
+train	hello i am sleepy my friend	you can take a rest
+train	hello i am sleepy please	you can take a rest
+train	hello i am tired	you can take a rest
+train	hello i am tired my friend	you can take a rest
+train	hello i am tired please	you can take a rest
+train	hello i am unhappy my friend	i hope you feel better
+train	hello i am very bored	we can chat
+train	hello i am very bored my friend	we can chat
+train	hello i am very bored please	we can chat
+train	hello i am very happy	that is good
+train	hello i am very happy my friend	that is good
+train	hello i am very hungry	you can have some food
+train	hello i am very hungry my friend	you can have some food
+train	hello i am very hungry please	you can have some food
+train	hello i am very sad	i hope you feel better
+train	hello i am very sad my friend	i hope you feel better
+train	hello i am very tired	you can take a rest
+train	hello i am very tired my friend	you can take a rest
+train	hello i am very tired please	you can take a rest
+train	hello i feel bored	we can chat
+train	hello i feel bored my friend	we can chat
+train	hello i feel bored please	we can chat
+train	hello i feel glad	that is good
+train	hello i feel glad my friend	that is good
+train	hello i feel happy	that is good
+train	hello i feel happy my friend	that is good
+train	hello i feel happy please	that is good
+train	hello i feel hungry	you can have some food
+train	hello i feel sad	i hope you feel better
+train	hello i feel sad my friend	i hope you feel better
+train	hello i feel sleepy	you can take a rest
+train	hello i feel sleepy please	you can take a rest
+train	hello i feel unhappy	i hope you feel better
+train	hello i feel unhappy my friend	i hope you feel better
+train	hello i feel unhappy please	i hope you feel better
+train	hello i feel very bored	we can chat
+train	hello i feel very bored my friend	we can chat
+train	hello i feel very bored please	we can chat
+train	hello i feel very good	that is good
+train	hello i feel very good please	that is good
+train	hello i feel very hungry	you can have some food
+train	hello i feel very hungry please	you can have some food
+train	hello i feel very sad	i hope you feel better
+train	hello i feel very sad my friend	i hope you feel better
+train	hello i feel very tired	you can take a rest
+train	hello i feel very tired please	you can take a rest
+train	hello i have nothing to do	we can chat
+train	hello i have nothing to do please	we can chat
+train	hello i have to go	goodbye
+train	hello i have to go my friend	goodbye
+train	hello i have to go please	goodbye
+train	hello i like books my friend	books are lovely
+train	hello i like books please	books are lovely
+train	hello i like games	games are fun
+train	hello i like games my friend	games are fun
+train	hello i like games please	games are fun
+train	hello i like music	music is lovely
+train	hello i like music my friend	music is lovely
+train	hello i like music please	music is lovely
+train	hello i must go please	goodbye
+train	hello i need a rest my friend	you can take a rest
+train	hello i need some food	you can have some food
+train	hello i need some food please	you can have some food
+train	hello i need some help	i will try to help
+train	hello i need some help my friend	i will try to help
+train	hello i need some help please	i will try to help
+train	hello i need your help	i will try to help
+train	hello i need your help my friend	i will try to help
+train	hello i need your help please	i will try to help
+train	hello i thank you	you are welcome
+train	hello i thank you my friend	you are welcome
+train	hello i thank you please	you are welcome
+train	hello i want some food my friend	you can have some food
+train	hello i want some food please	you can have some food
+train	hello i want to hear hello	hello
+train	hello i want to hear hello please	hello
+train	hello i want to hear no	no
+train	hello i want to hear no my friend	no
+train	hello i want to hear no please	no
+train	hello i want to hear yes	yes
+train	hello i want to hear yes my friend	yes
+train	hello i want to talk my friend	we can chat
+train	hello i want to talk please	we can chat
+train	hello is a bird an animal	a bird is an animal
+train	hello is a bird an animal my friend	a bird is an animal
+train	hello is a bird an animal please	a bird is an animal
+train	hello is a cat an animal	a cat is an animal
+train	hello is a cat an animal my friend	a cat is an animal
+train	hello is a cat an animal please	a cat is an animal
+train	hello is a dog an animal my friend	a dog is an animal
+train	hello is a dog an animal please	a dog is an animal
+train	hello is music lovely my friend	music is lovely
+train	hello is music lovely please	music is lovely
+train	hello is the moon in the sky	the moon is in the sky
+train	hello is the moon in the sky my friend	the moon is in the sky
+train	hello is the moon in the sky please	the moon is in the sky
+train	hello is the sun a star	the sun is a star
+train	hello is the sun a star please	the sun is a star
+train	hello is water a liquid	water is a liquid
+train	hello is water a liquid my friend	water is a liquid
+train	hello is water a liquid please	water is a liquid
+train	hello let us chat	yes let us chat
+train	hello let us chat my friend	yes let us chat
+train	hello let us chat please	yes let us chat
+train	hello many thanks	you are welcome
+train	hello many thanks my friend	you are welcome
+train	hello many thanks please	you are welcome
+train	hello music is nice my friend	music is lovely
+train	hello music is nice please	music is lovely
+train	hello my friend	hello friend
+train	hello my friend my friend	hello friend
+train	hello my friend please	hello friend
+train	hello one plus one	two
+train	hello one plus one my friend	two
+train	hello one plus one please	two
+train	hello please	hello friend
+train	hello please give me help	i will try to help
+train	hello please give me help my friend	i will try to help
+train	hello please give me help please	i will try to help
+train	hello please help my friend	i will try to help
+train	hello please help please	i will try to help
+train	hello please say hello	hello
+train	hello please say hello my friend	hello
+train	hello please say hello please	hello
+train	hello please say no	no
+train	hello please say no my friend	no
+train	hello please say no please	no
+train	hello please say yes	yes
+train	hello please say yes my friend	yes
+train	hello please say yes please	yes
+train	hello say hello please	hello
+train	hello say hello to me	hello
+train	hello say hello to me my friend	hello
+train	hello say no my friend	no
+train	hello say no please	no
+train	hello say no to me	no
+train	hello say no to me my friend	no
+train	hello say no to me please	no
+train	hello say yes	yes
+train	hello say yes please	yes
+train	hello say yes to me my friend	yes
+train	hello see you	goodbye
+train	hello see you later	goodbye
+train	hello see you later my friend	goodbye
+train	hello see you please	goodbye
+train	hello tell me about a bird	a bird is an animal
+train	hello tell me about a bird my friend	a bird is an animal
+train	hello tell me about a dog	a dog is an animal
+train	hello tell me about a dog my friend	a dog is an animal
+train	hello tell me about a dog please	a dog is an animal
+train	hello tell me about the moon	the moon is in the sky
+train	hello tell me about the moon my friend	the moon is in the sky
+train	hello tell me about the moon please	the moon is in the sky
+train	hello tell me about the sun	the sun is a star
+train	hello tell me about the sun my friend	the sun is a star
+train	hello tell me about the sun please	the sun is a star
+train	hello tell me about water	water is a liquid
+train	hello tell me about water please	water is a liquid
+train	hello tell me about yourself	i am a tiny language model
+train	hello tell me about yourself please	i am a tiny language model
+train	hello tell me one plus one my friend	two
+train	hello tell me one plus one please	two
+train	hello tell me two plus two my friend	four
+train	hello tell me two plus two please	four
+train	hello tell me your name	my name is tiny chat
+train	hello thank you	you are welcome
+train	hello thank you friend	you are welcome
+train	hello thank you friend my friend	you are welcome
+train	hello thank you friend please	you are welcome
+train	hello thank you my friend	you are welcome
+train	hello thanks a lot	you are welcome
+train	hello thanks a lot my friend	you are welcome
+train	hello thanks my friend	you are welcome
+train	hello two plus two	four
+train	hello two plus two my friend	four
+train	hello two plus two please	four
+train	hello what about books my friend	books are lovely
+train	hello what about games	games are fun
+train	hello what about games please	games are fun
+train	hello what about music	music is lovely
+train	hello what are you	i am a tiny language model
+train	hello what are you my friend	i am a tiny language model
+train	hello what are you please	i am a tiny language model
+train	hello what do i call you	my name is tiny chat
+train	hello what do i call you my friend	my name is tiny chat
+train	hello what do i call you please	my name is tiny chat
+train	hello what do one and one make	two
+train	hello what do one and one make my friend	two
+train	hello what do one and one make please	two
+train	hello what do two and two make	four
+train	hello what do two and two make my friend	four
+train	hello what do two and two make please	four
+train	hello what do you do	i am a tiny language model
+train	hello what is a bird like	a bird is an animal
+train	hello what is a bird like my friend	a bird is an animal
+train	hello what is a bird like please	a bird is an animal
+train	hello what is a bird my friend	a bird is an animal
+train	hello what is a bird please	a bird is an animal
+train	hello what is a cat	a cat is an animal
+train	hello what is a cat like my friend	a cat is an animal
+train	hello what is a cat my friend	a cat is an animal
+train	hello what is a cat please	a cat is an animal
+train	hello what is a dog	a dog is an animal
+train	hello what is a dog like	a dog is an animal
+train	hello what is a dog like my friend	a dog is an animal
+train	hello what is a dog like please	a dog is an animal
+train	hello what is a dog my friend	a dog is an animal
+train	hello what is a dog please	a dog is an animal
+train	hello what is one plus one my friend	two
+train	hello what is the moon	the moon is in the sky
+train	hello what is the moon like	the moon is in the sky
+train	hello what is the moon like please	the moon is in the sky
+train	hello what is the moon my friend	the moon is in the sky
+train	hello what is the moon please	the moon is in the sky
+train	hello what is the sun like my friend	the sun is a star
+train	hello what is the sun like please	the sun is a star
+train	hello what is the sun please	the sun is a star
+train	hello what is two plus two	four
+train	hello what is two plus two my friend	four
+train	hello what is water like my friend	water is a liquid
+train	hello what is water like please	water is a liquid
+train	hello what is water my friend	water is a liquid
+train	hello what is water please	water is a liquid
+train	hello what is your name my friend	my name is tiny chat
+train	hello what is your name please	my name is tiny chat
+train	hello what kind of model are you	i am a tiny language model
+train	hello what kind of model are you my friend	i am a tiny language model
+train	hello what kind of thing is a bird my friend	a bird is an animal
+train	hello what kind of thing is a bird please	a bird is an animal
+train	hello what kind of thing is a cat	a cat is an animal
+train	hello what kind of thing is a cat my friend	a cat is an animal
+train	hello what kind of thing is the sun	the sun is a star
+train	hello what kind of thing is the sun my friend	the sun is a star
+train	hello what kind of thing is the sun please	the sun is a star
+train	hello what kind of thing is water	water is a liquid
+train	hello what kind of thing is water my friend	water is a liquid
+train	hello what kind of thing is water please	water is a liquid
+train	hello where is the moon	the moon is in the sky
+train	hello who are you my friend	i am a tiny language model
+train	hello who are you please	i am a tiny language model
+train	hello will you chat with me my friend	yes let us chat
+train	hello will you chat with me please	yes let us chat
+train	hello will you help me	i will try to help
+train	hello will you help me my friend	i will try to help
+train	hello will you help me please	i will try to help
+train	hello will you say hello	hello
+train	hello will you say hello my friend	hello
+train	hello will you say hello please	hello
+train	hello will you say no my friend	no
+train	hello will you say no please	no
+train	hello will you say yes	yes
+train	hello will you say yes my friend	yes
+train	hello will you say yes please	yes
+train	hello your name	my name is tiny chat
+train	hello your name please	my name is tiny chat
+train	hey	hello
+train	hey add one and one	two
+train	hey add one and one my friend	two
+train	hey add one and one please	two
+train	hey add two and two	four
+train	hey add two and two my friend	four
+train	hey are books lovely	books are lovely
+train	hey are books lovely my friend	books are lovely
+train	hey are books lovely please	books are lovely
+train	hey are games fun	games are fun
+train	hey are games fun my friend	games are fun
+train	hey are games fun please	games are fun
+train	hey are you a language model	i am a tiny language model
+train	hey are you a language model my friend	i am a tiny language model
+train	hey are you a language model please	i am a tiny language model
+train	hey are you feeling good my friend	i am fine
+train	hey are you okay	i am fine
+train	hey are you okay please	i am fine
+train	hey are you well	i am fine
+train	hey are you well my friend	i am fine
+train	hey are you well please	i am fine
+train	hey books are nice	books are lovely
+train	hey books are nice my friend	books are lovely
+train	hey books are nice please	books are lovely
+train	hey bye	goodbye
+train	hey bye my friend	goodbye
+train	hey bye please	goodbye
+train	hey can we have a chat	yes let us chat
+train	hey can we have a chat my friend	yes let us chat
+train	hey can we have a chat please	yes let us chat
+train	hey can we talk	yes let us chat
+train	hey can we talk my friend	yes let us chat
+train	hey can we talk please	yes let us chat
+train	hey can you add one and one	two
+train	hey can you add one and one my friend	two
+train	hey can you add one and one please	two
+train	hey can you add two and two	four
+train	hey can you add two and two my friend	four
+train	hey can you chat	yes let us chat
+train	hey can you chat my friend	yes let us chat
+train	hey can you chat please	yes let us chat
+train	hey can you describe a bird	a bird is an animal
+train	hey can you describe a bird my friend	a bird is an animal
+train	hey can you describe a cat my friend	a cat is an animal
+train	hey can you describe a cat please	a cat is an animal
+train	hey can you describe a dog my friend	a dog is an animal
+train	hey can you describe the moon	the moon is in the sky
+train	hey can you describe the moon my friend	the moon is in the sky
+train	hey can you describe the moon please	the moon is in the sky
+train	hey can you describe the sun my friend	the sun is a star
+train	hey can you describe water	water is a liquid
+train	hey can you describe water my friend	water is a liquid
+train	hey can you describe water please	water is a liquid
+train	hey can you help me	i will try to help
+train	hey can you help me my friend	i will try to help
+train	hey can you help me please	i will try to help
+train	hey can you say hello	hello
+train	hey can you say hello my friend	hello
+train	hey can you say hello please	hello
+train	hey can you say no	no
+train	hey can you say no my friend	no
+train	hey can you say no please	no
+train	hey can you say yes	yes
+train	hey can you say yes my friend	yes
+train	hey can you say yes please	yes
+train	hey can you say your name	my name is tiny chat
+train	hey can you say your name my friend	my name is tiny chat
+train	hey do you enjoy books	books are lovely
+train	hey do you enjoy books please	books are lovely
+train	hey do you enjoy games	games are fun
+train	hey do you enjoy games please	games are fun
+train	hey do you enjoy music	music is lovely
+train	hey do you enjoy music my friend	music is lovely
+train	hey do you enjoy music please	music is lovely
+train	hey do you have a name	my name is tiny chat
+train	hey do you have a name please	my name is tiny chat
+train	hey do you like books	books are lovely
+train	hey do you like books my friend	books are lovely
+train	hey do you like books please	books are lovely
+train	hey do you like games please	games are fun
+train	hey do you like music my friend	music is lovely
+train	hey do you like music please	music is lovely
+train	hey do you want to chat	yes let us chat
+train	hey do you want to chat my friend	yes let us chat
+train	hey friend my friend	hello friend
+train	hey friend please	hello friend
+train	hey games are nice my friend	games are fun
+train	hey goodbye	goodbye
+train	hey goodbye my friend	goodbye
+train	hey goodbye please	goodbye
+train	hey greetings	hello
+train	hey greetings friend please	hello friend
+train	hey greetings my friend	hello
+train	hey greetings please	hello
+train	hey hello friend	hello friend
+train	hey hello friend please	hello friend
+train	hey hello my friend my friend	hello friend
+train	hey hello my friend please	hello friend
+train	hey hello please	hello friend
+train	hey hey friend	hello friend
+train	hey hey friend my friend	hello friend
+train	hey hey friend please	hello friend
+train	hey hey my friend	hello
+train	hey hey please	hello
+train	hey hi	hello
+train	hey hi my friend	hello
+train	hey hi please	hello
+train	hey hi there my friend	hello friend
+train	hey hiya	hello
+train	hey hiya please	hello
+train	hey how are you	i am fine
+train	hey how are you doing	i am fine
+train	hey how are you doing my friend	i am fine
+train	hey how are you my friend	i am fine
+train	hey how do you feel	i am fine
+train	hey how do you feel my friend	i am fine
+train	hey how do you feel please	i am fine
+train	hey i am bored	we can chat
+train	hey i am bored please	we can chat
+train	hey i am glad	that is good
+train	hey i am glad my friend	that is good
+train	hey i am happy	that is good
+train	hey i am happy my friend	that is good
+train	hey i am happy please	that is good
+train	hey i am hungry	you can have some food
+train	hey i am hungry my friend	you can have some food
+train	hey i am sad	i hope you feel better
+train	hey i am sad please	i hope you feel better
+train	hey i am sleepy	you can take a rest
+train	hey i am sleepy my friend	you can take a rest
+train	hey i am sleepy please	you can take a rest
+train	hey i am tired	you can take a rest
+train	hey i am tired my friend	you can take a rest
+train	hey i am unhappy	i hope you feel better
+train	hey i am unhappy my friend	i hope you feel better
+train	hey i am unhappy please	i hope you feel better
+train	hey i am very bored	we can chat
+train	hey i am very bored please	we can chat
+train	hey i am very happy	that is good
+train	hey i am very happy my friend	that is good
+train	hey i am very happy please	that is good
+train	hey i am very hungry	you can have some food
+train	hey i am very hungry my friend	you can have some food
+train	hey i am very hungry please	you can have some food
+train	hey i am very sad	i hope you feel better
+train	hey i am very sad my friend	i hope you feel better
+train	hey i am very tired	you can take a rest
+train	hey i feel bored	we can chat
+train	hey i feel bored my friend	we can chat
+train	hey i feel bored please	we can chat
+train	hey i feel glad my friend	that is good
+train	hey i feel glad please	that is good
+train	hey i feel happy my friend	that is good
+train	hey i feel happy please	that is good
+train	hey i feel hungry	you can have some food
+train	hey i feel hungry my friend	you can have some food
+train	hey i feel hungry please	you can have some food
+train	hey i feel sad	i hope you feel better
+train	hey i feel sleepy please	you can take a rest
+train	hey i feel unhappy	i hope you feel better
+train	hey i feel unhappy my friend	i hope you feel better
+train	hey i feel unhappy please	i hope you feel better
+train	hey i feel very bored	we can chat
+train	hey i feel very bored my friend	we can chat
+train	hey i feel very good	that is good
+train	hey i feel very good my friend	that is good
+train	hey i feel very good please	that is good
+train	hey i feel very hungry	you can have some food
+train	hey i feel very hungry my friend	you can have some food
+train	hey i feel very hungry please	you can have some food
+train	hey i feel very sad	i hope you feel better
+train	hey i feel very sad my friend	i hope you feel better
+train	hey i feel very sad please	i hope you feel better
+train	hey i feel very tired my friend	you can take a rest
+train	hey i feel very tired please	you can take a rest
+train	hey i have nothing to do	we can chat
+train	hey i have nothing to do my friend	we can chat
+train	hey i have nothing to do please	we can chat
+train	hey i have to go please	goodbye
+train	hey i like books please	books are lovely
+train	hey i like games	games are fun
+train	hey i like games my friend	games are fun
+train	hey i like games please	games are fun
+train	hey i like music	music is lovely
+train	hey i like music my friend	music is lovely
+train	hey i like music please	music is lovely
+train	hey i must go	goodbye
+train	hey i must go please	goodbye
+train	hey i need a rest	you can take a rest
+train	hey i need a rest my friend	you can take a rest
+train	hey i need a rest please	you can take a rest
+train	hey i need some food	you can have some food
+train	hey i need some food my friend	you can have some food
+train	hey i need some food please	you can have some food
+train	hey i need some help my friend	i will try to help
+train	hey i need some help please	i will try to help
+train	hey i need your help my friend	i will try to help
+train	hey i need your help please	i will try to help
+train	hey i thank you	you are welcome
+train	hey i thank you my friend	you are welcome
+train	hey i thank you please	you are welcome
+train	hey i want some food my friend	you can have some food
+train	hey i want some food please	you can have some food
+train	hey i want to hear hello	hello
+train	hey i want to hear hello my friend	hello
+train	hey i want to hear no	no
+train	hey i want to hear no my friend	no
+train	hey i want to hear no please	no
+train	hey i want to hear yes	yes
+train	hey i want to hear yes my friend	yes
+train	hey i want to hear yes please	yes
+train	hey i want to talk	we can chat
+train	hey i want to talk my friend	we can chat
+train	hey i want to talk please	we can chat
+train	hey is a bird an animal my friend	a bird is an animal
+train	hey is a bird an animal please	a bird is an animal
+train	hey is a cat an animal my friend	a cat is an animal
+train	hey is a cat an animal please	a cat is an animal
+train	hey is a dog an animal	a dog is an animal
+train	hey is a dog an animal my friend	a dog is an animal
+train	hey is music lovely	music is lovely
+train	hey is music lovely my friend	music is lovely
+train	hey is music lovely please	music is lovely
+train	hey is the moon in the sky	the moon is in the sky
+train	hey is the moon in the sky please	the moon is in the sky
+train	hey is the sun a star	the sun is a star
+train	hey is the sun a star my friend	the sun is a star
+train	hey is the sun a star please	the sun is a star
+train	hey is water a liquid	water is a liquid
+train	hey is water a liquid please	water is a liquid
+train	hey let us chat	yes let us chat
+train	hey let us chat my friend	yes let us chat
+train	hey many thanks	you are welcome
+train	hey many thanks my friend	you are welcome
+train	hey many thanks please	you are welcome
+train	hey music is nice	music is lovely
+train	hey music is nice my friend	music is lovely
+train	hey music is nice please	music is lovely
+train	hey one plus one	two
+train	hey one plus one my friend	two
+train	hey please	hello
+train	hey please give me help	i will try to help
+train	hey please give me help my friend	i will try to help
+train	hey please give me help please	i will try to help
+train	hey please help	i will try to help
+train	hey please help my friend	i will try to help
+train	hey please help please	i will try to help
+train	hey please say hello	hello
+train	hey please say hello please	hello
+train	hey please say no	no
+train	hey please say no my friend	no
+train	hey please say yes	yes
+train	hey please say yes my friend	yes
+train	hey say hello	hello
+train	hey say hello please	hello
+train	hey say hello to me	hello
+train	hey say hello to me please	hello
+train	hey say no	no
+train	hey say no my friend	no
+train	hey say no please	no
+train	hey say no to me	no
+train	hey say no to me my friend	no
+train	hey say no to me please	no
+train	hey say yes	yes
+train	hey say yes my friend	yes
+train	hey say yes please	yes
+train	hey say yes to me	yes
+train	hey say yes to me my friend	yes
+train	hey say yes to me please	yes
+train	hey see you later	goodbye
+train	hey see you later my friend	goodbye
+train	hey see you later please	goodbye
+train	hey see you my friend	goodbye
+train	hey see you please	goodbye
+train	hey tell me about a bird	a bird is an animal
+train	hey tell me about a bird please	a bird is an animal
+train	hey tell me about a cat my friend	a cat is an animal
+train	hey tell me about a cat please	a cat is an animal
+train	hey tell me about a dog	a dog is an animal
+train	hey tell me about the moon	the moon is in the sky
+train	hey tell me about the moon my friend	the moon is in the sky
+train	hey tell me about the moon please	the moon is in the sky
+train	hey tell me about the sun my friend	the sun is a star
+train	hey tell me about the sun please	the sun is a star
+train	hey tell me about water	water is a liquid
+train	hey tell me about water my friend	water is a liquid
+train	hey tell me about water please	water is a liquid
+train	hey tell me about yourself	i am a tiny language model
+train	hey tell me about yourself my friend	i am a tiny language model
+train	hey tell me about yourself please	i am a tiny language model
+train	hey tell me one plus one	two
+train	hey tell me one plus one please	two
+train	hey tell me two plus two	four
+train	hey tell me two plus two my friend	four
+train	hey tell me your name	my name is tiny chat
+train	hey tell me your name my friend	my name is tiny chat
+train	hey tell me your name please	my name is tiny chat
+train	hey thank you	you are welcome
+train	hey thank you friend	you are welcome
+train	hey thank you friend please	you are welcome
+train	hey thank you my friend	you are welcome
+train	hey thank you please	you are welcome
+train	hey thanks	you are welcome
+train	hey thanks a lot my friend	you are welcome
+train	hey thanks a lot please	you are welcome
+train	hey thanks my friend	you are welcome
+train	hey thanks please	you are welcome
+train	hey two plus two	four
+train	hey two plus two my friend	four
+train	hey two plus two please	four
+train	hey what about books	books are lovely
+train	hey what about books my friend	books are lovely
+train	hey what about books please	books are lovely
+train	hey what about games	games are fun
+train	hey what about music	music is lovely
+train	hey what about music my friend	music is lovely
+train	hey what about music please	music is lovely
+train	hey what are you	i am a tiny language model
+train	hey what are you please	i am a tiny language model
+train	hey what do i call you	my name is tiny chat
+train	hey what do i call you please	my name is tiny chat
+train	hey what do one and one make	two
+train	hey what do one and one make please	two
+train	hey what do two and two make	four
+train	hey what do two and two make my friend	four
+train	hey what do you do	i am a tiny language model
+train	hey what do you do my friend	i am a tiny language model
+train	hey what do you do please	i am a tiny language model
+train	hey what is a bird	a bird is an animal
+train	hey what is a bird like	a bird is an animal
+train	hey what is a bird like my friend	a bird is an animal
+train	hey what is a bird like please	a bird is an animal
+train	hey what is a bird my friend	a bird is an animal
+train	hey what is a bird please	a bird is an animal
+train	hey what is a cat like	a cat is an animal
+train	hey what is a cat like my friend	a cat is an animal
+train	hey what is a cat my friend	a cat is an animal
+train	hey what is a cat please	a cat is an animal
+train	hey what is a dog	a dog is an animal
+train	hey what is a dog like	a dog is an animal
+train	hey what is a dog like my friend	a dog is an animal
+train	hey what is a dog like please	a dog is an animal
+train	hey what is a dog my friend	a dog is an animal
+train	hey what is one plus one	two
+train	hey what is one plus one my friend	two
+train	hey what is one plus one please	two
+train	hey what is the moon	the moon is in the sky
+train	hey what is the moon like	the moon is in the sky
+train	hey what is the moon like please	the moon is in the sky
+train	hey what is the moon please	the moon is in the sky
+train	hey what is the sun	the sun is a star
+train	hey what is the sun like	the sun is a star
+train	hey what is the sun like my friend	the sun is a star
+train	hey what is the sun like please	the sun is a star
+train	hey what is the sun my friend	the sun is a star
+train	hey what is two plus two	four
+train	hey what is two plus two my friend	four
+train	hey what is water	water is a liquid
+train	hey what is water like	water is a liquid
+train	hey what is water like my friend	water is a liquid
+train	hey what is water like please	water is a liquid
+train	hey what is water my friend	water is a liquid
+train	hey what is water please	water is a liquid
+train	hey what is your name my friend	my name is tiny chat
+train	hey what is your name please	my name is tiny chat
+train	hey what kind of model are you	i am a tiny language model
+train	hey what kind of model are you my friend	i am a tiny language model
+train	hey what kind of model are you please	i am a tiny language model
+train	hey what kind of thing is a bird	a bird is an animal
+train	hey what kind of thing is a bird my friend	a bird is an animal
+train	hey what kind of thing is a bird please	a bird is an animal
+train	hey what kind of thing is a cat my friend	a cat is an animal
+train	hey what kind of thing is a dog	a dog is an animal
+train	hey what kind of thing is a dog my friend	a dog is an animal
+train	hey what kind of thing is a dog please	a dog is an animal
+train	hey what kind of thing is the sun my friend	the sun is a star
+train	hey what kind of thing is the sun please	the sun is a star
+train	hey what kind of thing is water	water is a liquid
+train	hey what kind of thing is water my friend	water is a liquid
+train	hey what kind of thing is water please	water is a liquid
+train	hey where is the moon	the moon is in the sky
+train	hey where is the moon please	the moon is in the sky
+train	hey who are you	i am a tiny language model
+train	hey will you chat with me	yes let us chat
+train	hey will you chat with me my friend	yes let us chat
+train	hey will you chat with me please	yes let us chat
+train	hey will you help me	i will try to help
+train	hey will you help me my friend	i will try to help
+train	hey will you help me please	i will try to help
+train	hey will you say hello	hello
+train	hey will you say hello my friend	hello
+train	hey will you say hello please	hello
+train	hey will you say no	no
+train	hey will you say no my friend	no
+train	hey will you say yes	yes
+train	hey will you say yes please	yes
+train	hey your name	my name is tiny chat
+train	hey your name my friend	my name is tiny chat
+train	hey your name please	my name is tiny chat
+train	hi	hello
+train	hi add one and one	two
+train	hi add one and one my friend	two
+train	hi add one and one please	two
+train	hi add two and two	four
+train	hi add two and two my friend	four
+train	hi add two and two please	four
+train	hi are books lovely	books are lovely
+train	hi are books lovely my friend	books are lovely
+train	hi are games fun	games are fun
+train	hi are games fun please	games are fun
+train	hi are you a language model	i am a tiny language model
+train	hi are you a language model my friend	i am a tiny language model
+train	hi are you feeling good	i am fine
+train	hi are you feeling good my friend	i am fine
+train	hi are you okay	i am fine
+train	hi are you okay my friend	i am fine
+train	hi are you okay please	i am fine
+train	hi are you well	i am fine
+train	hi are you well please	i am fine
+train	hi books are nice	books are lovely
+train	hi books are nice my friend	books are lovely
+train	hi bye	goodbye
+train	hi bye my friend	goodbye
+train	hi bye please	goodbye
+train	hi can we have a chat my friend	yes let us chat
+train	hi can we have a chat please	yes let us chat
+train	hi can we talk	yes let us chat
+train	hi can we talk my friend	yes let us chat
+train	hi can we talk please	yes let us chat
+train	hi can you add one and one	two
+train	hi can you add one and one my friend	two
+train	hi can you add two and two	four
+train	hi can you add two and two my friend	four
+train	hi can you chat	yes let us chat
+train	hi can you chat my friend	yes let us chat
+train	hi can you describe a bird	a bird is an animal
+train	hi can you describe a bird please	a bird is an animal
+train	hi can you describe a cat please	a cat is an animal
+train	hi can you describe a dog	a dog is an animal
+train	hi can you describe a dog my friend	a dog is an animal
+train	hi can you describe the moon	the moon is in the sky
+train	hi can you describe the moon my friend	the moon is in the sky
+train	hi can you describe the moon please	the moon is in the sky
+train	hi can you describe the sun please	the sun is a star
+train	hi can you describe water	water is a liquid
+train	hi can you describe water my friend	water is a liquid
+train	hi can you describe water please	water is a liquid
+train	hi can you help me	i will try to help
+train	hi can you help me my friend	i will try to help
+train	hi can you help me please	i will try to help
+train	hi can you say hello	hello
+train	hi can you say hello please	hello
+train	hi can you say no	no
+train	hi can you say no my friend	no
+train	hi can you say no please	no
+train	hi can you say yes	yes
+train	hi can you say yes my friend	yes
+train	hi can you say yes please	yes
+train	hi can you say your name	my name is tiny chat
+train	hi can you say your name my friend	my name is tiny chat
+train	hi can you say your name please	my name is tiny chat
+train	hi do you enjoy books	books are lovely
+train	hi do you enjoy games	games are fun
+train	hi do you enjoy games my friend	games are fun
+train	hi do you enjoy games please	games are fun
+train	hi do you enjoy music	music is lovely
+train	hi do you enjoy music my friend	music is lovely
+train	hi do you enjoy music please	music is lovely
+train	hi do you have a name	my name is tiny chat
+train	hi do you have a name my friend	my name is tiny chat
+train	hi do you like books	books are lovely
+train	hi do you like books my friend	books are lovely
+train	hi do you like books please	books are lovely
+train	hi do you like games	games are fun
+train	hi do you like games please	games are fun
+train	hi do you like music	music is lovely
+train	hi do you like music my friend	music is lovely
+train	hi do you like music please	music is lovely
+train	hi do you want to chat my friend	yes let us chat
+train	hi do you want to chat please	yes let us chat
+train	hi games are nice	games are fun
+train	hi games are nice my friend	games are fun
+train	hi games are nice please	games are fun
+train	hi goodbye	goodbye
+train	hi goodbye my friend	goodbye
+train	hi greetings	hello
+train	hi greetings friend	hello friend
+train	hi greetings friend my friend	hello friend
+train	hi greetings friend please	hello friend
+train	hi greetings my friend	hello
+train	hi greetings please	hello
+train	hi hello	hello friend
+train	hi hello friend my friend	hello friend
+train	hi hello friend please	hello friend
+train	hi hello my friend	hello friend
+train	hi hello my friend my friend	hello friend
+train	hi hello my friend please	hello friend
+train	hi hello please	hello friend
+train	hi hey	hello
+train	hi hey friend	hello friend
+train	hi hey friend please	hello friend
+train	hi hey my friend	hello
+train	hi hey please	hello
+train	hi hi my friend	hello
+train	hi hi please	hello
+train	hi hi there	hello friend
+train	hi hi there my friend	hello friend
+train	hi hi there please	hello friend
+train	hi hiya	hello
+train	hi hiya please	hello
+train	hi how are you	i am fine
+train	hi how are you doing	i am fine
+train	hi how are you doing my friend	i am fine
+train	hi how are you doing please	i am fine
+train	hi how are you my friend	i am fine
+train	hi how are you please	i am fine
+train	hi how do you feel	i am fine
+train	hi how do you feel my friend	i am fine
+train	hi how do you feel please	i am fine
+train	hi i am bored	we can chat
+train	hi i am bored please	we can chat
+train	hi i am glad my friend	that is good
+train	hi i am glad please	that is good
+train	hi i am happy my friend	that is good
+train	hi i am happy please	that is good
+train	hi i am hungry	you can have some food
+train	hi i am hungry please	you can have some food
+train	hi i am sad	i hope you feel better
+train	hi i am sad my friend	i hope you feel better
+train	hi i am sleepy	you can take a rest
+train	hi i am sleepy my friend	you can take a rest
+train	hi i am sleepy please	you can take a rest
+train	hi i am tired	you can take a rest
+train	hi i am tired please	you can take a rest
+train	hi i am unhappy	i hope you feel better
+train	hi i am unhappy my friend	i hope you feel better
+train	hi i am unhappy please	i hope you feel better
+train	hi i am very happy my friend	that is good
+train	hi i am very happy please	that is good
+train	hi i am very hungry my friend	you can have some food
+train	hi i am very hungry please	you can have some food
+train	hi i am very sad please	i hope you feel better
+train	hi i am very tired	you can take a rest
+train	hi i am very tired please	you can take a rest
+train	hi i feel bored my friend	we can chat
+train	hi i feel bored please	we can chat
+train	hi i feel glad	that is good
+train	hi i feel glad my friend	that is good
+train	hi i feel happy my friend	that is good
+train	hi i feel happy please	that is good
+train	hi i feel hungry	you can have some food
+train	hi i feel hungry my friend	you can have some food
+train	hi i feel hungry please	you can have some food
+train	hi i feel sad	i hope you feel better
+train	hi i feel sad my friend	i hope you feel better
+train	hi i feel sad please	i hope you feel better
+train	hi i feel sleepy	you can take a rest
+train	hi i feel sleepy please	you can take a rest
+train	hi i feel unhappy	i hope you feel better
+train	hi i feel unhappy my friend	i hope you feel better
+train	hi i feel very bored	we can chat
+train	hi i feel very bored my friend	we can chat
+train	hi i feel very bored please	we can chat
+train	hi i feel very good	that is good
+train	hi i feel very good my friend	that is good
+train	hi i feel very good please	that is good
+train	hi i feel very hungry please	you can have some food
+train	hi i feel very sad	i hope you feel better
+train	hi i feel very sad my friend	i hope you feel better
+train	hi i feel very sad please	i hope you feel better
+train	hi i feel very tired	you can take a rest
+train	hi i feel very tired my friend	you can take a rest
+train	hi i feel very tired please	you can take a rest
+train	hi i have nothing to do	we can chat
+train	hi i have nothing to do my friend	we can chat
+train	hi i have nothing to do please	we can chat
+train	hi i have to go	goodbye
+train	hi i have to go my friend	goodbye
+train	hi i have to go please	goodbye
+train	hi i like books	books are lovely
+train	hi i like books please	books are lovely
+train	hi i like games	games are fun
+train	hi i like games my friend	games are fun
+train	hi i like games please	games are fun
+train	hi i like music my friend	music is lovely
+train	hi i like music please	music is lovely
+train	hi i must go	goodbye
+train	hi i need a rest please	you can take a rest
+train	hi i need some food	you can have some food
+train	hi i need some food please	you can have some food
+train	hi i need some help	i will try to help
+train	hi i need some help my friend	i will try to help
+train	hi i need some help please	i will try to help
+train	hi i need your help	i will try to help
+train	hi i need your help my friend	i will try to help
+train	hi i need your help please	i will try to help
+train	hi i thank you my friend	you are welcome
+train	hi i thank you please	you are welcome
+train	hi i want some food my friend	you can have some food
+train	hi i want some food please	you can have some food
+train	hi i want to hear hello	hello
+train	hi i want to hear hello my friend	hello
+train	hi i want to hear no my friend	no
+train	hi i want to hear no please	no
+train	hi i want to talk	we can chat
+train	hi i want to talk please	we can chat
+train	hi is a bird an animal	a bird is an animal
+train	hi is a bird an animal my friend	a bird is an animal
+train	hi is a bird an animal please	a bird is an animal
+train	hi is a cat an animal	a cat is an animal
+train	hi is a cat an animal my friend	a cat is an animal
+train	hi is a cat an animal please	a cat is an animal
+train	hi is a dog an animal	a dog is an animal
+train	hi is a dog an animal my friend	a dog is an animal
+train	hi is a dog an animal please	a dog is an animal
+train	hi is music lovely	music is lovely
+train	hi is music lovely my friend	music is lovely
+train	hi is music lovely please	music is lovely
+train	hi is the moon in the sky	the moon is in the sky
+train	hi is the moon in the sky my friend	the moon is in the sky
+train	hi is the sun a star	the sun is a star
+train	hi is the sun a star my friend	the sun is a star
+train	hi is water a liquid my friend	water is a liquid
+train	hi is water a liquid please	water is a liquid
+train	hi let us chat	yes let us chat
+train	hi let us chat my friend	yes let us chat
+train	hi let us chat please	yes let us chat
+train	hi many thanks	you are welcome
+train	hi many thanks my friend	you are welcome
+train	hi many thanks please	you are welcome
+train	hi music is nice	music is lovely
+train	hi music is nice please	music is lovely
+train	hi my friend	hello
+train	hi one plus one	two
+train	hi please	hello
+train	hi please give me help	i will try to help
+train	hi please give me help my friend	i will try to help
+train	hi please give me help please	i will try to help
+train	hi please help	i will try to help
+train	hi please help my friend	i will try to help
+train	hi please help please	i will try to help
+train	hi please say hello please	hello
+train	hi please say no	no
+train	hi please say no my friend	no
+train	hi please say yes my friend	yes
+train	hi please say yes please	yes
+train	hi say hello	hello
+train	hi say hello my friend	hello
+train	hi say hello to me	hello
+train	hi say hello to me my friend	hello
+train	hi say hello to me please	hello
+train	hi say no	no
+train	hi say no my friend	no
+train	hi say no please	no
+train	hi say no to me	no
+train	hi say no to me my friend	no
+train	hi say no to me please	no
+train	hi say yes	yes
+train	hi say yes please	yes
+train	hi say yes to me	yes
+train	hi say yes to me my friend	yes
+train	hi say yes to me please	yes
+train	hi see you later	goodbye
+train	hi see you later my friend	goodbye
+train	hi see you my friend	goodbye
+train	hi see you please	goodbye
+train	hi tell me about a bird	a bird is an animal
+train	hi tell me about a bird my friend	a bird is an animal
+train	hi tell me about a bird please	a bird is an animal
+train	hi tell me about a cat	a cat is an animal
+train	hi tell me about a cat my friend	a cat is an animal
+train	hi tell me about a cat please	a cat is an animal
+train	hi tell me about a dog	a dog is an animal
+train	hi tell me about a dog my friend	a dog is an animal
+train	hi tell me about a dog please	a dog is an animal
+train	hi tell me about the moon my friend	the moon is in the sky
+train	hi tell me about the moon please	the moon is in the sky
+train	hi tell me about the sun	the sun is a star
+train	hi tell me about the sun my friend	the sun is a star
+train	hi tell me about the sun please	the sun is a star
+train	hi tell me about water	water is a liquid
+train	hi tell me about water my friend	water is a liquid
+train	hi tell me about yourself	i am a tiny language model
+train	hi tell me about yourself my friend	i am a tiny language model
+train	hi tell me about yourself please	i am a tiny language model
+train	hi tell me one plus one	two
+train	hi tell me one plus one my friend	two
+train	hi tell me one plus one please	two
+train	hi tell me two plus two	four
+train	hi tell me two plus two my friend	four
+train	hi tell me two plus two please	four
+train	hi tell me your name	my name is tiny chat
+train	hi tell me your name please	my name is tiny chat
+train	hi thank you	you are welcome
+train	hi thank you friend my friend	you are welcome
+train	hi thank you friend please	you are welcome
+train	hi thank you my friend	you are welcome
+train	hi thank you please	you are welcome
+train	hi thanks a lot	you are welcome
+train	hi thanks a lot my friend	you are welcome
+train	hi thanks a lot please	you are welcome
+train	hi thanks my friend	you are welcome
+train	hi thanks please	you are welcome
+train	hi there	hello friend
+train	hi there please	hello friend
+train	hi two plus two	four
+train	hi two plus two my friend	four
+train	hi what about books	books are lovely
+train	hi what about books my friend	books are lovely
+train	hi what about games	games are fun
+train	hi what about games my friend	games are fun
+train	hi what about games please	games are fun
+train	hi what about music	music is lovely
+train	hi what about music my friend	music is lovely
+train	hi what about music please	music is lovely
+train	hi what are you	i am a tiny language model
+train	hi what are you my friend	i am a tiny language model
+train	hi what are you please	i am a tiny language model
+train	hi what do i call you	my name is tiny chat
+train	hi what do i call you my friend	my name is tiny chat
+train	hi what do i call you please	my name is tiny chat
+train	hi what do one and one make	two
+train	hi what do one and one make my friend	two
+train	hi what do two and two make	four
+train	hi what do two and two make my friend	four
+train	hi what do two and two make please	four
+train	hi what do you do please	i am a tiny language model
+train	hi what is a bird	a bird is an animal
+train	hi what is a bird like	a bird is an animal
+train	hi what is a bird like my friend	a bird is an animal
+train	hi what is a bird please	a bird is an animal
+train	hi what is a cat	a cat is an animal
+train	hi what is a cat like my friend	a cat is an animal
+train	hi what is a cat like please	a cat is an animal
+train	hi what is a cat my friend	a cat is an animal
+train	hi what is a cat please	a cat is an animal
+train	hi what is a dog	a dog is an animal
+train	hi what is a dog like	a dog is an animal
+train	hi what is a dog like my friend	a dog is an animal
+train	hi what is a dog like please	a dog is an animal
+train	hi what is a dog my friend	a dog is an animal
+train	hi what is a dog please	a dog is an animal
+train	hi what is one plus one	two
+train	hi what is the moon	the moon is in the sky
+train	hi what is the moon like	the moon is in the sky
+train	hi what is the moon like my friend	the moon is in the sky
+train	hi what is the moon like please	the moon is in the sky
+train	hi what is the moon my friend	the moon is in the sky
+train	hi what is the moon please	the moon is in the sky
+train	hi what is the sun like my friend	the sun is a star
+train	hi what is the sun like please	the sun is a star
+train	hi what is the sun my friend	the sun is a star
+train	hi what is two plus two	four
+train	hi what is two plus two please	four
+train	hi what is water	water is a liquid
+train	hi what is water like	water is a liquid
+train	hi what is water like please	water is a liquid
+train	hi what is water please	water is a liquid
+train	hi what is your name please	my name is tiny chat
+train	hi what kind of model are you please	i am a tiny language model
+train	hi what kind of thing is a bird	a bird is an animal
+train	hi what kind of thing is a bird my friend	a bird is an animal
+train	hi what kind of thing is a cat	a cat is an animal
+train	hi what kind of thing is a cat my friend	a cat is an animal
+train	hi what kind of thing is a cat please	a cat is an animal
+train	hi what kind of thing is a dog my friend	a dog is an animal
+train	hi what kind of thing is a dog please	a dog is an animal
+train	hi what kind of thing is the sun	the sun is a star
+train	hi what kind of thing is the sun my friend	the sun is a star
+train	hi what kind of thing is water	water is a liquid
+train	hi what kind of thing is water my friend	water is a liquid
+train	hi what kind of thing is water please	water is a liquid
+train	hi where is the moon my friend	the moon is in the sky
+train	hi where is the moon please	the moon is in the sky
+train	hi who are you	i am a tiny language model
+train	hi who are you my friend	i am a tiny language model
+train	hi will you chat with me	yes let us chat
+train	hi will you help me please	i will try to help
+train	hi will you say hello my friend	hello
+train	hi will you say hello please	hello
+train	hi will you say no	no
+train	hi will you say no my friend	no
+train	hi will you say no please	no
+train	hi will you say yes please	yes
+train	hi your name my friend	my name is tiny chat
+train	hi your name please	my name is tiny chat
+train	hiya	hello
+train	hiya my friend	hello
+train	hiya please	hello
+train	how are you	i am fine
+train	how are you doing	i am fine
+train	how are you doing please	i am fine
+train	how are you my friend	i am fine
+train	how are you please	i am fine
+train	how do you feel	i feel good
+train	how do you feel my friend	i am fine
+train	how does this work	i predict the next letter
+train	i am bored	we can chat
+train	i am bored my friend	we can chat
+train	i am bored please	we can chat
+train	i am glad	that is good
+train	i am glad my friend	that is good
+train	i am glad please	that is good
+train	i am happy	that is good
+train	i am happy please	that is good
+train	i am hungry	you can have some food
+train	i am sad	i hope you feel better
+train	i am sad my friend	i hope you feel better
+train	i am sad please	i hope you feel better
+train	i am sleepy	you can take a rest
+train	i am sleepy please	you can take a rest
+train	i am tired	you can take a rest
+train	i am tired my friend	you can take a rest
+train	i am tired please	you can take a rest
+train	i am unhappy	i hope you feel better
+train	i am unhappy my friend	i hope you feel better
+train	i am unhappy please	i hope you feel better
+train	i am very bored	we can chat
+train	i am very bored my friend	we can chat
+train	i am very bored please	we can chat
+train	i am very happy	that is good
+train	i am very happy please	that is good
+train	i am very hungry	you can have some food
+train	i am very hungry my friend	you can have some food
+train	i am very hungry please	you can have some food
+train	i am very sad	i hope you feel better
+train	i am very sad my friend	i hope you feel better
+train	i am very tired	you can take a rest
+train	i am very tired my friend	you can take a rest
+train	i am very tired please	you can take a rest
+train	i feel bored	we can chat
+train	i feel bored my friend	we can chat
+train	i feel glad	that is good
+train	i feel glad my friend	that is good
+train	i feel glad please	that is good
+train	i feel happy	that is good
+train	i feel happy my friend	that is good
+train	i feel happy please	that is good
+train	i feel hungry	you can have some food
+train	i feel hungry my friend	you can have some food
+train	i feel hungry please	you can have some food
+train	i feel sad	i hope you feel better
+train	i feel sad my friend	i hope you feel better
+train	i feel sleepy	you can take a rest
+train	i feel sleepy my friend	you can take a rest
+train	i feel unhappy please	i hope you feel better
+train	i feel very bored	we can chat
+train	i feel very bored please	we can chat
+train	i feel very good	that is good
+train	i feel very good my friend	that is good
+train	i feel very good please	that is good
+train	i feel very hungry	you can have some food
+train	i feel very hungry my friend	you can have some food
+train	i feel very hungry please	you can have some food
+train	i feel very sad	i hope you feel better
+train	i feel very sad my friend	i hope you feel better
+train	i feel very tired please	you can take a rest
+train	i have nothing to do my friend	we can chat
+train	i have nothing to do please	we can chat
+train	i have to go	goodbye
+train	i have to go my friend	goodbye
+train	i have to go please	goodbye
+train	i like books	books are lovely
+train	i like books my friend	books are lovely
+train	i like games	games are fun
+train	i like games my friend	games are fun
+train	i like games please	games are fun
+train	i like music	music is lovely
+train	i like music my friend	music is lovely
+train	i like music please	music is lovely
+train	i like you	thank you
+train	i must go	goodbye
+train	i must go my friend	goodbye
+train	i need a rest	you can take a rest
+train	i need a rest my friend	you can take a rest
+train	i need a rest please	you can take a rest
+train	i need some food	you can have some food
+train	i need some food my friend	you can have some food
+train	i need some food please	you can have some food
+train	i need some help	i will try to help
+train	i need some help my friend	i will try to help
+train	i need your help	i will try to help
+train	i need your help my friend	i will try to help
+train	i need your help please	i will try to help
+train	i thank you	you are welcome
+train	i thank you my friend	you are welcome
+train	i thank you please	you are welcome
+train	i want some food	you can have some food
+train	i want to hear hello	hello
+train	i want to hear hello my friend	hello
+train	i want to hear hello please	hello
+train	i want to hear no	no
+train	i want to hear no my friend	no
+train	i want to hear no please	no
+train	i want to hear yes my friend	yes
+train	i want to hear yes please	yes
+train	i want to talk my friend	we can chat
+train	i want to talk please	we can chat
+train	is a bird an animal my friend	a bird is an animal
+train	is a bird an animal please	a bird is an animal
+train	is a cat an animal	a cat is an animal
+train	is a cat an animal my friend	a cat is an animal
+train	is a dog an animal	a dog is an animal
+train	is a dog an animal my friend	a dog is an animal
+train	is a dog an animal please	a dog is an animal
+train	is music lovely	music is lovely
+train	is the moon in the sky	the moon is in the sky
+train	is the moon in the sky my friend	the moon is in the sky
+train	is the sun a star	the sun is a star
+train	is the sun a star my friend	the sun is a star
+train	is the sun a star please	the sun is a star
+train	is water a liquid	water is a liquid
+train	is water a liquid my friend	water is a liquid
+train	is water a liquid please	water is a liquid
+train	let us chat	yes let us chat
+train	let us chat my friend	yes let us chat
+train	let us chat please	yes let us chat
+train	many thanks	you are welcome
+train	many thanks my friend	you are welcome
+train	music is nice	music is lovely
+train	no	okay
+train	okay	okay friend
+train	one plus one	two
+train	one plus one my friend	two
+train	one plus one please	two
+train	please give me help	i will try to help
+train	please give me help my friend	i will try to help
+train	please give me help please	i will try to help
+train	please help	i will try to help
+train	please help my friend	i will try to help
+train	please help please	i will try to help
+train	please say hello	hello
+train	please say hello my friend	hello
+train	please say hello please	hello
+train	please say no	no
+train	please say no please	no
+train	please say yes	yes
+train	please say yes my friend	yes
+train	say good night	good night
+train	say hello	hello
+train	say hello my friend	hello
+train	say hello to me	hello
+train	say hello to me my friend	hello
+train	say hello to me please	hello
+train	say no	no
+train	say no please	no
+train	say no to me my friend	no
+train	say something nice	you are a good friend
+train	say yes	yes
+train	say yes my friend	yes
+train	say yes please	yes
+train	say yes to me	yes
+train	say yes to me my friend	yes
+train	see you	goodbye
+train	see you later	goodbye
+train	see you later my friend	goodbye
+train	see you later please	goodbye
+train	see you my friend	goodbye
+train	see you please	goodbye
+train	talk to me	what would you like to say
+train	tell me a joke	a small cat wore a big hat
+train	tell me a story	a little bird flew home
+train	tell me about a bird my friend	a bird is an animal
+train	tell me about a bird please	a bird is an animal
+train	tell me about a cat my friend	a cat is an animal
+train	tell me about a cat please	a cat is an animal
+train	tell me about a dog my friend	a dog is an animal
+train	tell me about a dog please	a dog is an animal
+train	tell me about the moon my friend	the moon is in the sky
+train	tell me about the sun	the sun is a star
+train	tell me about the sun my friend	the sun is a star
+train	tell me about the sun please	the sun is a star
+train	tell me about water	water is a liquid
+train	tell me about water my friend	water is a liquid
+train	tell me about water please	water is a liquid
+train	tell me about yourself	i am a tiny language model
+train	tell me about yourself please	i am a tiny language model
+train	tell me one plus one my friend	two
+train	tell me one plus one please	two
+train	tell me two plus two	four
+train	tell me two plus two my friend	four
+train	tell me two plus two please	four
+train	tell me your name	my name is tiny chat
+train	tell me your name my friend	my name is tiny chat
+train	tell me your name please	my name is tiny chat
+train	thank you	you are welcome
+train	thank you friend	you are welcome
+train	thank you friend my friend	you are welcome
+train	thank you friend please	you are welcome
+train	thank you my friend	you are welcome
+train	thank you please	you are welcome
+train	thanks	you are welcome
+train	thanks a lot	you are welcome
+train	thanks a lot my friend	you are welcome
+train	thanks a lot please	you are welcome
+train	thanks my friend	you are welcome
+train	thanks please	you are welcome
+train	two plus two	four
+train	two plus two my friend	four
+train	two plus two please	four
+train	what about games	games are fun
+train	what about games my friend	games are fun
+train	what about music	music is lovely
+train	what about music my friend	music is lovely
+train	what about music please	music is lovely
+train	what are you	i am a small language model
+train	what are you my friend	i am a tiny language model
+train	what are you please	i am a tiny language model
+train	what can you do	i can chat with you
+train	what color do you like	i like blue
+train	what do i call you	my name is tiny chat
+train	what do i call you my friend	my name is tiny chat
+train	what do i call you please	my name is tiny chat
+train	what do one and one make	two
+train	what do one and one make my friend	two
+train	what do one and one make please	two
+train	what do two and two make	four
+train	what do two and two make my friend	four
+train	what do two and two make please	four
+train	what do you do	i am a tiny language model
+train	what do you do my friend	i am a tiny language model
+train	what do you do please	i am a tiny language model
+train	what do you like	i like words and ideas
+train	what is a bird	a bird is an animal
+train	what is a bird like	a bird is an animal
+train	what is a bird like my friend	a bird is an animal
+train	what is a bird like please	a bird is an animal
+train	what is a bird my friend	a bird is an animal
+train	what is a cat	a cat is an animal
+train	what is a cat like my friend	a cat is an animal
+train	what is a cat like please	a cat is an animal
+train	what is a cat my friend	a cat is an animal
+train	what is a computer	a computer works with data
+train	what is a dog	a dog is an animal
+train	what is a dog like	a dog is an animal
+train	what is a dog like my friend	a dog is an animal
+train	what is a dog my friend	a dog is an animal
+train	what is a dog please	a dog is an animal
+train	what is language	language is made of words
+train	what is one plus one	one plus one is two
+train	what is one plus one my friend	two
+train	what is the moon	the moon is in the sky
+train	what is the moon my friend	the moon is in the sky
+train	what is the moon please	the moon is in the sky
+train	what is the sun	the sun is a star
+train	what is the sun like	the sun is a star
+train	what is the sun like my friend	the sun is a star
+train	what is the sun like please	the sun is a star
+train	what is the sun my friend	the sun is a star
+train	what is the sun please	the sun is a star
+train	what is the weather	i do not know the weather
+train	what is this	this is a chat demo
+train	what is two plus two	two plus two is four
+train	what is two plus two my friend	four
+train	what is two plus two please	four
+train	what is water	water is a liquid
+train	what is water like	water is a liquid
+train	what is water like my friend	water is a liquid
+train	what is water please	water is a liquid
+train	what is your favorite color	i like blue
+train	what is your name	my name is tiny chat
+train	what is your name my friend	my name is tiny chat
+train	what is your name please	my name is tiny chat
+train	what kind of model are you my friend	i am a tiny language model
+train	what kind of model are you please	i am a tiny language model
+train	what kind of thing is a bird	a bird is an animal
+train	what kind of thing is a bird my friend	a bird is an animal
+train	what kind of thing is a bird please	a bird is an animal
+train	what kind of thing is a cat	a cat is an animal
+train	what kind of thing is a dog	a dog is an animal
+train	what kind of thing is a dog my friend	a dog is an animal
+train	what kind of thing is the sun	the sun is a star
+train	what kind of thing is the sun my friend	the sun is a star
+train	what kind of thing is the sun please	the sun is a star
+train	what kind of thing is water	water is a liquid
+train	what kind of thing is water my friend	water is a liquid
+train	what time is it	i do not know the time
+train	where are you	i am on this screen
+train	where do you live	i live in a circuit
+train	where is the moon	the moon is in the sky
+train	where is the moon my friend	the moon is in the sky
+train	where is the moon please	the moon is in the sky
+train	who are you	i am a tiny language model
+train	who are you my friend	i am a tiny language model
+train	who are you please	i am a tiny language model
+train	why	can you say more
+train	will you chat with me	yes let us chat
+train	will you chat with me please	yes let us chat
+train	will you help me	i will try to help
+train	will you help me please	i will try to help
+train	will you say hello	hello
+train	will you say no	no
+train	will you say no my friend	no
+train	will you say no please	no
+train	will you say yes	yes
+train	will you say yes my friend	yes
+train	will you say yes please	yes
+train	yes	okay
+train	your name	my name is tiny chat
+train	your name my friend	my name is tiny chat
+train	your name please	my name is tiny chat
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+train	bye	goodbye
+train	can you chat	yes let us chat
+train	hello	hello friend
+train	hey	hello
+train	hi	hello
+train	how are you	i am fine
+train	one plus one	two
+train	please help	i will try to help
+train	thank you	you are welcome
+train	thanks	you are welcome
+train	what is your name	my name is tiny chat
+train	who are you	i am a tiny language model
+validation	are books lovely my friend	books are lovely
+validation	are books lovely please	books are lovely
+validation	are games fun please	games are fun
+validation	are you feeling good please	i am fine
+validation	can we have a chat my friend	yes let us chat
+validation	can we talk my friend	yes let us chat
+validation	can you add two and two please	four
+validation	can you help me please	i will try to help
+validation	do you have a name my friend	my name is tiny chat
+validation	do you like music my friend	music is lovely
+validation	goodbye my friend	goodbye
+validation	hello add one and one	two
+validation	hello add one and one please	two
+validation	hello add two and two my friend	four
+validation	hello are books lovely my friend	books are lovely
+validation	hello are you well please	i am fine
+validation	hello bye my friend	goodbye
+validation	hello can you add two and two please	four
+validation	hello can you describe a dog my friend	a dog is an animal
+validation	hello can you describe the sun	the sun is a star
+validation	hello can you say hello my friend	hello
+validation	hello can you say no	no
+validation	hello do you like music	music is lovely
+validation	hello do you want to chat please	yes let us chat
+validation	hello hey friend my friend	hello friend
+validation	hello how do you feel please	i am fine
+validation	hello i am hungry please	you can have some food
+validation	hello i am very happy please	that is good
+validation	hello i feel glad please	that is good
+validation	hello i feel hungry please	you can have some food
+validation	hello i feel sleepy my friend	you can take a rest
+validation	hello i feel very good my friend	that is good
+validation	hello i feel very hungry my friend	you can have some food
+validation	hello i feel very sad please	i hope you feel better
+validation	hello i feel very tired my friend	you can take a rest
+validation	hello i have nothing to do my friend	we can chat
+validation	hello i must go	goodbye
+validation	hello i must go my friend	goodbye
+validation	hello i need a rest please	you can take a rest
+validation	hello i need some food my friend	you can have some food
+validation	hello i want some food	you can have some food
+validation	hello i want to talk	we can chat
+validation	hello is music lovely	music is lovely
+validation	hello is the sun a star my friend	the sun is a star
+validation	hello please help	i will try to help
+validation	hello say hello	hello
+validation	hello say yes my friend	yes
+validation	hello see you my friend	goodbye
+validation	hello tell me about a cat my friend	a cat is an animal
+validation	hello tell me about a cat please	a cat is an animal
+validation	hello tell me about water my friend	water is a liquid
+validation	hello tell me about yourself my friend	i am a tiny language model
+validation	hello tell me your name please	my name is tiny chat
+validation	hello thank you please	you are welcome
+validation	hello thanks please	you are welcome
+validation	hello what about books	books are lovely
+validation	hello what about books please	books are lovely
+validation	hello what about games my friend	games are fun
+validation	hello what about music my friend	music is lovely
+validation	hello what do you do my friend	i am a tiny language model
+validation	hello what is a bird	a bird is an animal
+validation	hello what is a cat like please	a cat is an animal
+validation	hello what is one plus one	two
+validation	hello what is the sun like	the sun is a star
+validation	hello what is your name	my name is tiny chat
+validation	hello what kind of model are you please	i am a tiny language model
+validation	hello what kind of thing is a dog my friend	a dog is an animal
+validation	hello where is the moon my friend	the moon is in the sky
+validation	hello who are you	i am a tiny language model
+validation	hello will you chat with me	yes let us chat
+validation	hey are you feeling good	i am fine
+validation	hey are you okay my friend	i am fine
+validation	hey can you describe a dog please	a dog is an animal
+validation	hey can you describe the sun	the sun is a star
+validation	hey do you enjoy games my friend	games are fun
+validation	hey do you like games	games are fun
+validation	hey do you like games my friend	games are fun
+validation	hey do you like music	music is lovely
+validation	hey friend	hello friend
+validation	hey games are nice	games are fun
+validation	hey hello	hello friend
+validation	hey hi there please	hello friend
+validation	hey hiya my friend	hello
+validation	hey how are you please	i am fine
+validation	hey i am bored my friend	we can chat
+validation	hey i am hungry please	you can have some food
+validation	hey i am very sad please	i hope you feel better
+validation	hey i am very tired please	you can take a rest
+validation	hey i feel happy	that is good
+validation	hey i feel sad my friend	i hope you feel better
+validation	hey i feel sleepy my friend	you can take a rest
+validation	hey i have to go	goodbye
+validation	hey i have to go my friend	goodbye
+validation	hey i like books	books are lovely
+validation	hey i need your help	i will try to help
+validation	hey i want some food	you can have some food
+validation	hey is a bird an animal	a bird is an animal
+validation	hey is the moon in the sky my friend	the moon is in the sky
+validation	hey is water a liquid my friend	water is a liquid
+validation	hey one plus one please	two
+validation	hey please say no please	no
+validation	hey please say yes please	yes
+validation	hey say hello to me my friend	hello
+validation	hey tell me about a cat	a cat is an animal
+validation	hey tell me about a dog my friend	a dog is an animal
+validation	hey tell me about the sun	the sun is a star
+validation	hey thank you friend my friend	you are welcome
+validation	hey thanks a lot	you are welcome
+validation	hey what do two and two make please	four
+validation	hey what is a cat	a cat is an animal
+validation	hey what is the moon like my friend	the moon is in the sky
+validation	hey what is the moon my friend	the moon is in the sky
+validation	hey what is two plus two please	four
+validation	hey what is your name	my name is tiny chat
+validation	hey what kind of thing is a cat	a cat is an animal
+validation	hey what kind of thing is a cat please	a cat is an animal
+validation	hey what kind of thing is the sun	the sun is a star
+validation	hey where is the moon my friend	the moon is in the sky
+validation	hey will you say yes my friend	yes
+validation	hi are you feeling good please	i am fine
+validation	hi can we have a chat	yes let us chat
+validation	hi can you describe a cat	a cat is an animal
+validation	hi can you describe a dog please	a dog is an animal
+validation	hi can you describe the sun	the sun is a star
+validation	hi can you say hello my friend	hello
+validation	hi do you have a name please	my name is tiny chat
+validation	hi do you like games my friend	games are fun
+validation	hi do you want to chat	yes let us chat
+validation	hi hey friend my friend	hello friend
+validation	hi hi	hello
+validation	hi hiya my friend	hello
+validation	hi i am glad	that is good
+validation	hi i am hungry my friend	you can have some food
+validation	hi i am sad please	i hope you feel better
+validation	hi i am very bored please	we can chat
+validation	hi i am very happy	that is good
+validation	hi i am very sad	i hope you feel better
+validation	hi i feel bored	we can chat
+validation	hi i feel glad please	that is good
+validation	hi i feel happy	that is good
+validation	hi i feel very hungry	you can have some food
+validation	hi i like books my friend	books are lovely
+validation	hi i like music	music is lovely
+validation	hi i must go my friend	goodbye
+validation	hi i need a rest my friend	you can take a rest
+validation	hi i thank you	you are welcome
+validation	hi i want some food	you can have some food
+validation	hi i want to hear yes	yes
+validation	hi i want to talk my friend	we can chat
+validation	hi is the moon in the sky please	the moon is in the sky
+validation	hi one plus one my friend	two
+validation	hi please say hello	hello
+validation	hi say hello please	hello
+validation	hi see you later please	goodbye
+validation	hi tell me about water please	water is a liquid
+validation	hi tell me your name my friend	my name is tiny chat
+validation	hi thanks	you are welcome
+validation	hi what about books please	books are lovely
+validation	hi what do you do	i am a tiny language model
+validation	hi what is a bird my friend	a bird is an animal
+validation	hi what is one plus one please	two
+validation	hi what is the sun	the sun is a star
+validation	hi what is your name my friend	my name is tiny chat
+validation	hi what kind of model are you my friend	i am a tiny language model
+validation	hi what kind of thing is a dog	a dog is an animal
+validation	hi will you chat with me my friend	yes let us chat
+validation	hi will you chat with me please	yes let us chat
+validation	hi will you help me	i will try to help
+validation	hi will you say hello	hello
+validation	hi will you say yes	yes
+validation	hi your name	my name is tiny chat
+validation	how are you doing my friend	i am fine
+validation	how do you feel please	i am fine
+validation	i am hungry my friend	you can have some food
+validation	i am hungry please	you can have some food
+validation	i feel bored please	we can chat
+validation	i feel sad please	i hope you feel better
+validation	i feel sleepy please	you can take a rest
+validation	i feel very sad please	i hope you feel better
+validation	i feel very tired my friend	you can take a rest
+validation	i like books please	books are lovely
+validation	i want some food my friend	you can have some food
+validation	i want to hear yes	yes
+validation	i want to talk	we can chat
+validation	is the moon in the sky please	the moon is in the sky
+validation	many thanks please	you are welcome
+validation	music is nice my friend	music is lovely
+validation	music is nice please	music is lovely
+validation	say hello please	hello
+validation	say no to me	no
+validation	tell me about a cat	a cat is an animal
+validation	tell me about the moon please	the moon is in the sky
+validation	what about books my friend	books are lovely
+validation	what about books please	books are lovely
+validation	what is a dog like please	a dog is an animal
+validation	what is the moon like	the moon is in the sky
+validation	what is the moon like please	the moon is in the sky
+validation	what kind of thing is a cat my friend	a cat is an animal
+validation	will you say hello my friend	hello
+test	are books lovely	books are lovely
+test	are you feeling good	i am fine
+test	are you feeling good my friend	i am fine
+test	can you add one and one please	two
+test	can you add two and two	four
+test	can you describe a cat my friend	a cat is an animal
+test	can you describe a cat please	a cat is an animal
+test	can you describe a dog my friend	a dog is an animal
+test	can you describe the sun my friend	the sun is a star
+test	can you say your name	my name is tiny chat
+test	do you enjoy books my friend	books are lovely
+test	do you have a name	my name is tiny chat
+test	do you like games my friend	games are fun
+test	games are nice please	games are fun
+test	greetings friend	hello friend
+test	greetings friend my friend	hello friend
+test	greetings friend please	hello friend
+test	hello are you a language model please	i am a tiny language model
+test	hello can you describe a bird	a bird is an animal
+test	hello can you describe the sun my friend	the sun is a star
+test	hello do you enjoy music	music is lovely
+test	hello do you enjoy music my friend	music is lovely
+test	hello do you have a name my friend	my name is tiny chat
+test	hello do you like games	games are fun
+test	hello do you like games my friend	games are fun
+test	hello do you want to chat my friend	yes let us chat
+test	hello friend please	hello friend
+test	hello greetings my friend	hello
+test	hello hiya please	hello
+test	hello how are you doing please	i am fine
+test	hello how do you feel	i am fine
+test	hello i am sad my friend	i hope you feel better
+test	hello i am unhappy	i hope you feel better
+test	hello i am unhappy please	i hope you feel better
+test	hello i am very sad please	i hope you feel better
+test	hello i feel hungry my friend	you can have some food
+test	hello i feel sad please	i hope you feel better
+test	hello i like books	books are lovely
+test	hello i need a rest	you can take a rest
+test	hello i want to hear hello my friend	hello
+test	hello i want to hear yes please	yes
+test	hello is a dog an animal	a dog is an animal
+test	hello music is nice	music is lovely
+test	hello say hello my friend	hello
+test	hello say hello to me please	hello
+test	hello say no	no
+test	hello say yes to me	yes
+test	hello say yes to me please	yes
+test	hello see you later please	goodbye
+test	hello tell me about a bird please	a bird is an animal
+test	hello tell me about a cat	a cat is an animal
+test	hello tell me one plus one	two
+test	hello tell me two plus two	four
+test	hello tell me your name my friend	my name is tiny chat
+test	hello thanks	you are welcome
+test	hello thanks a lot please	you are welcome
+test	hello what about music please	music is lovely
+test	hello what do you do please	i am a tiny language model
+test	hello what is a cat like	a cat is an animal
+test	hello what is one plus one please	two
+test	hello what is the moon like my friend	the moon is in the sky
+test	hello what is the sun	the sun is a star
+test	hello what is the sun my friend	the sun is a star
+test	hello what is two plus two please	four
+test	hello what is water	water is a liquid
+test	hello what is water like	water is a liquid
+test	hello what kind of thing is a bird	a bird is an animal
+test	hello what kind of thing is a cat please	a cat is an animal
+test	hello what kind of thing is a dog	a dog is an animal
+test	hello what kind of thing is a dog please	a dog is an animal
+test	hello where is the moon please	the moon is in the sky
+test	hello will you say no	no
+test	hello your name my friend	my name is tiny chat
+test	hey add two and two please	four
+test	hey are you feeling good please	i am fine
+test	hey can you add two and two please	four
+test	hey can you describe a bird please	a bird is an animal
+test	hey can you describe a cat	a cat is an animal
+test	hey can you describe a dog	a dog is an animal
+test	hey can you describe the sun please	the sun is a star
+test	hey can you say your name please	my name is tiny chat
+test	hey do you enjoy books my friend	books are lovely
+test	hey do you have a name my friend	my name is tiny chat
+test	hey do you want to chat please	yes let us chat
+test	hey games are nice please	games are fun
+test	hey greetings friend	hello friend
+test	hey greetings friend my friend	hello friend
+test	hey hello friend my friend	hello friend
+test	hey hello my friend	hello friend
+test	hey hey	hello
+test	hey hi there	hello friend
+test	hey how are you doing please	i am fine
+test	hey i am glad please	that is good
+test	hey i am sad my friend	i hope you feel better
+test	hey i am tired please	you can take a rest
+test	hey i am very bored my friend	we can chat
+test	hey i am very tired my friend	you can take a rest
+test	hey i feel glad	that is good
+test	hey i feel sad please	i hope you feel better
+test	hey i feel sleepy	you can take a rest
+test	hey i feel very bored please	we can chat
+test	hey i feel very tired	you can take a rest
+test	hey i like books my friend	books are lovely
+test	hey i must go my friend	goodbye
+test	hey i need some help	i will try to help
+test	hey i want to hear hello please	hello
+test	hey is a cat an animal	a cat is an animal
+test	hey is a dog an animal please	a dog is an animal
+test	hey let us chat please	yes let us chat
+test	hey my friend	hello
+test	hey please say hello my friend	hello
+test	hey say hello my friend	hello
+test	hey see you	goodbye
+test	hey tell me about a bird my friend	a bird is an animal
+test	hey tell me about a dog please	a dog is an animal
+test	hey tell me one plus one my friend	two
+test	hey tell me two plus two please	four
+test	hey what about games my friend	games are fun
+test	hey what about games please	games are fun
+test	hey what are you my friend	i am a tiny language model
+test	hey what do i call you my friend	my name is tiny chat
+test	hey what do one and one make my friend	two
+test	hey what is a cat like please	a cat is an animal
+test	hey what is a dog please	a dog is an animal
+test	hey what is the sun please	the sun is a star
+test	hey who are you my friend	i am a tiny language model
+test	hey who are you please	i am a tiny language model
+test	hey will you say no please	no
+test	hi are books lovely please	books are lovely
+test	hi are games fun my friend	games are fun
+test	hi are you a language model please	i am a tiny language model
+test	hi are you well my friend	i am fine
+test	hi books are nice please	books are lovely
+test	hi can you add one and one please	two
+test	hi can you add two and two please	four
+test	hi can you chat please	yes let us chat
+test	hi can you describe a bird my friend	a bird is an animal
+test	hi can you describe a cat my friend	a cat is an animal
+test	hi can you describe the sun my friend	the sun is a star
+test	hi do you enjoy books my friend	books are lovely
+test	hi do you enjoy books please	books are lovely
+test	hi goodbye please	goodbye
+test	hi hello friend	hello friend
+test	hi i am bored my friend	we can chat
+test	hi i am happy	that is good
+test	hi i am tired my friend	you can take a rest
+test	hi i am very bored	we can chat
+test	hi i am very bored my friend	we can chat
+test	hi i am very hungry	you can have some food
+test	hi i am very sad my friend	i hope you feel better
+test	hi i am very tired my friend	you can take a rest
+test	hi i feel sleepy my friend	you can take a rest
+test	hi i feel unhappy please	i hope you feel better
+test	hi i feel very hungry my friend	you can have some food
+test	hi i must go please	goodbye
+test	hi i need a rest	you can take a rest
+test	hi i need some food my friend	you can have some food
+test	hi i want to hear hello please	hello
+test	hi i want to hear no	no
+test	hi i want to hear yes my friend	yes
+test	hi i want to hear yes please	yes
+test	hi is the sun a star please	the sun is a star
+test	hi is water a liquid	water is a liquid
+test	hi music is nice my friend	music is lovely
+test	hi one plus one please	two
+test	hi please say hello my friend	hello
+test	hi please say no please	no
+test	hi please say yes	yes
+test	hi say yes my friend	yes
+test	hi see you	goodbye
+test	hi tell me about the moon	the moon is in the sky
+test	hi thank you friend	you are welcome
+test	hi there my friend	hello friend
+test	hi two plus two please	four
+test	hi what do one and one make please	two
+test	hi what do you do my friend	i am a tiny language model
+test	hi what is a bird like please	a bird is an animal
+test	hi what is a cat like	a cat is an animal
+test	hi what is one plus one my friend	two
+test	hi what is the sun like	the sun is a star
+test	hi what is the sun please	the sun is a star
+test	hi what is two plus two my friend	four
+test	hi what is water like my friend	water is a liquid
+test	hi what is water my friend	water is a liquid
+test	hi what is your name	my name is tiny chat
+test	hi what kind of model are you	i am a tiny language model
+test	hi what kind of thing is a bird please	a bird is an animal
+test	hi what kind of thing is the sun please	the sun is a star
+test	hi where is the moon	the moon is in the sky
+test	hi who are you please	i am a tiny language model
+test	hi will you help me my friend	i will try to help
+test	hi will you say yes my friend	yes
+test	i am happy my friend	that is good
+test	i am sleepy my friend	you can take a rest
+test	i am very happy my friend	that is good
+test	i am very sad please	i hope you feel better
+test	i feel unhappy	i hope you feel better
+test	i feel unhappy my friend	i hope you feel better
+test	i feel very bored my friend	we can chat
+test	i feel very tired	you can take a rest
+test	i have nothing to do	we can chat
+test	i must go please	goodbye
+test	i need some help please	i will try to help
+test	i want some food please	you can have some food
+test	is a bird an animal	a bird is an animal
+test	is a cat an animal please	a cat is an animal
+test	is music lovely my friend	music is lovely
+test	is music lovely please	music is lovely
+test	please say no my friend	no
+test	please say yes please	yes
+test	say no my friend	no
+test	say no to me please	no
+test	say yes to me please	yes
+test	tell me about a bird	a bird is an animal
+test	tell me about a dog	a dog is an animal
+test	tell me about the moon	the moon is in the sky
+test	tell me about yourself my friend	i am a tiny language model
+test	tell me one plus one	two
+test	what about books	books are lovely
+test	what about games please	games are fun
+test	what is a bird please	a bird is an animal
+test	what is a cat like	a cat is an animal
+test	what is a cat please	a cat is an animal
+test	what is one plus one please	two
+test	what is the moon like my friend	the moon is in the sky
+test	what is water like please	water is a liquid
+test	what is water my friend	water is a liquid
+test	what kind of model are you	i am a tiny language model
+test	what kind of thing is a cat please	a cat is an animal
+test	what kind of thing is a dog please	a dog is an animal
+test	what kind of thing is water please	water is a liquid
+test	will you chat with me my friend	yes let us chat
+test	will you help me my friend	i will try to help
+test	will you say hello please	hello
+legacy_holdout	can we chat	yes let us chat
+legacy_holdout	hello there	hello friend
+legacy_holdout	hi friend	hello friend
+legacy_holdout	i feel tired	you can take a rest
+legacy_holdout	thanks friend	you are welcome

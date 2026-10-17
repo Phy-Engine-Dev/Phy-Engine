@@ -1,0 +1,742 @@
+{
+  "binary_sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5",
+  "check_sha256": "472dc493a2fefb877f9ec38822152b661231630846717dc4b2363b69b0bcc3aa",
+  "source_and_engine_hashes": {
+    "test/embedded_yosys/async_reset_fixture.v": "f869f60b76ba22b4b08957b956b71c1ba72876ed12f815a4c3852f14a61de578",
+    "test/embedded_yosys/async_reset_oracle_tb.v": "14fa5a35d657c52331c404aa44d26ae48975b9c154d1615988c6c089f216938d",
+    "test/0016.risc-v/risc-v.v": "9fabb8bb90dc237f5d21cf33e00d800f1daa8429327f1f43634abb109e34f391",
+    "test/embedded_yosys/original_riscv_async_oracle_tb.v": "1072f6fd4982b8916f8b996ea5fcb1da9898acbd91b1a390de499042d7ec7029",
+    "test/0016.risc-v/riscv_rom.vh": "1d6708313db8759b3b822809c5e82c0c4129b44d77e37fb0947a6d2115b37956",
+    "test/embedded_yosys/async_reset_roundtrip.cpp": "c05a46c676713a35d3c857276f81db794de50255f888ceb0ba398ae28792ce9d",
+    "test/embedded_yosys/mapped_cpu_circuit.h": "7642a344dd6d625553040011d5f60dc4804d3c29c447f65c83c8df0e8a40dfee",
+    "test/embedded_yosys/saved_circuit_io.h": "51488c115c1a04bd1c9b062178f4e863758d333762b32e13fcc9543034bad89b",
+    "test/embedded_yosys/async_reset_validation.py": "ac267dc3d662cb5f99ec0ba2bc63016bb38d227c543bd3ad50c5e1118fd95114",
+    "test/embedded_yosys/pipeline_regression.py": "40fc8d6eeec515e2ba48315232a7a6bffd50885427e2bc7e7c089ea1e71c181c",
+    "include/phy_engine/circuits/circuit.h": "361354ff956a0cfdbdcc140582092c8abd7bdcdffbfc591dc03c20b490deb4e6",
+    "include/phy_engine/circuits/analyze.h": "bbdecdf5f85aa1ab25a89c9b332b8e7cc0bb4697d657c67afa3e31f9afdf6a2a",
+    "include/phy_engine/circuits/floating_subnet/detect.h": "d4910197c8ff9b81a31435f6d97c1e989a8edda0bf6816b4719f9c2b6dff1249",
+    "include/phy_engine/circuits/analyzer/TR.h": "388d269e2398a09d55e4f40a4d912d3936674fbb4ad96f244a7f7f80bd1ea47f",
+    "include/phy_engine/circuits/analyzer/impl.h": "5f9d6c27cdf678e7e1f8273e9e8e427fa2593c1ccdb5890d2410d95d564c8a69",
+    "include/phy_engine/circuits/analyzer/AC.h": "484b3e8a8502d44858c601c68c6188cce50f6e461cc8c1e95d58c411d5fc5d46",
+    "include/phy_engine/circuits/analyzer/DC.h": "49e24adf0704cbc21bbbbad27707e88a89099f01f4d2a2b3a1c1b0c59feaa6eb",
+    "include/phy_engine/circuits/analyzer/OP.h": "638f17fe6c9c8c27cf5eb4bd229c216228a98e1789759ebda71336f4269e50b7",
+    "include/phy_engine/circuits/optimizer/Gmin.h": "d6b9076df903809af3567c5aaec4d25f13c5c39ca47071afde4f9ec6013f7d6e",
+    "include/phy_engine/circuits/solver/cuda_sparse_lu.h": "38ccf95dc744b18e206fb5510fb94c6510479feb6ab14b400cb722b26184321c",
+    "include/phy_engine/circuits/environment/environment.h": "aa1b70d31b999b4fd37f98dedd41051347c974af64f967b4358b4ea6690ce728",
+    "include/phy_engine/circuits/digital/update_table.h": "e6a349902c07f6968864bb4c42e183466227da916f56d2ffa4d956ecf2662ba4",
+    "include/phy_engine/circuits/MNA/mna.h": "7ea7846eeeaa729c6933c565ada9b90dd9b042c00091c088932e2fa45fb8a7cb",
+    "include/phy_engine/model/models/generator/sawtooth.h": "1c752a3ed7d554f738dc08035756d01c0cf3d4a1ca8a44ef212f15589048a16c",
+    "include/phy_engine/model/models/generator/pulse.h": "43a643910d0277522f9efdfd5d48f733e62c5a9e4643ad34d2fb781e7d4d8b9f",
+    "include/phy_engine/model/models/generator/square.h": "b1d1b4908f1a79c2274ad18bebf3cef47bf1bc97bc8a271c57ea4e8f9a9c8ad2",
+    "include/phy_engine/model/models/generator/triangle.h": "96b37f1b992e93be0d4e734a7afdc41fa1f41e5513cd4e144f5b1ebf32f18d73",
+    "include/phy_engine/model/models/digital/verilog_ports.h": "e91464d1d67e4f8e4d292f3b13b8a4562a6cb9eebff6ecb968958409b51389f0",
+    "include/phy_engine/model/models/digital/verilog_module.h": "2d82d84e42740bb41081c30fbbdbf0bc30d1cca8f9aa7e43a9745a0e0964e0b7",
+    "include/phy_engine/model/models/controller/comparator.h": "97c7872226517347bbf9d064ed8a4aa0e69f4bf871faa838f9d0de302f061b0e",
+    "include/phy_engine/model/models/controller/clamped_op_amp.h": "278bc20da4a5e3d39524ca4b1efa6cf1b2d33bd47c12e4760b49d0b9a3396e0b",
+    "include/phy_engine/model/models/controller/relay.h": "307a42ca82a452f73c53f07357baaa7e79b44af37375deda7fb36c6b43975a85",
+    "include/phy_engine/model/models/controller/relay_current_spdt.h": "c2ee1e7e7e0390bad171c47a6e966131239fc391137170f08aee0ccb21156315",
+    "include/phy_engine/model/models/controller/dc_motor.h": "8234414def3c0d3f6ad27a6eafe7b3dcf1f7407c2c881eb735b73fcd944179bd",
+    "include/phy_engine/model/models/controller/switch.h": "1768d72d7d260534b3b0dc68bcb69f70df08142f3658d313e9c1a5f4283108e7",
+    "include/phy_engine/model/models/controller/ne555_timer.h": "33267658c3c77cb1ad250118b8fcf0c85639641dae6cf2d483a16269547d5d8f",
+    "include/phy_engine/model/models/controller/rated_protection.h": "c70297c862b5fba346ff3dbdd7f1767f4707c59db9daabc879a8a08d7e159fef",
+    "include/phy_engine/model/models/controller/spark_gap.h": "0b1d5c8cfc66a855b303e92445ca7494091fed27903b01671738ea33ad9c90a7",
+    "include/phy_engine/model/models/controller/analog_schmitt.h": "e985118e312dd3d795274b8161754ab5b2786b98568b1056534cd9defc20558c",
+    "include/phy_engine/model/models/non-linear/pmosfet.h": "91c7707537a09600978c8972283b3ed85fe50f35b2e017954dfb4b55dd45b099",
+    "include/phy_engine/model/models/non-linear/nmosfet.h": "7818709a087923dbabb1c884e05109826a759fd7c29687b60a84431881361313",
+    "include/phy_engine/model/models/non-linear/bjt_ebers_moll.h": "9a6f9339f7a530598938b48419472942a95c706ff9853107d93b807cb576078b",
+    "include/phy_engine/model/models/non-linear/PN_junction.h": "f9375d669d4628555e216753477fb53ee88673f59f57b7a39842a7d9db43ecdd",
+    "include/phy_engine/model/models/non-linear/full_bridge_rectifier.h": "d5e77bcc81542e0e3541c0c345a2252b97310100029446ca055e22a2e65d3cde",
+    "include/phy_engine/model/models/non-linear/bsim3v32.h": "a1577754d69de0aa17b4296bbce649713b240a55fc4bf7f8c6b3cc514630e208",
+    "include/phy_engine/model/models/non-linear/BJT_PNP.h": "fe1f159a4378fce6d441463caccaec3d9cc9db899d562bf11629b091f0b5e218",
+    "include/phy_engine/model/models/non-linear/BJT_NPN.h": "f0b06003540cb421ae56abc69bf8a92319290c3628e95e4b5454139c77ad955b",
+    "include/phy_engine/model/models/linear/VAC.h": "1938d28a5f8d070927cf42dee1e0565490d80ac1da308d3aa19f198322c20e98",
+    "include/phy_engine/model/models/linear/IAC.h": "da436c7e3068fa7403e70752e2c20d4727155cf756bc2178c563f41723f2b003",
+    "include/phy_engine/model/models/linear/VCVS.h": "c98e9bc8e1bdf8aa8d283f2321b6b992089b9809034a4aa13b0ee5c3f6a50e59",
+    "include/phy_engine/model/models/linear/VDC.h": "a2d8b228dc0cb3247a52d5e887f9a640e43653eac18a3f62dc964a5739a65131",
+    "include/phy_engine/model/models/linear/IDC.h": "dec692030a700bde99375e9c199ab0b43f98b950ed1704747507019bc6e90f4a",
+    "include/phy_engine/model/models/linear/transformer_center_tap.h": "6b3ee7603598431719585151c9807728eb7346366742b12e007a157fc46ff7d0",
+    "include/phy_engine/model/models/linear/coupled_inductors.h": "c58a5d33b4687f039c15cc9a3c70efbeb33eb30fd50142aae84d9ce45a5f9d58",
+    "include/phy_engine/model/models/linear/VCCS.h": "1ceaab88f3e8d804895ed32ecdb8c78ccee5d416af96d070340b842b9d0e64d3",
+    "include/phy_engine/model/models/linear/resistance.h": "c525f293ee74b46b911af3dedf22952aaa55dec437b639dccf5cbb9801ec02a7",
+    "include/phy_engine/model/models/linear/capacitor.h": "c4ff8587d3f48e1c98c473af40eb1e8841ef15488301b0162ed01da92cd5892b",
+    "include/phy_engine/model/models/linear/voltage_meter.h": "bdec75973134e97703fcb373aa185fd819588a7fa93509268c751799b197495f",
+    "include/phy_engine/model/models/linear/op_amp.h": "0c5076078a39dab7a68da0230dfebfed5fd407f1b9f6a67d7d70d6722b437503",
+    "include/phy_engine/model/models/linear/transformer.h": "cdf8b21ad8b41012e799969a16b437251b913880f86f8bd90cce3e68d30bbd90",
+    "include/phy_engine/model/models/linear/CCCS.h": "677a7ab459bfb774366848ed6b9892763877e5a3a999b2058b13e25a81684ecb",
+    "include/phy_engine/model/models/linear/inductor.h": "5384ac64906209d40a58beb9b5199578d9c350ece7b36911b66057e3cd6b315c",
+    "include/phy_engine/model/models/linear/CCVS.h": "06cf8cc06d65ec604cb72a464a3db267d639be058040d6c94840019299742cc6",
+    "include/phy_engine/model/models/digital/combinational/jk_ff.h": "4688d788d4ddfab866a7af952bc1aa0f9288df62d25934da1903a7de2fd14694",
+    "include/phy_engine/model/models/digital/combinational/random_generator4.h": "15b376329a80688b1474af95630721522ff49f6b28e998ef782b349a004bd029",
+    "include/phy_engine/model/models/digital/combinational/d_ff_arstn.h": "870287b8766fbff51d69ffc3506d544ca965445150f0ff5660462ac0a8844cfa",
+    "include/phy_engine/model/models/digital/combinational/mul2.h": "6e8eb2c4de471b893c4425c3661e9dc6d3d3248e40e6b74a1b6221cd30c559c3",
+    "include/phy_engine/model/models/digital/combinational/t_ff.h": "82f087eb384ace1c80559b23d1b06a97b1825d39f40bc18cccc41d987985b4ca",
+    "include/phy_engine/model/models/digital/combinational/half_adder.h": "87c1677579b59626e2d5be0338748b8922a92e229b66873ffdf4816a107c0170",
+    "include/phy_engine/model/models/digital/combinational/full_adder.h": "42f299a3c6e8c358f14bf8e3716b6167bd368955789c364d57a601be4f4f19fc",
+    "include/phy_engine/model/models/digital/combinational/counter4.h": "9bd3704d575c387d298e48440d431572e2ca2db1e459e724b91fbdbe15c56601",
+    "include/phy_engine/model/models/digital/combinational/d_ff.h": "ff7506755261371c18e992e979d3763d8e1409fcf453da5425d5418adc58c9d2",
+    "include/phy_engine/model/models/digital/combinational/full_subtractor.h": "df0c642228a9e52397ba91f2a739ac4bb11f4f3180ae78bba5102c7ae324a190",
+    "include/phy_engine/model/models/digital/combinational/d_latch.h": "9b051128e6690d65140f4dea34fdb627200d8e66460cedb1543e9c52b9d02f7c",
+    "include/phy_engine/model/models/digital/combinational/half_subtractor.h": "62e887f8877bf699d8846bf1ff56f67842d818e8d965343e09a3f447a78cd65e",
+    "include/phy_engine/model/models/digital/combinational/t_bar_ff.h": "ec3e038fb1462f7d61a0c395b0796730ee0b130e2bbeb6a47b2376a4b8037b0c",
+    "include/phy_engine/model/models/digital/logical/resolve2.h": "e0d0a01eb0695019cb9d6e636f5adeb3a690ad0c2001fbe84270644a5b05f941",
+    "include/phy_engine/model/models/digital/logical/not.h": "89bf48cc6d39de2ce42766547e52cdfacec89324d96af982c37db828a51e4b4b",
+    "include/phy_engine/model/models/digital/logical/non_implication.h": "6473d1c0d1bde3445cdebb209233cae95c082e4cc4b2739e50820b5ccd49183b",
+    "include/phy_engine/model/models/digital/logical/eight_bit_display.h": "c1d09789e1673b06800b99517e4f04edce48b1df978e2fd08738180d12e09c20",
+    "include/phy_engine/model/models/digital/logical/xor.h": "7c12131d0700cea4be072e41a789664e54daab02bdbcb61694ad79e326cf9e9d",
+    "include/phy_engine/model/models/digital/logical/or.h": "b3bf5a7419f496ece2c4b721f193a39bfdc5be3462b1c06dbf30e0c6b4cab12a",
+    "include/phy_engine/model/models/digital/logical/nand.h": "4e2ba7b10df180a332649d8dd45367e0ef6bc8219447e3f0d1306ba41902e29d",
+    "include/phy_engine/model/models/digital/logical/schmitt_trigger.h": "820714bf026d5b9ed730939dffa5be8465f571cf3345a3cb30617e22ebb84eb6",
+    "include/phy_engine/model/models/digital/logical/is_unknown.h": "a4f588faa48c55378d8fddb872a5e9b6675cdf5d6919a7d7ae8cba7829a95b07",
+    "include/phy_engine/model/models/digital/logical/output.h": "794ff3fd21fa31d6e5e129c6bc5f93240503c5ae607f1c85d16440b8adbcc433",
+    "include/phy_engine/model/models/digital/logical/nor.h": "95db29c3036440bd88b36824b47c8b2581826f4bdfd94eb4eb5db9a3b9407c7a",
+    "include/phy_engine/model/models/digital/logical/implication.h": "3a5796bb067d7069b461d9248e0a5ff9ad938a6842fd25db204dc0c4c050f008",
+    "include/phy_engine/model/models/digital/logical/input.h": "9b6b7e35cac26c49069586ab50a144a415a24b14ec3932ca0edd06a587624036",
+    "include/phy_engine/model/models/digital/logical/case_eq.h": "5e22577ae5b986021e559972260de7cd24b0a897a801433135df9b1141abeaa5",
+    "include/phy_engine/model/models/digital/logical/eight_bit_input.h": "168f6e588223c586571a315c0fa8947027d732749e4fe289eabf6486ee3ff597",
+    "include/phy_engine/model/models/digital/logical/yes.h": "b0a6ba83e146edd12409a92153f01b67f13a3dae5033bbe468c8565d46288b48",
+    "include/phy_engine/model/models/digital/logical/and.h": "9edae14594423d4fb79901be5787a5cab063991caa8bf0082ac652f93a9bee03",
+    "include/phy_engine/model/models/digital/logical/tick_delay.h": "b1f88bff246b418775f326cd758fcb0406fdb99503a538aab70dd1f6a9bf1c7c",
+    "include/phy_engine/model/models/digital/logical/tri_state.h": "c6af649dbd941d96168f0d54b3dadaa9ed1d93b1652994e2b10518666d7f92fa",
+    "include/phy_engine/model/models/digital/logical/xnor.h": "d2612a7ae2c50ccc4835f0713abd02a4a0d1de67e367c1c2737bfef7c40367d0",
+    "include/phy_engine/phy_lab_wrapper/async_reset.h": "726626986b744fcc6d930e8806470886176b294e79b3d77dcf3c351c94ee3827",
+    "include/phy_engine/phy_lab_wrapper/pe_to_pl.h": "c363b6f022a73afbf98fe3da9ff76d3241697920b60bbe0650c795b3eb6178bc",
+    "include/phy_engine/phy_lab_wrapper/pe_sim.h": "3164f1e8feae65119d04276e9f6cf8b51e68d678a6c44b615e8f4aea84d56986",
+    "src/yosys_netlist.cpp": "7478ca8b23e25f84bfac56c5cc64d158de6d035170b8c19c640ae05e85711127",
+    "src/embedded_yosys.cpp": "315d9881d205959cd9ae8060522005c7fa7c4d134ab066071f0ce7469a7d4c75"
+  },
+  "timing_contract": {
+    "data_enable": "settled with clock held before an edge; feedback/enable gates require setup",
+    "reset_clock": "assertion or release may change atomically with either clock edge",
+    "sampling": "four-state outputs compared after settling; only RTL-unspecified startup bits are unconstrained"
+  },
+  "cgroup": "0::/system.slice/docker-4dd58ad4560fde2ab9b539e4ef9cab1fac531654e99ad554aff1fce8ae0eae37.scope",
+  "oracles": {
+    "cold-low": {
+      "sha256": "18e8285b49a353954f6c184981352fd9cd245345d69f0ed228b01201559c9be3",
+      "phases": 313,
+      "metadata": {
+        "top": "async_reset_fixture",
+        "defined_after_phase": 5,
+        "inputs": [
+          "clk",
+          "arst_n",
+          "arst_p",
+          "en",
+          "data"
+        ],
+        "initial_inputs": {
+          "clk": 0,
+          "arst_n": 1,
+          "arst_p": 0,
+          "en": 1,
+          "data": 2
+        },
+        "outputs": [
+          [
+            "q_pn",
+            2
+          ],
+          [
+            "q_pp",
+            2
+          ],
+          [
+            "q_nn",
+            2
+          ],
+          [
+            "q_np",
+            2
+          ],
+          [
+            "e_pn",
+            2
+          ],
+          [
+            "e_pp",
+            2
+          ],
+          [
+            "e_nn",
+            2
+          ],
+          [
+            "e_np",
+            2
+          ],
+          [
+            "r_pn",
+            2
+          ],
+          [
+            "c_pn",
+            2
+          ],
+          [
+            "r_np",
+            2
+          ],
+          [
+            "c_np",
+            2
+          ],
+          [
+            "s_pn",
+            2
+          ],
+          [
+            "s_np",
+            2
+          ]
+        ]
+      }
+    },
+    "cold-high": {
+      "sha256": "2b14bd088765b5db63bf4f3ec20fd4ae5e9d15711aef4322200ae01165487c4a",
+      "phases": 314,
+      "metadata": {
+        "top": "async_reset_fixture",
+        "defined_after_phase": 5,
+        "inputs": [
+          "clk",
+          "arst_n",
+          "arst_p",
+          "en",
+          "data"
+        ],
+        "initial_inputs": {
+          "clk": 1,
+          "arst_n": 1,
+          "arst_p": 0,
+          "en": 1,
+          "data": 2
+        },
+        "outputs": [
+          [
+            "q_pn",
+            2
+          ],
+          [
+            "q_pp",
+            2
+          ],
+          [
+            "q_nn",
+            2
+          ],
+          [
+            "q_np",
+            2
+          ],
+          [
+            "e_pn",
+            2
+          ],
+          [
+            "e_pp",
+            2
+          ],
+          [
+            "e_nn",
+            2
+          ],
+          [
+            "e_np",
+            2
+          ],
+          [
+            "r_pn",
+            2
+          ],
+          [
+            "c_pn",
+            2
+          ],
+          [
+            "r_np",
+            2
+          ],
+          [
+            "c_np",
+            2
+          ],
+          [
+            "s_pn",
+            2
+          ],
+          [
+            "s_np",
+            2
+          ]
+        ]
+      }
+    },
+    "original-riscv": {
+      "sha256": "f80f8a4227ccc69f640d40d31acc8087465824946d923e195663b98178cd2431",
+      "phases": 105,
+      "metadata": {
+        "top": "riscv_top",
+        "defined_after_phase": 3,
+        "inputs": [
+          "clk",
+          "rst_n"
+        ],
+        "initial_inputs": {
+          "clk": 0,
+          "rst_n": 1
+        },
+        "outputs": [
+          [
+            "done",
+            1
+          ],
+          [
+            "uart_valid",
+            1
+          ],
+          [
+            "uart_data",
+            8
+          ]
+        ]
+      }
+    }
+  },
+  "circuits": [
+    {
+      "elements": 152,
+      "wires": 263,
+      "models": {
+        "And Gate": 20,
+        "D Flipflop": 31,
+        "Imp Gate": 11,
+        "JK Flipflop": 4,
+        "Logic Input": 7,
+        "Logic Output": 28,
+        "Nimp Gate": 14,
+        "No Gate": 3,
+        "Nor Gate": 18,
+        "Or Gate": 12,
+        "Xor Gate": 4
+      },
+      "save_sha256": "4a0edd93df7a2c068e2b732a9d2a7271d8dcf8ccec608d1ab754c5f408e5d306",
+      "connected_physical_nets": 124,
+      "physical_max_net_degree": 18,
+      "top": "async_reset_fixture",
+      "level": 1,
+      "checks": [
+        {
+          "oracle": "cold-low",
+          "phases": 313,
+          "passed": true
+        },
+        {
+          "oracle": "cold-high",
+          "phases": 314,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 152,
+      "wires": 263,
+      "models": {
+        "And Gate": 20,
+        "D Flipflop": 31,
+        "Imp Gate": 11,
+        "JK Flipflop": 4,
+        "Logic Input": 7,
+        "Logic Output": 28,
+        "Nimp Gate": 14,
+        "No Gate": 3,
+        "Nor Gate": 18,
+        "Or Gate": 12,
+        "Xor Gate": 4
+      },
+      "save_sha256": "03c1aabde5dec8ed300931efed8ff99fa78d76de8a50f55e10eab606aae07dff",
+      "connected_physical_nets": 124,
+      "physical_max_net_degree": 18,
+      "top": "async_reset_fixture",
+      "level": 2,
+      "checks": [
+        {
+          "oracle": "cold-low",
+          "phases": 313,
+          "passed": true
+        },
+        {
+          "oracle": "cold-high",
+          "phases": 314,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 152,
+      "wires": 263,
+      "models": {
+        "And Gate": 20,
+        "D Flipflop": 31,
+        "Imp Gate": 11,
+        "JK Flipflop": 4,
+        "Logic Input": 7,
+        "Logic Output": 28,
+        "Nimp Gate": 14,
+        "No Gate": 3,
+        "Nor Gate": 18,
+        "Or Gate": 12,
+        "Xor Gate": 4
+      },
+      "save_sha256": "4c3e7c6d29cbcbf547ac8e7fffa1ab46f2e66183629352505b483b856e67e5d2",
+      "connected_physical_nets": 124,
+      "physical_max_net_degree": 18,
+      "top": "async_reset_fixture",
+      "level": 3,
+      "checks": [
+        {
+          "oracle": "cold-low",
+          "phases": 313,
+          "passed": true
+        },
+        {
+          "oracle": "cold-high",
+          "phases": 314,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 152,
+      "wires": 263,
+      "models": {
+        "And Gate": 20,
+        "D Flipflop": 31,
+        "Imp Gate": 11,
+        "JK Flipflop": 4,
+        "Logic Input": 7,
+        "Logic Output": 28,
+        "Nimp Gate": 14,
+        "No Gate": 3,
+        "Nor Gate": 18,
+        "Or Gate": 12,
+        "Xor Gate": 4
+      },
+      "save_sha256": "53141538e8cf9b22f16cbb87b1fa60075d76f330cb26866fa3d6ed86cf1282f2",
+      "connected_physical_nets": 124,
+      "physical_max_net_degree": 18,
+      "top": "async_reset_fixture",
+      "level": 4,
+      "checks": [
+        {
+          "oracle": "cold-low",
+          "phases": 313,
+          "passed": true
+        },
+        {
+          "oracle": "cold-high",
+          "phases": 314,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 152,
+      "wires": 263,
+      "models": {
+        "And Gate": 20,
+        "D Flipflop": 31,
+        "Imp Gate": 11,
+        "JK Flipflop": 4,
+        "Logic Input": 7,
+        "Logic Output": 28,
+        "Nimp Gate": 14,
+        "No Gate": 3,
+        "Nor Gate": 18,
+        "Or Gate": 12,
+        "Xor Gate": 4
+      },
+      "save_sha256": "15669f87cac489131ee961aa9773e86166c03eef50cf8b43ba6d970b9c578d17",
+      "connected_physical_nets": 124,
+      "physical_max_net_degree": 18,
+      "top": "async_reset_fixture_reverse",
+      "level": 1,
+      "checks": [
+        {
+          "oracle": "cold-low",
+          "phases": 313,
+          "passed": true
+        },
+        {
+          "oracle": "cold-high",
+          "phases": 314,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 152,
+      "wires": 263,
+      "models": {
+        "And Gate": 20,
+        "D Flipflop": 31,
+        "Imp Gate": 11,
+        "JK Flipflop": 4,
+        "Logic Input": 7,
+        "Logic Output": 28,
+        "Nimp Gate": 14,
+        "No Gate": 3,
+        "Nor Gate": 18,
+        "Or Gate": 12,
+        "Xor Gate": 4
+      },
+      "save_sha256": "83ce0517ccb39b69cfc9adaa3ea7b7496e79fb1be40ed60b071ade71cc8643d9",
+      "connected_physical_nets": 124,
+      "physical_max_net_degree": 18,
+      "top": "async_reset_fixture_reverse",
+      "level": 2,
+      "checks": [
+        {
+          "oracle": "cold-low",
+          "phases": 313,
+          "passed": true
+        },
+        {
+          "oracle": "cold-high",
+          "phases": 314,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 152,
+      "wires": 263,
+      "models": {
+        "And Gate": 20,
+        "D Flipflop": 31,
+        "Imp Gate": 11,
+        "JK Flipflop": 4,
+        "Logic Input": 7,
+        "Logic Output": 28,
+        "Nimp Gate": 14,
+        "No Gate": 3,
+        "Nor Gate": 18,
+        "Or Gate": 12,
+        "Xor Gate": 4
+      },
+      "save_sha256": "a22cf97556423d302ee0fe9c4e8904f21af774c196ba85ba82394daf7141d366",
+      "connected_physical_nets": 124,
+      "physical_max_net_degree": 18,
+      "top": "async_reset_fixture_reverse",
+      "level": 3,
+      "checks": [
+        {
+          "oracle": "cold-low",
+          "phases": 313,
+          "passed": true
+        },
+        {
+          "oracle": "cold-high",
+          "phases": 314,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 152,
+      "wires": 263,
+      "models": {
+        "And Gate": 20,
+        "D Flipflop": 31,
+        "Imp Gate": 11,
+        "JK Flipflop": 4,
+        "Logic Input": 7,
+        "Logic Output": 28,
+        "Nimp Gate": 14,
+        "No Gate": 3,
+        "Nor Gate": 18,
+        "Or Gate": 12,
+        "Xor Gate": 4
+      },
+      "save_sha256": "c27e04f0679f536620dd3f295beff504e36636dbf441fa43ba799a9160a0827f",
+      "connected_physical_nets": 124,
+      "physical_max_net_degree": 18,
+      "top": "async_reset_fixture_reverse",
+      "level": 4,
+      "checks": [
+        {
+          "oracle": "cold-low",
+          "phases": 313,
+          "passed": true
+        },
+        {
+          "oracle": "cold-high",
+          "phases": 314,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 12703,
+      "wires": 25256,
+      "models": {
+        "And Gate": 3679,
+        "D Flipflop": 1207,
+        "Eight Bit Display": 1,
+        "Imp Gate": 201,
+        "JK Flipflop": 1,
+        "Logic Input": 4,
+        "Logic Output": 2,
+        "Nand Gate": 178,
+        "Nimp Gate": 3285,
+        "No Gate": 147,
+        "Nor Gate": 247,
+        "Or Gate": 3444,
+        "Xnor Gate": 84,
+        "Xor Gate": 223
+      },
+      "save_sha256": "f9d7369a16bbd26cf8590d0ad0c56380c659055e8e6a377327377145fc3781dc",
+      "connected_physical_nets": 12700,
+      "physical_max_net_degree": 1208,
+      "top": "riscv_top",
+      "level": 1,
+      "checks": [
+        {
+          "oracle": "original-riscv",
+          "phases": 105,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 12703,
+      "wires": 25256,
+      "models": {
+        "And Gate": 3679,
+        "D Flipflop": 1207,
+        "Eight Bit Display": 1,
+        "Imp Gate": 201,
+        "JK Flipflop": 1,
+        "Logic Input": 4,
+        "Logic Output": 2,
+        "Nand Gate": 178,
+        "Nimp Gate": 3285,
+        "No Gate": 147,
+        "Nor Gate": 247,
+        "Or Gate": 3444,
+        "Xnor Gate": 84,
+        "Xor Gate": 223
+      },
+      "save_sha256": "92e6fb72d735666c3736a595c697e848b3a091b6bf97199024cb181cfa5632e6",
+      "connected_physical_nets": 12700,
+      "physical_max_net_degree": 1208,
+      "top": "riscv_top",
+      "level": 2,
+      "checks": [
+        {
+          "oracle": "original-riscv",
+          "phases": 105,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 12153,
+      "wires": 24256,
+      "models": {
+        "And Gate": 5183,
+        "D Flipflop": 1207,
+        "Eight Bit Display": 1,
+        "Full Adder": 58,
+        "Full Subtractor": 16,
+        "Half Adder": 82,
+        "Half Subtractor": 34,
+        "Imp Gate": 106,
+        "JK Flipflop": 1,
+        "Logic Input": 4,
+        "Logic Output": 2,
+        "Nand Gate": 883,
+        "Nimp Gate": 1534,
+        "No Gate": 121,
+        "Nor Gate": 632,
+        "Or Gate": 2197,
+        "Xnor Gate": 57,
+        "Xor Gate": 35
+      },
+      "save_sha256": "55000825bf4ed62c71eb558d36f3212f3b9fc73d0768c341a822ba30ca5b3cef",
+      "connected_physical_nets": 12317,
+      "physical_max_net_degree": 1208,
+      "top": "riscv_top",
+      "level": 3,
+      "checks": [
+        {
+          "oracle": "original-riscv",
+          "phases": 105,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "elements": 12153,
+      "wires": 24256,
+      "models": {
+        "And Gate": 5183,
+        "D Flipflop": 1207,
+        "Eight Bit Display": 1,
+        "Full Adder": 58,
+        "Full Subtractor": 16,
+        "Half Adder": 82,
+        "Half Subtractor": 34,
+        "Imp Gate": 106,
+        "JK Flipflop": 1,
+        "Logic Input": 4,
+        "Logic Output": 2,
+        "Nand Gate": 883,
+        "Nimp Gate": 1534,
+        "No Gate": 121,
+        "Nor Gate": 632,
+        "Or Gate": 2197,
+        "Xnor Gate": 57,
+        "Xor Gate": 35
+      },
+      "save_sha256": "ed09e14fca22292c9ff64fddc19a494f511ed0f1f71a32cffe2726fb9e6cb2ce",
+      "connected_physical_nets": 12317,
+      "physical_max_net_degree": 1208,
+      "top": "riscv_top",
+      "level": 4,
+      "checks": [
+        {
+          "oracle": "original-riscv",
+          "phases": 105,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "runtime_hashes": {
+    "/usr/lib/x86_64-linux-gnu/libstdc++.so.6": "5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+    "/usr/lib/x86_64-linux-gnu/libm.so.6": "670fb59bd462ee2f833e2ed7c0a1814e0dcdbec0b8bfa048bec46e2e6fd66334",
+    "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+    "/usr/lib/x86_64-linux-gnu/libc.so.6": "d763925433ff9b757390549e1b20c085f5e6de27ae700fe89194178d96a8a2b0",
+    "/lib64/ld-linux-x86-64.so.2": "223b94a42758f2434da331cc0aa62db1af5b456481762c5caceefa1a2d1eb8fb",
+    "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/libphyengine.so": "f061761c5d3462baea5c492bfbba3e3927c4087044005871369b45905307fc0e"
+  },
+  "baseline_negative_control": {
+    "binary_sha256": "7881d812c237d830808d9f034bc09300ec6dd1de27ae14f29d590676abc06936",
+    "strict_export_rejected": true,
+    "saved_reset_mismatch": "RTL phase 6, inputs={\"arst_n\":0,\"arst_p\":1,\"clk\":0,\"data\":0,\"en\":0}: q_pp expected=2, mask=3, source-JSON=2, loaded-SAV=1"
+  },
+  "source_and_engine_stable": true
+}

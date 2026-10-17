@@ -4,10 +4,17 @@
 
 #include <phy_engine/model/models/digital/logical/input.h>
 #include <phy_engine/model/models/digital/logical/output.h>
+#include <phy_engine/model/models/digital/logical/eight_bit_input.h>
+#include <phy_engine/model/models/digital/logical/eight_bit_display.h>
 #include <phy_engine/netlist/operation.h>
 
 #include <phy_engine/phy_lab_wrapper/pe_to_pl.h>
 #include <phy_engine/phy_lab_wrapper/auto_layout/auto_layout.h>
+
+#if defined(PHY_ENGINE_ENABLE_EMBEDDED_YOSYS)
+#include "embedded_yosys.h"
+#include "yosys_netlist.h"
+#endif
 
 #include <fast_io/fast_io_driver/timer.h>
 
@@ -18,6 +25,7 @@
 #include <cstdlib>
 #include <filesystem>
 #include <fstream>
+#include <map>
 #include <optional>
 #include <string>
 #include <string_view>
@@ -153,6 +161,29 @@ static bool is_io_model_id(std::string_view mid) noexcept
            mid == ::phy_engine::phy_lab_wrapper::pl_model_id::eight_bit_display;
 }
 
+static std::size_t io_label_bit(std::string_view label, std::string_view base)
+{
+    if(auto bit = parse_bit_index(label, base)) { return *bit; }
+    auto const colon = label.find(':');
+    if(colon == std::string_view::npos || label.empty() || label.back() != ']') { return 0; }
+    auto const low = label.substr(colon + 1, label.size() - colon - 2);
+    std::size_t value{};
+    for(auto character : low)
+    {
+        if(character < '0' || character > '9') { return 0; }
+        value = value * 10 + static_cast<std::size_t>(character - '0');
+    }
+    auto const open = label.find('[', base.size());
+    if(open == std::string_view::npos || open >= colon) { return 0; }
+    std::size_t other{};
+    for(auto character : label.substr(open + 1, colon - open - 1))
+    {
+        if(character < '0' || character > '9') { return 0; }
+        other = other * 10 + static_cast<std::size_t>(character - '0');
+    }
+    return std::min(value, other) + 3;  // Center packed bytes for either declaration direction.
+}
+
 static bool is_port_io_element(element const& e, group_layout const& inputs, group_layout const& outputs)
 {
     auto const mid = e.data().value("ModelID", "");
@@ -282,17 +313,14 @@ static void reposition_io_elements(experiment& ex,
     for(auto const& e : ex.elements())
     {
         auto const mid = e.data().value("ModelID", "");
-        if(mid != ::phy_engine::phy_lab_wrapper::pl_model_id::logic_input && mid != ::phy_engine::phy_lab_wrapper::pl_model_id::logic_output)
-        {
-            continue;
-        }
+        if(!is_io_model_id(mid)) { continue; }
 
         auto it_label = e.data().find("Label");
         if(it_label == e.data().end() || !it_label->is_string()) { continue; }
         auto const pn = it_label->get<std::string>();
         auto const base = base_name(pn);
 
-        if(mid == ::phy_engine::phy_lab_wrapper::pl_model_id::logic_input)
+        if(mid == ::phy_engine::phy_lab_wrapper::pl_model_id::logic_input || mid == ::phy_engine::phy_lab_wrapper::pl_model_id::eight_bit_input)
         {
             auto it_row = inputs.row_by_base.find(base);
             if(it_row == inputs.row_by_base.end()) { continue; }
@@ -303,8 +331,7 @@ static void reposition_io_elements(experiment& ex,
 
             auto it_w = inputs.width_by_base.find(base);
             auto const width = (it_w == inputs.width_by_base.end()) ? 1 : it_w->second;
-            std::size_t bit{};
-            if(auto idx = parse_bit_index(pn, base)) { bit = *idx; }
+            auto const bit = io_label_bit(pn, base);
             auto const x = x_for_bit_lsb_right(bit, width, -extent, extent);
 
             ex.get_element(e.identifier()).set_element_position(position{x, y, 0.0}, false);
@@ -320,8 +347,7 @@ static void reposition_io_elements(experiment& ex,
 
         auto it_w = outputs.width_by_base.find(base);
         auto const width = (it_w == outputs.width_by_base.end()) ? 1 : it_w->second;
-        std::size_t bit{};
-        if(auto idx = parse_bit_index(pn, base)) { bit = *idx; }
+        auto const bit = io_label_bit(pn, base);
         auto const x = x_for_bit_lsb_right(bit, width, -extent, extent);
 
         ex.get_element(e.identifier()).set_element_position(position{x, y, 0.0}, false);
@@ -334,12 +360,21 @@ static void usage(char const* argv0)
                         "usage: ",
                         ::fast_io::mnp::os_c_str(argv0),
                         " OUT.sav IN.v [--top TOP_MODULE]\n"
-                        "  - Compiles Verilog (subset), synthesizes to PE netlist with optimizations,\n"
+                        "  - Synthesizes Verilog using embedded Yosys + ABC, maps directly to PE,\n"
                         "    then exports PhysicsLab .sav with IO auto-placement and auto-layout.\n"
                         "options:\n"
+                        "  --frontend yosys|native                   Select synthesis frontend\n"
+#if defined(PHY_ENGINE_ENABLE_EMBEDDED_YOSYS)
+                        "                                            Default: embedded Yosys + ABC\n"
+#else
+                        "                                            Default: native (Yosys was disabled at build time)\n"
+#endif
                         "  --strict-export                           Reject lossy PhysicsLab mappings (recommended for agents)\n"
-                        "  -O0|-O1|-O2|-O3|-O4|-O5|-Omax|-Ocuda       PE synth optimization level (default: O0)\n"
-                        "  --opt-level N                             PE synth optimization level (0..5)\n"
+                        "  --compact-io|--no-compact-io              Pack eight bus pins into one byte IO element (default: on for Yosys)\n"
+                        "  -O1|-O2|-O3|-O4                          Yosys optimization profile (default: O2)\n"
+                        "  -O0|-O5|-Omax|-Ocuda                     Additional legacy --frontend native levels\n"
+                        "  --opt-level N                             Frontend optimization level (Yosys: 1..4; native: 0..5)\n"
+                        "  PE pass budgets, Omax and CUDA options require --frontend native.\n"
                         "  --opt-timeout-ms MS                        Omax: wall-clock budget (0 disables; default: 0)\n"
                         "  --opt-max-iter N                           Omax: max restarts/tries (default: 32)\n"
                         "  --opt-randomize                            Omax: enable randomized search variants (default: off)\n"
@@ -369,7 +404,7 @@ static void usage(char const* argv0)
                         "  --opt-weight-YES N                         Omax: weighted cost (default: 1)\n"
                         "  --opt-weight-CASE_EQ N                     Omax: weighted cost (default: 1)\n"
                         "  --opt-weight-IS_UNKNOWN N                  Omax: weighted cost (default: 1)\n"
-                        "  --report                                  Print PE synth report (passes/iterations/Omax summary)\n"
+                        "  --report                                  Print cell/element counts or legacy PE pass report\n"
                         "  --qm-max-vars N                            Two-level minimize budget (0 disables; default: 10)\n"
                         "  --qm-max-gates N                           Two-level minimize budget (default: 64)\n"
                         "  --qm-max-primes N                          Two-level minimize budget (default: 4096)\n"
@@ -514,7 +549,12 @@ static std::optional<std::uint8_t> parse_opt_level(int argc, char** argv)
         if(auto n = parse_size(*s); n && *n <= 5u) { lvl = static_cast<std::uint8_t>(*n); }
         else { return std::nullopt; }
     }
-    return lvl ? lvl : std::optional<std::uint8_t>{static_cast<std::uint8_t>(0)};
+    if(lvl) { return lvl; }
+#if defined(PHY_ENGINE_ENABLE_EMBEDDED_YOSYS)
+    return static_cast<std::uint8_t>(2);
+#else
+    return static_cast<std::uint8_t>(1);
+#endif
 }
 
 static std::optional<double> parse_double(std::string const& s)
@@ -650,10 +690,11 @@ find_top_module(::phy_engine::verilog::digital::compiled_design const& d, std::o
 
 int main(int argc, char** argv)
 {
-    if(argc < 3 || has_flag(argc, argv, "--help") || has_flag(argc, argv, "-h"))
+    bool const help = has_flag(argc, argv, "--help") || has_flag(argc, argv, "-h");
+    if(argc < 3 || help)
     {
         usage(argv[0]);
-        return (argc < 3) ? 2 : 0;
+        return help ? 0 : 2;
     }
 
     try
@@ -677,6 +718,56 @@ int main(int argc, char** argv)
     if(auto v = parse_toggle(argc, argv, "--opt-mul2", "--no-opt-mul2")) { opt_mul2 = *v; }
     if(auto v = parse_toggle(argc, argv, "--opt-adders", "--no-opt-adders")) { opt_adders = *v; }
     bool const show_report = has_flag(argc, argv, "--report");
+
+#if defined(PHY_ENGINE_ENABLE_EMBEDDED_YOSYS)
+    bool use_yosys = true;
+#else
+    bool use_yosys = false;
+#endif
+    if(auto frontend = arg_after(argc, argv, "--frontend"))
+    {
+        if(*frontend == "yosys") { use_yosys = true; }
+        else if(*frontend == "native") { use_yosys = false; }
+        else
+        {
+            ::fast_io::io::perr(::fast_io::err(), "error: --frontend expects yosys or native\n");
+            return 11;
+        }
+    }
+#if !defined(PHY_ENGINE_ENABLE_EMBEDDED_YOSYS)
+    if(use_yosys)
+    {
+        ::fast_io::io::perr(::fast_io::err(), "error: this executable was built without embedded Yosys\n");
+        return 11;
+    }
+#endif
+    if(use_yosys && !assume_binary_inputs)
+    {
+        ::fast_io::io::perr(::fast_io::err(), "error: Yosys uses RTL synthesis semantics; use --frontend native with --no-assume-binary-inputs\n");
+        return 11;
+    }
+    if(use_yosys && (*opt_level < 1u || *opt_level > 4u))
+    {
+        ::fast_io::io::perr(::fast_io::err(), "error: embedded Yosys supports -O1 through -O4; use --frontend native for legacy levels\n");
+        return 11;
+    }
+    if(use_yosys)
+    {
+        for(int index = 3; index < argc; ++index)
+        {
+            std::string_view const argument = argv[index];
+            if((argument.starts_with("--opt-") && argument != "--opt-level") || argument.starts_with("--no-opt-") ||
+               argument.starts_with("--cuda-") || argument.starts_with("--qm-") || argument.starts_with("--resub-") ||
+               argument.starts_with("--sweep-") || argument.starts_with("--rewrite-") || argument.starts_with("--max-total-"))
+            {
+                ::fast_io::io::perr(::fast_io::err(), "error: legacy PE optimizer option ",
+                                    ::fast_io::mnp::os_c_str(argv[index]), " requires --frontend native\n");
+                return 11;
+            }
+        }
+    }
+    bool compact_io = use_yosys;
+    if(auto toggle = parse_toggle(argc, argv, "--compact-io", "--no-compact-io")) { compact_io = *toggle; }
 
     // Omax / budget knobs (also affect O3 since they are per-pass/global budgets).
     std::size_t omax_timeout_ms = 0;
@@ -921,76 +1012,206 @@ int main(int argc, char** argv)
     using namespace phy_engine::verilog::digital;
     using namespace phy_engine::phy_lab_wrapper;
 
-    auto const src_s = read_file_text(in_path);
-    auto const src = u8sv{reinterpret_cast<char8_t const*>(src_s.data()), src_s.size()};
-
-    compile_options copt{};
-    include_ctx ictx{.base_dir = in_path.parent_path()};
-    copt.preprocess.user = __builtin_addressof(ictx);
-    copt.preprocess.include_resolver = include_resolver_fs;
-
-    auto const in_path_s = in_path.string();
-    ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] compile ", ::fast_io::mnp::os_c_str(in_path_s.c_str()), "\n");
-    auto cr = [&]()
-    {
-        if(!step_time) { return ::phy_engine::verilog::digital::compile(src, copt); }
-        ::fast_io::timer t{u8"[verilog2plsav] time.compile"};
-        return ::phy_engine::verilog::digital::compile(src, copt);
-    }();
-    if(!cr.errors.empty())
-    {
-        diagnostic_options dop{};
-        dop.filename = u8sv{reinterpret_cast<char8_t const*>(in_path_s.data()), in_path_s.size()};
-
-        auto const diag = format_compile_errors(cr, src, dop);
-        if(!diag.empty()) { ::fast_io::io::perr(::fast_io::u8err(), u8sv{diag.data(), diag.size()}); }
-        if(cr.modules.empty())
-        {
-            ::fast_io::io::perr(::fast_io::err(),
-                                "note: no Verilog `module` was successfully parsed; check that the input is a Verilog source file\n");
-        }
-        return 1;
-    }
-    if(cr.modules.empty())
-    {
-        ::fast_io::io::perr(::fast_io::err(),
-                            "error: no Verilog `module` found in input: ",
-                            ::fast_io::mnp::os_c_str(in_path_s.c_str()),
-                            "\n");
-        return 1;
-    }
-
-    auto design = ::phy_engine::verilog::digital::build_design(::std::move(cr));
-    auto const* top_mod = find_top_module(design, top_override);
-    if(top_mod == nullptr) { return 3; }
-
-    ::fast_io::io::perr(::fast_io::u8err(),
-                        u8"[verilog2plsav] top=",
-                        u8sv{top_mod->name.data(), top_mod->name.size()},
-                        u8" (ports=",
-                        top_mod->ports.size(),
-                        u8")\n");
-
-    auto top_inst = ::phy_engine::verilog::digital::elaborate(design, *top_mod);
-    if(top_inst.mod == nullptr) { return 4; }
-
-    // Build a PE netlist with explicit IO models per port bit.
+    // The common export stage consumes a PE netlist and port metadata only.
     ::phy_engine::circult c{};
     c.set_analyze_type(::phy_engine::analyze_type::TR);
     c.get_analyze_setting().tr.t_step = 1e-9;
     c.get_analyze_setting().tr.t_stop = 1e-9;
     auto& nl = c.get_netlist();
-
+    compiled_design design{};
+    compiled_module imported_ports{};
+    instance_state top_inst{};
     std::vector<::phy_engine::model::node_t*> ports{};
-    ports.reserve(top_inst.mod->ports.size());
-    for(std::size_t i{}; i < top_inst.mod->ports.size(); ++i)
+    std::vector<std::size_t> port_bit_ordinals{};
+#if defined(PHY_ENGINE_ENABLE_EMBEDDED_YOSYS)
+    if(use_yosys)
     {
-        auto& n = ::phy_engine::netlist::create_node(nl);
-        ports.push_back(__builtin_addressof(n));
+        ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] embedded Yosys + ABC synthesis\n");
+        auto synthesized = [&]() {
+            std::optional<::fast_io::timer> timer{};
+            if(step_time) { timer.emplace(u8"[verilog2plsav] time.yosys"); }
+            return synthesize_with_embedded_yosys(in_path, top_override, *opt_level);
+        }();
+        ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] Yosys cells=", synthesized.cells,
+                            " top=", ::fast_io::mnp::os_c_str(synthesized.top.c_str()), "\n");
+        if(show_report)
+        {
+            ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] requested O", unsigned(*opt_level),
+                                " selected O", unsigned(synthesized.selected_level),
+                                " candidate=", ::fast_io::mnp::os_c_str(synthesized.selected_candidate.c_str()),
+                                " physical mapping models=", synthesized.physical_models,
+                                " estimated wires=", synthesized.estimated_wires,
+                                " max net degree=", synthesized.max_net_degree, "\n");
+        }
+        auto imported = import_yosys_netlist(nl, synthesized.netlist_json, synthesized.top);
+        if(show_report)
+        {
+            ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] imported PE models=", imported.models, " (before external IO)\n");
+            for(auto const& [type, count] : synthesized.cell_types)
+            {
+                ::fast_io::io::perr(::fast_io::err(), "  ", ::fast_io::mnp::os_c_str(type.c_str()), "=", count, "\n");
+            }
+        }
+        imported_ports.name = ::fast_io::u8string{u8sv{reinterpret_cast<char8_t const*>(imported.top.data()), imported.top.size()}};
+        std::unordered_map<std::string, std::size_t> next_ordinal{};
+        for(auto const& port : imported.ports)
+        {
+            auto const direction = port.direction == yosys_port_direction::input ? port_dir::input :
+                                   port.direction == yosys_port_direction::output ? port_dir::output : port_dir::inout;
+            imported_ports.ports.push_back({
+                .name = ::fast_io::u8string{u8sv{reinterpret_cast<char8_t const*>(port.name.data()), port.name.size()}},
+                .dir = direction, .signal = ports.size()});
+            ports.push_back(port.node);
+            port_bit_ordinals.push_back(next_ordinal[port.base]++);
+        }
+        for(auto const& warning : imported.warnings)
+        {
+            ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] warning: ", ::fast_io::mnp::os_c_str(warning.c_str()), "\n");
+        }
+        if(has_flag(argc, argv, "--strict-export") && !imported.warnings.empty())
+        {
+            ::fast_io::io::perr(::fast_io::err(), "error: strict export refuses changed imported timing or logic semantics\n");
+            return 1;
+        }
+        top_inst.mod = __builtin_addressof(imported_ports);
+    }
+    else
+#endif
+    {
+        auto src_s = read_file_text(in_path);
+        auto const src = u8sv{reinterpret_cast<char8_t const*>(src_s.data()), src_s.size()};
+
+        compile_options copt{};
+        include_ctx ictx{.base_dir = in_path.parent_path()};
+        copt.preprocess.user = __builtin_addressof(ictx);
+        copt.preprocess.include_resolver = include_resolver_fs;
+
+        auto const in_path_s = in_path.string();
+        ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] compile ", ::fast_io::mnp::os_c_str(in_path_s.c_str()), "\n");
+        auto cr = [&]()
+        {
+            if(!step_time) { return ::phy_engine::verilog::digital::compile(src, copt); }
+            ::fast_io::timer t{u8"[verilog2plsav] time.compile"};
+            return ::phy_engine::verilog::digital::compile(src, copt);
+        }();
+        if(!cr.errors.empty())
+        {
+            diagnostic_options dop{};
+            dop.filename = u8sv{reinterpret_cast<char8_t const*>(in_path_s.data()), in_path_s.size()};
+
+            auto const diag = format_compile_errors(cr, src, dop);
+            if(!diag.empty()) { ::fast_io::io::perr(::fast_io::u8err(), u8sv{diag.data(), diag.size()}); }
+            if(cr.modules.empty())
+            {
+                ::fast_io::io::perr(::fast_io::err(),
+                                    "note: no Verilog `module` was successfully parsed; check that the input is a Verilog source file\n");
+            }
+            return 1;
+        }
+        if(cr.modules.empty())
+        {
+            ::fast_io::io::perr(::fast_io::err(),
+                                "error: no Verilog `module` found in input: ",
+                                ::fast_io::mnp::os_c_str(in_path_s.c_str()),
+                                "\n");
+            return 1;
+        }
+
+        design = ::phy_engine::verilog::digital::build_design(::std::move(cr));
+        auto const* top_mod = find_top_module(design, top_override);
+        if(top_mod == nullptr) { return 3; }
+
+        ::fast_io::io::perr(::fast_io::u8err(),
+                            u8"[verilog2plsav] top=",
+                            u8sv{top_mod->name.data(), top_mod->name.size()},
+                            u8" (ports=",
+                            top_mod->ports.size(),
+                            u8")\n");
+
+        top_inst = ::phy_engine::verilog::digital::elaborate(design, *top_mod);
+        if(top_inst.mod == nullptr) { return 4; }
+
+        ports.reserve(top_inst.mod->ports.size());
+        for(std::size_t i{}; i < top_inst.mod->ports.size(); ++i)
+        {
+            auto& n = ::phy_engine::netlist::create_node(nl);
+            ports.push_back(__builtin_addressof(n));
+            auto const& port = top_inst.mod->ports.index_unchecked(i);
+            std::string const name(reinterpret_cast<char const*>(port.name.data()), port.name.size());
+            auto const base = base_name(name);
+            std::size_t ordinal{};
+            if(auto bit = parse_bit_index(name, base))
+            {
+                ordinal = *bit;
+                auto const key = ::fast_io::u8string{u8sv{reinterpret_cast<char8_t const*>(base.data()), base.size()}};
+                auto const declaration = top_inst.mod->port_decls.find(key);
+                if(declaration != top_inst.mod->port_decls.end() && declaration->second.has_range)
+                {
+                    auto const& range = declaration->second;
+                    ordinal = range.msb >= range.lsb ? *bit - static_cast<std::size_t>(range.lsb) :
+                              static_cast<std::size_t>(range.lsb) - *bit;
+                }
+            }
+            port_bit_ordinals.push_back(ordinal);
+        }
+
+    }
+
+    std::vector<bool> packed_ports(ports.size(), false);
+    if(compact_io)
+    {
+        std::map<std::string, std::map<std::size_t, std::size_t>> buses{};
+        for(std::size_t pi{}; pi < top_inst.mod->ports.size(); ++pi)
+        {
+            auto const& port = top_inst.mod->ports.index_unchecked(pi);
+            if(port.dir != port_dir::input && port.dir != port_dir::output) { continue; }
+            std::string const name(reinterpret_cast<char const*>(port.name.data()), port.name.size());
+            auto const base = base_name(name);
+            if(parse_bit_index(name, base)) { buses[base].emplace(port_bit_ordinals[pi], pi); }
+        }
+        for(auto const& [base, bits] : buses)
+        {
+            if(bits.size() < 8) { continue; }
+            auto const last = bits.rbegin()->first;
+            for(auto first = bits.begin()->first; first <= last && last - first >= 7; first += 8)
+            {
+                std::size_t indices[8]{};
+                bool complete = true;
+                for(std::size_t bit{}; bit < 8; ++bit)
+                {
+                    auto const entry = bits.find(first + bit);
+                    if(entry == bits.end()) { complete = false; break; }
+                    indices[bit] = entry->second;
+                }
+                if(!complete) { continue; }
+                auto const direction = top_inst.mod->ports.index_unchecked(indices[0]).dir;
+                ::phy_engine::model::model_base* module{};
+                if(direction == port_dir::input)
+                {
+                    module = ::phy_engine::netlist::add_model(nl, ::phy_engine::model::EIGHT_BIT_INPUT{}).mod;
+                }
+                else { module = ::phy_engine::netlist::add_model(nl, ::phy_engine::model::EIGHT_BIT_DISPLAY{}).mod; }
+                if(module == nullptr || module->ptr == nullptr) { return 5; }
+                auto const& least_port = top_inst.mod->ports.index_unchecked(indices[0]);
+                auto const& most_port = top_inst.mod->ports.index_unchecked(indices[7]);
+                std::string const least_name(reinterpret_cast<char const*>(least_port.name.data()), least_port.name.size());
+                std::string const most_name(reinterpret_cast<char const*>(most_port.name.data()), most_port.name.size());
+                auto const low = *parse_bit_index(least_name, base);
+                auto const high = *parse_bit_index(most_name, base);
+                auto const label = base + "[" + std::to_string(high) + ":" + std::to_string(low) + "]";
+                module->name = ::fast_io::u8string{u8sv{reinterpret_cast<char8_t const*>(label.data()), label.size()}};
+                for(std::size_t bit{}; bit < 8; ++bit)
+                {
+                    if(!::phy_engine::netlist::add_to_node(nl, *module, 7 - bit, *ports[indices[bit]])) { return 6; }
+                    packed_ports[indices[bit]] = true;
+                }
+            }
+        }
     }
 
     for(std::size_t pi{}; pi < top_inst.mod->ports.size(); ++pi)
     {
+        if(packed_ports[pi]) { continue; }
         auto const& p = top_inst.mod->ports.index_unchecked(pi);
 
         if(p.dir == port_dir::input)
@@ -1017,132 +1238,136 @@ int main(int argc, char** argv)
         }
     }
 
-    // Synthesize to PE primitive netlist with optimizations.
-    ::phy_engine::verilog::digital::pe_synth_error err{};
-    ::phy_engine::verilog::digital::pe_synth_options opt{};
-    ::phy_engine::verilog::digital::pe_synth_report rep{};
-    opt.allow_inout = false;
-    opt.allow_multi_driver = false;
-    opt.assume_binary_inputs = assume_binary_inputs;
-    opt.opt_level = *opt_level;
-    opt.optimize_wires = opt_wires;
-    opt.optimize_mul2 = opt_mul2;
-    opt.optimize_adders = opt_adders;
-    opt.cuda_enable = cuda_opt;
-    opt.cuda_device_mask = cuda_device_mask;
-    opt.cuda_min_batch = cuda_min_batch;
-    opt.cuda_trace_enable = cuda_trace;
-    opt.cuda_qm_no_host_cov = cuda_qm_no_host_cov;
-
-    if(ocuda && cuda_expand_windows)
+    if(!use_yosys)
     {
-        // Optional: improve optimization quality under -Ocuda by expanding bounded windows (can be slower).
-        // Users can still override via --resub-max-vars / --sweep-max-vars.
-        if(!arg_after(argc, argv, "--resub-max-vars")) { resub_max_vars = std::max<std::size_t>(resub_max_vars, 10u); }
-        if(!arg_after(argc, argv, "--sweep-max-vars")) { sweep_max_vars = std::max<std::size_t>(sweep_max_vars, 10u); }
-        opt.decomp_var_order_tries = std::max<std::size_t>(opt.decomp_var_order_tries, 16u);
-    }
+        // Synthesize to PE primitive netlist with optimizations.
+        ::phy_engine::verilog::digital::pe_synth_error err{};
+        ::phy_engine::verilog::digital::pe_synth_options opt{};
+        ::phy_engine::verilog::digital::pe_synth_report rep{};
+        opt.allow_inout = false;
+        opt.allow_multi_driver = false;
+        opt.assume_binary_inputs = assume_binary_inputs;
+        opt.opt_level = *opt_level;
+        opt.optimize_wires = opt_wires;
+        opt.optimize_mul2 = opt_mul2;
+        opt.optimize_adders = opt_adders;
+        opt.cuda_enable = cuda_opt;
+        opt.cuda_device_mask = cuda_device_mask;
+        opt.cuda_min_batch = cuda_min_batch;
+        opt.cuda_trace_enable = cuda_trace;
+        opt.cuda_qm_no_host_cov = cuda_qm_no_host_cov;
 
-    opt.omax_timeout_ms = omax_timeout_ms;
-    opt.omax_max_iter = omax_max_iter;
-    opt.omax_randomize = omax_randomize;
-    opt.omax_rand_seed = omax_rand_seed;
-    opt.omax_allow_regress = omax_allow_regress;
-    opt.omax_verify = omax_verify;
-    opt.omax_verify_exact_max_inputs = omax_verify_exact_max_inputs;
-    opt.omax_verify_random_vectors = omax_verify_random_vectors;
-    opt.omax_verify_seed = omax_verify_seed;
-    opt.omax_cost = omax_cost;
-    opt.omax_gate_weights.not_w = w_not;
-    opt.omax_gate_weights.and_w = w_and;
-    opt.omax_gate_weights.or_w = w_or;
-    opt.omax_gate_weights.xor_w = w_xor;
-    opt.omax_gate_weights.xnor_w = w_xnor;
-    opt.omax_gate_weights.nand_w = w_nand;
-    opt.omax_gate_weights.nor_w = w_nor;
-    opt.omax_gate_weights.imp_w = w_imp;
-    opt.omax_gate_weights.nimp_w = w_nimp;
-    opt.omax_gate_weights.yes_w = w_yes;
-    opt.omax_gate_weights.case_eq_w = w_case_eq;
-    opt.omax_gate_weights.is_unknown_w = w_is_unknown;
-
-    opt.qm_max_vars = qm_max_vars;
-    opt.qm_max_gates = qm_max_gates;
-    opt.qm_max_primes = qm_max_primes;
-    opt.qm_max_minterms = qm_max_minterms;
-    opt.resub_max_vars = resub_max_vars;
-    opt.resub_max_gates = resub_max_gates;
-    opt.sweep_max_vars = sweep_max_vars;
-    opt.sweep_max_gates = sweep_max_gates;
-    opt.rewrite_max_candidates = rewrite_max_candidates;
-    opt.max_total_nodes = max_total_nodes;
-    opt.max_total_models = max_total_models;
-    opt.max_total_logic_gates = max_total_logic_gates;
-
-    opt.report_enable = show_report;
-    opt.report = show_report ? __builtin_addressof(rep) : nullptr;
-
-    ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] synthesize_to_pe_netlist\n");
-    bool synth_ok = false;
-    if(step_time)
-    {
-        ::fast_io::timer t{u8"[verilog2plsav] time.synthesize_to_pe_netlist"};
-        synth_ok = ::phy_engine::verilog::digital::synthesize_to_pe_netlist(nl, top_inst, ports, &err, opt);
-    }
-    else
-    {
-        synth_ok = ::phy_engine::verilog::digital::synthesize_to_pe_netlist(nl, top_inst, ports, &err, opt);
-    }
-    if(!synth_ok)
-    {
-        ::fast_io::io::perr(::fast_io::u8err(),
-                            u8"error: synthesize_to_pe_netlist failed: ",
-                            u8sv{err.message.data(), err.message.size()},
-                            u8"\n");
-        return 10;
-    }
-
-    if(show_report)
-    {
-        ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] pe_synth report:\n");
-        if(!rep.omax_summary.empty())
+        if(ocuda && cuda_expand_windows)
         {
-            ::fast_io::io::perr(::fast_io::u8err(), u8"  ", u8sv{rep.omax_summary.data(), rep.omax_summary.size()}, u8"\n");
+            // Optional: improve optimization quality under -Ocuda by expanding bounded windows (can be slower).
+            // Users can still override via --resub-max-vars / --sweep-max-vars.
+            if(!arg_after(argc, argv, "--resub-max-vars")) { resub_max_vars = std::max<std::size_t>(resub_max_vars, 10u); }
+            if(!arg_after(argc, argv, "--sweep-max-vars")) { sweep_max_vars = std::max<std::size_t>(sweep_max_vars, 10u); }
+            opt.decomp_var_order_tries = std::max<std::size_t>(opt.decomp_var_order_tries, 16u);
         }
-        if(!rep.iter_gate_count.empty())
+
+        opt.omax_timeout_ms = omax_timeout_ms;
+        opt.omax_max_iter = omax_max_iter;
+        opt.omax_randomize = omax_randomize;
+        opt.omax_rand_seed = omax_rand_seed;
+        opt.omax_allow_regress = omax_allow_regress;
+        opt.omax_verify = omax_verify;
+        opt.omax_verify_exact_max_inputs = omax_verify_exact_max_inputs;
+        opt.omax_verify_random_vectors = omax_verify_random_vectors;
+        opt.omax_verify_seed = omax_verify_seed;
+        opt.omax_cost = omax_cost;
+        opt.omax_gate_weights.not_w = w_not;
+        opt.omax_gate_weights.and_w = w_and;
+        opt.omax_gate_weights.or_w = w_or;
+        opt.omax_gate_weights.xor_w = w_xor;
+        opt.omax_gate_weights.xnor_w = w_xnor;
+        opt.omax_gate_weights.nand_w = w_nand;
+        opt.omax_gate_weights.nor_w = w_nor;
+        opt.omax_gate_weights.imp_w = w_imp;
+        opt.omax_gate_weights.nimp_w = w_nimp;
+        opt.omax_gate_weights.yes_w = w_yes;
+        opt.omax_gate_weights.case_eq_w = w_case_eq;
+        opt.omax_gate_weights.is_unknown_w = w_is_unknown;
+
+        opt.qm_max_vars = qm_max_vars;
+        opt.qm_max_gates = qm_max_gates;
+        opt.qm_max_primes = qm_max_primes;
+        opt.qm_max_minterms = qm_max_minterms;
+        opt.resub_max_vars = resub_max_vars;
+        opt.resub_max_gates = resub_max_gates;
+        opt.sweep_max_vars = sweep_max_vars;
+        opt.sweep_max_gates = sweep_max_gates;
+        opt.rewrite_max_candidates = rewrite_max_candidates;
+        opt.max_total_nodes = max_total_nodes;
+        opt.max_total_models = max_total_models;
+        opt.max_total_logic_gates = max_total_logic_gates;
+
+        opt.report_enable = show_report;
+        opt.report = show_report ? __builtin_addressof(rep) : nullptr;
+
+        ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] synthesize_to_pe_netlist\n");
+        bool synth_ok = false;
+        if(step_time)
         {
-            ::fast_io::io::perr(::fast_io::err(), "  iter_gates:");
-            for(auto v: rep.iter_gate_count) { ::fast_io::io::perr(::fast_io::err(), " ", v); }
-            ::fast_io::io::perr(::fast_io::err(), "\n");
+            ::fast_io::timer t{u8"[verilog2plsav] time.synthesize_to_pe_netlist"};
+            synth_ok = ::phy_engine::verilog::digital::synthesize_to_pe_netlist(nl, top_inst, ports, &err, opt);
         }
-        for(auto const& ps: rep.passes)
+        else
+        {
+            synth_ok = ::phy_engine::verilog::digital::synthesize_to_pe_netlist(nl, top_inst, ports, &err, opt);
+        }
+        if(!synth_ok)
         {
             ::fast_io::io::perr(::fast_io::u8err(),
-                                u8"  pass ",
-                                ps.pass,
-                                u8": ",
-                                ps.before,
-                                u8" -> ",
-                                ps.after);
-            if(step_time)
+                                u8"error: synthesize_to_pe_netlist failed: ",
+                                u8sv{err.message.data(), err.message.size()},
+                                u8"\n");
+            return 10;
+        }
+
+        if(show_report)
+        {
+            ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] pe_synth report:\n");
+            if(!rep.omax_summary.empty())
             {
-                ::fast_io::io::perr(::fast_io::u8err(), u8" (us=", ps.elapsed_us, u8")");
+                ::fast_io::io::perr(::fast_io::u8err(), u8"  ", u8sv{rep.omax_summary.data(), rep.omax_summary.size()}, u8"\n");
             }
-            ::fast_io::io::perr(::fast_io::u8err(), u8"\n");
+            if(!rep.iter_gate_count.empty())
+            {
+                ::fast_io::io::perr(::fast_io::err(), "  iter_gates:");
+                for(auto v: rep.iter_gate_count) { ::fast_io::io::perr(::fast_io::err(), " ", v); }
+                ::fast_io::io::perr(::fast_io::err(), "\n");
+            }
+            for(auto const& ps: rep.passes)
+            {
+                ::fast_io::io::perr(::fast_io::u8err(),
+                                    u8"  pass ",
+                                    ps.pass,
+                                    u8": ",
+                                    ps.before,
+                                    u8" -> ",
+                                    ps.after);
+                if(step_time)
+                {
+                    ::fast_io::io::perr(::fast_io::u8err(), u8" (us=", ps.elapsed_us, u8")");
+                }
+                ::fast_io::io::perr(::fast_io::u8err(), u8"\n");
+            }
+            if(!rep.omax_best_cost.empty())
+            {
+                ::fast_io::io::perr(::fast_io::err(), "  omax_best_cost:");
+                for(auto v: rep.omax_best_cost) { ::fast_io::io::perr(::fast_io::err(), " ", v); }
+                ::fast_io::io::perr(::fast_io::err(), "\n");
+            }
+            if(!rep.omax_best_gate_count.empty())
+            {
+                ::fast_io::io::perr(::fast_io::err(), "  omax_best_gates:");
+                for(auto v: rep.omax_best_gate_count) { ::fast_io::io::perr(::fast_io::err(), " ", v); }
+                ::fast_io::io::perr(::fast_io::err(), "\n");
+            }
+            if(cuda_trace) { print_cuda_trace(rep); }
         }
-        if(!rep.omax_best_cost.empty())
-        {
-            ::fast_io::io::perr(::fast_io::err(), "  omax_best_cost:");
-            for(auto v: rep.omax_best_cost) { ::fast_io::io::perr(::fast_io::err(), " ", v); }
-            ::fast_io::io::perr(::fast_io::err(), "\n");
-        }
-        if(!rep.omax_best_gate_count.empty())
-        {
-            ::fast_io::io::perr(::fast_io::err(), "  omax_best_gates:");
-            for(auto v: rep.omax_best_gate_count) { ::fast_io::io::perr(::fast_io::err(), " ", v); }
-            ::fast_io::io::perr(::fast_io::err(), "\n");
-        }
-        if(cuda_trace) { print_cuda_trace(rep); }
+
     }
 
     auto const inputs = collect_groups(*top_inst.mod, port_dir::input);
@@ -1153,6 +1378,7 @@ int main(int argc, char** argv)
     popt.fixed_pos = {0.0, 0.0, 0.0};  // core stays here
     popt.generate_wires = generate_wires;
     popt.keep_pl_macros = true;
+    popt.use_ff_complementary_outputs = use_yosys;
 
     // The export coordinate system uses a symmetric "extent" for convenience.
     // When wires are enabled, the top/bottom thirds are reserved for IO and the middle third is used for layout.
@@ -1167,7 +1393,7 @@ int main(int argc, char** argv)
     popt.element_placer = [&](::phy_engine::phy_lab_wrapper::pe_to_pl::options::placement_context const& ctx)
         -> std::optional<phy_engine::phy_lab_wrapper::position> {
         // Inputs: top rectangle (y in [1/16, 1]).
-        if(ctx.pl_model_id == pl_model_id::logic_input)
+        if(ctx.pl_model_id == pl_model_id::logic_input || ctx.pl_model_id == pl_model_id::eight_bit_input)
         {
             std::string_view const pn = ctx.pe_instance_name;
             auto base = base_name(pn);
@@ -1180,8 +1406,7 @@ int main(int argc, char** argv)
 
             auto it_w = inputs.width_by_base.find(base);
             auto const width = (it_w == inputs.width_by_base.end()) ? 1 : it_w->second;
-            std::size_t bit{};
-            if(auto idx = parse_bit_index(pn, base)) { bit = *idx; }
+            auto const bit = io_label_bit(pn, base);
 
             // LSB on the right: bit0 at +x, MSB at -x.
             auto const x = x_for_bit_lsb_right(bit, width, -extent, extent);
@@ -1189,7 +1414,7 @@ int main(int argc, char** argv)
         }
 
         // Outputs: bottom rectangle (y in [-1, -1/16]).
-        if(ctx.pl_model_id == pl_model_id::logic_output)
+        if(ctx.pl_model_id == pl_model_id::logic_output || ctx.pl_model_id == pl_model_id::eight_bit_display)
         {
             std::string_view const pn = ctx.pe_instance_name;
             auto base = base_name(pn);
@@ -1202,8 +1427,7 @@ int main(int argc, char** argv)
 
             auto it_w = outputs.width_by_base.find(base);
             auto const width = (it_w == outputs.width_by_base.end()) ? 1 : it_w->second;
-            std::size_t bit{};
-            if(auto idx = parse_bit_index(pn, base)) { bit = *idx; }
+            auto const bit = io_label_bit(pn, base);
 
             auto const x = x_for_bit_lsb_right(bit, width, -extent, extent);
             return position{x, y, 0.0};
@@ -1219,6 +1443,7 @@ int main(int argc, char** argv)
         ::fast_io::timer t{u8"[verilog2plsav] time.pe_to_pl.convert"};
         return ::phy_engine::phy_lab_wrapper::pe_to_pl::convert(nl, popt);
     }();
+    ::fast_io::io::perr(::fast_io::err(), "[verilog2plsav] PhysicsLab elements=", r.ex.elements().size(), "\n");
 
     for (auto const& warning : r.warnings)
     {
@@ -1361,6 +1586,15 @@ int main(int argc, char** argv)
             }
             if(layout_refine)
             {
+                // Dense connected clusters can exhaust the local candidate
+                // budget even with plenty of free grid cells. Expand the
+                // search along with the grid instead of leaving skipped
+                // elements stacked at the converter's default position.
+                if(st.skipped != 0)
+                {
+                    aopt.max_candidates_per_element = std::min<std::size_t>(2'000'000,
+                        aopt.max_candidates_per_element * 2);
+                }
                 aopt.step_x = std::max(aopt.step_x * 0.92, layout_min_step);
                 aopt.step_y = std::max(aopt.step_y * 0.92, layout_min_step);
             }

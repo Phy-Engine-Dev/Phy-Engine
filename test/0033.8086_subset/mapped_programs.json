@@ -1,0 +1,391 @@
+{
+  "source": "x8086_mapped_programs.v",
+  "reset": "synchronous active-low",
+  "cases": [
+    {
+      "name": "8086_case_0",
+      "top": "x8086_case0_top",
+      "bytes": [
+        184,
+        52,
+        18,
+        185,
+        16,
+        0,
+        186,
+        255,
+        255,
+        187,
+        205,
+        171,
+        188,
+        2,
+        0,
+        189,
+        3,
+        0,
+        190,
+        4,
+        0,
+        191,
+        5,
+        0,
+        137,
+        199,
+        139,
+        235,
+        1,
+        200,
+        3,
+        204,
+        41,
+        200,
+        43,
+        204,
+        33,
+        194,
+        11,
+        212,
+        49,
+        194,
+        57,
+        225,
+        59,
+        228,
+        117,
+        1,
+        244,
+        255
+      ],
+      "expected": {
+        "halted": 1,
+        "faulted": 0,
+        "fault_code": 0,
+        "ax": 4658,
+        "cx": 16,
+        "dx": 0,
+        "bx": 43981,
+        "sp": 2,
+        "bp": 43981,
+        "si": 4,
+        "di": 4660,
+        "cf": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_1",
+      "top": "x8086_case1_top",
+      "bytes": [
+        184,
+        255,
+        255,
+        5,
+        1,
+        0,
+        64,
+        72,
+        187,
+        255,
+        255,
+        67,
+        75,
+        244
+      ],
+      "expected": {
+        "halted": 1,
+        "faulted": 0,
+        "fault_code": 0,
+        "ax": 0,
+        "bx": 65535,
+        "cf": 1,
+        "zf": 0,
+        "sf": 1,
+        "of": 0
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_2",
+      "top": "x8086_case2_top",
+      "bytes": [
+        184,
+        255,
+        127,
+        5,
+        1,
+        0,
+        244
+      ],
+      "expected": {
+        "halted": 1,
+        "faulted": 0,
+        "fault_code": 0,
+        "ax": 32768,
+        "cf": 0,
+        "zf": 0,
+        "sf": 1,
+        "of": 1
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_3",
+      "top": "x8086_case3_top",
+      "bytes": [
+        184,
+        0,
+        128,
+        45,
+        1,
+        0,
+        244
+      ],
+      "expected": {
+        "halted": 1,
+        "faulted": 0,
+        "fault_code": 0,
+        "ax": 32767,
+        "cf": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 1
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_4",
+      "top": "x8086_case4_top",
+      "bytes": [
+        184,
+        0,
+        0,
+        45,
+        1,
+        0,
+        244
+      ],
+      "expected": {
+        "halted": 1,
+        "faulted": 0,
+        "fault_code": 0,
+        "ax": 65535,
+        "cf": 1,
+        "zf": 0,
+        "sf": 1,
+        "of": 0
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_5",
+      "top": "x8086_case5_top",
+      "bytes": [
+        184,
+        170,
+        85,
+        37,
+        15,
+        15,
+        13,
+        0,
+        160,
+        53,
+        255,
+        255,
+        61,
+        245,
+        90,
+        244
+      ],
+      "expected": {
+        "halted": 1,
+        "faulted": 0,
+        "fault_code": 0,
+        "ax": 23285,
+        "cf": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_6",
+      "top": "x8086_case6_top",
+      "bytes": [
+        184,
+        1,
+        0,
+        129,
+        192,
+        52,
+        18,
+        129,
+        200,
+        0,
+        240,
+        129,
+        224,
+        255,
+        15,
+        129,
+        232,
+        53,
+        0,
+        129,
+        240,
+        0,
+        2,
+        129,
+        248,
+        0,
+        0,
+        131,
+        192,
+        255,
+        131,
+        232,
+        255,
+        131,
+        200,
+        255,
+        131,
+        224,
+        15,
+        131,
+        240,
+        7,
+        131,
+        248,
+        15,
+        244
+      ],
+      "expected": {
+        "halted": 1,
+        "faulted": 0,
+        "fault_code": 0,
+        "ax": 8,
+        "cf": 1,
+        "zf": 0,
+        "sf": 1,
+        "of": 0
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_7",
+      "top": "x8086_case7_top",
+      "bytes": [
+        184,
+        3,
+        0,
+        72,
+        117,
+        253,
+        116,
+        1,
+        255,
+        235,
+        1,
+        255,
+        233,
+        1,
+        0,
+        255,
+        187,
+        52,
+        18,
+        244
+      ],
+      "expected": {
+        "halted": 1,
+        "faulted": 0,
+        "fault_code": 0,
+        "ax": 0,
+        "bx": 4660,
+        "cf": 0,
+        "zf": 1,
+        "sf": 0,
+        "of": 0
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_8",
+      "top": "x8086_case8_top",
+      "bytes": [
+        184,
+        1,
+        0,
+        61,
+        0,
+        0,
+        116,
+        2,
+        235,
+        1,
+        255,
+        244
+      ],
+      "expected": {
+        "halted": 1,
+        "faulted": 0,
+        "fault_code": 0,
+        "ax": 1,
+        "cf": 0,
+        "zf": 0,
+        "sf": 0,
+        "of": 0
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_9",
+      "top": "x8086_case9_top",
+      "bytes": [
+        255
+      ],
+      "expected": {
+        "halted": 0,
+        "faulted": 1,
+        "fault_code": 1
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_10",
+      "top": "x8086_case10_top",
+      "bytes": [
+        137,
+        0
+      ],
+      "expected": {
+        "halted": 0,
+        "faulted": 1,
+        "fault_code": 2
+      },
+      "clock_budget": 1024
+    },
+    {
+      "name": "8086_case_11",
+      "top": "x8086_case11_top",
+      "bytes": [
+        129,
+        208,
+        1,
+        0
+      ],
+      "expected": {
+        "halted": 0,
+        "faulted": 1,
+        "fault_code": 3,
+        "ax": 0
+      },
+      "clock_budget": 1024
+    }
+  ]
+}

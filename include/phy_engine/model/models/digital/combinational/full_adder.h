@@ -36,7 +36,8 @@ namespace phy_engine::model
         auto const node_s{clip.pins[3].nodes};
         auto const node_co{clip.pins[4].nodes};
 
-        if(node_a && node_b && node_ci && node_s && node_co) [[likely]]
+        // A physical full adder remains functional when either output is unused.
+        if(node_a && node_b && node_ci && (node_s || node_co)) [[likely]]
         {
             auto read_dn = [&](::phy_engine::model::node_t* n) constexpr noexcept
             {
@@ -64,7 +65,7 @@ namespace phy_engine::model
             auto const S{any_unknown ? ::phy_engine::model::digital_node_statement_t::indeterminate_state : (A ^ B ^ CI)};
             auto const CO{any_unknown ? ::phy_engine::model::digital_node_statement_t::indeterminate_state : ((A & B) | (A & CI) | (B & CI))};
 
-            if(node_s->num_of_analog_node == 0)
+            if(node_s && node_s->num_of_analog_node == 0)
             {
                 if(clip.last_s != S)
                 {
@@ -73,7 +74,7 @@ namespace phy_engine::model
                     table.tables.insert(node_s);
                 }
             }
-            if(node_co->num_of_analog_node == 0)
+            if(node_co && node_co->num_of_analog_node == 0)
             {
                 if(clip.last_c != CO)
                 {
@@ -83,7 +84,7 @@ namespace phy_engine::model
                 }
             }
 
-            if(node_s->num_of_analog_node != 0)
+            if(node_s && node_s->num_of_analog_node != 0)
             {
                 switch(S)
                 {
@@ -92,7 +93,7 @@ namespace phy_engine::model
                     default: return {clip.Ll, node_s};
                 }
             }
-            if(node_co->num_of_analog_node != 0)
+            if(node_co && node_co->num_of_analog_node != 0)
             {
                 switch(CO)
                 {
@@ -114,4 +115,3 @@ namespace phy_engine::model
 
     static_assert(::phy_engine::model::defines::can_generate_pin_view<FULL_ADDER>);
 }  // namespace phy_engine::model
-

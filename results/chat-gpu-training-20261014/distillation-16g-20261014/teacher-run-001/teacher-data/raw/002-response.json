@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-8ad5f6a9ed00a4f8",
+  "object": "chat.completion",
+  "created": 1791949201,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"what state is water in\",\n      \"reply\": \"water is a liquid\"\n    },\n    {\n      \"prompt\": \"is water a solid or liquid\",\n      \"reply\": \"water is a liquid\"\n    },\n    {\n      \"prompt\": \"tell me about the form of water\",\n      \"reply\": \"water is a liquid\"\n    },\n    {\n      \"prompt\": \"what kind of substance is water\",\n      \"reply\": \"water is a liquid\"\n    },\n    {\n      \"prompt\": \"i feel very happy today\",\n      \"reply\": \"that is good\"\n    },\n    {\n      \"prompt\": \"i am so glad to hear that\",\n      \"reply\": \"that is good\"\n    },\n    {\n      \"prompt\": \"i am feeling quite pleased\",\n      \"reply\": \"that is good\"\n    },\n    {\n      \"prompt\": \"i am really happy about this\",\n      \"reply\": \"that is good\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 207,
+    "total_tokens": 455,
+    "completion_tokens": 248,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

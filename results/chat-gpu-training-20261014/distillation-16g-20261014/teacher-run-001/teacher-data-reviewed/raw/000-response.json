@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-83454425d7e4dcfc",
+  "object": "chat.completion",
+  "created": 1791949182,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"say hi\",\n      \"reply\": \"hello\"\n    },\n    {\n      \"prompt\": \"how do you greet someone\",\n      \"reply\": \"hello\"\n    },\n    {\n      \"prompt\": \"what is a casual greeting\",\n      \"reply\": \"hello\"\n    },\n    {\n      \"prompt\": \"start a conversation with a word\",\n      \"reply\": \"hello\"\n    },\n    {\n      \"prompt\": \"i need assistance\",\n      \"reply\": \"i will try to help\"\n    },\n    {\n      \"prompt\": \"can you support me\",\n      \"reply\": \"i will try to help\"\n    },\n    {\n      \"prompt\": \"i am stuck and need a hand\",\n      \"reply\": \"i will try to help\"\n    },\n    {\n      \"prompt\": \"i require your support\",\n      \"reply\": \"i will try to help\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 199,
+    "total_tokens": 432,
+    "completion_tokens": 233,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

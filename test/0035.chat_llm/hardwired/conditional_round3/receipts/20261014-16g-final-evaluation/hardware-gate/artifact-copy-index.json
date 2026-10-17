@@ -1,0 +1,118 @@
+[
+  {
+    "seed": 2049,
+    "variant": "partial8-low2-automatic_sav",
+    "kind": "sav",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-whole-sav/chat-byte-O4-automatic.sav",
+    "sha256": "5ea1f2a9fa41434d84757e1b4fcd40d0079c74e8cce3849ff5eba679ffbc7a80"
+  },
+  {
+    "seed": 2049,
+    "variant": "partial8-low2-automatic_sav",
+    "kind": "core",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+    "sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515"
+  },
+  {
+    "seed": 2049,
+    "variant": "partial8-low2-automatic_sav",
+    "kind": "binary",
+    "original_path": "/workspace/build-embedded/share-zero-width-fixed/verilog2plsav",
+    "sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5"
+  },
+  {
+    "seed": 2049,
+    "variant": "partial8-low2-automatic_sav",
+    "kind": "equivalence_report",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/seed2049-automatic-equivalence.json",
+    "sha256": "6df73076633146a4152dec904a79d41176d1aed5fdaeb010aedf94dd8ab4def3",
+    "copied_path": "hardware-gate/equivalence/seed2049-automatic-equivalence.json"
+  },
+  {
+    "seed": 2049,
+    "variant": "partial8-low2-manual_sav",
+    "kind": "sav",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-whole-sav/chat-byte-O4.sav",
+    "sha256": "cdced5431a3bc0c3e7406cd8fd0cfb7f93120663cb309b03038242251b4dd830"
+  },
+  {
+    "seed": 2049,
+    "variant": "partial8-low2-manual_sav",
+    "kind": "core",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+    "sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515"
+  },
+  {
+    "seed": 2049,
+    "variant": "partial8-low2-manual_sav",
+    "kind": "binary",
+    "original_path": "/workspace/build-embedded/share-zero-width-fixed/verilog2plsav",
+    "sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5"
+  },
+  {
+    "seed": 2049,
+    "variant": "partial8-low2-manual_sav",
+    "kind": "equivalence_report",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-restart-20261014-1521/model-equivalence/seed2049-partial8-low2.json",
+    "sha256": "4ee2650d4905e4259e217f8799e0e18277da7fd97b2dea83a2ad04f8179df9da",
+    "copied_path": "hardware-gate/equivalence/seed2049-partial8-low2.json"
+  },
+  {
+    "seed": 2050,
+    "variant": "partial8-low2-automatic_sav",
+    "kind": "sav",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-whole-sav/chat-byte-O4-automatic.sav",
+    "sha256": "5ea1f2a9fa41434d84757e1b4fcd40d0079c74e8cce3849ff5eba679ffbc7a80"
+  },
+  {
+    "seed": 2050,
+    "variant": "partial8-low2-automatic_sav",
+    "kind": "core",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+    "sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515"
+  },
+  {
+    "seed": 2050,
+    "variant": "partial8-low2-automatic_sav",
+    "kind": "binary",
+    "original_path": "/workspace/build-embedded/share-zero-width-fixed/verilog2plsav",
+    "sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5"
+  },
+  {
+    "seed": 2050,
+    "variant": "partial8-low2-automatic_sav",
+    "kind": "equivalence_report",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/seed2050-automatic-equivalence.json",
+    "sha256": "7db344b4ee8e83233b0dcd0fd5973d5aa805ddf9b442908854659cf43af2ccc4",
+    "copied_path": "hardware-gate/equivalence/seed2050-automatic-equivalence.json"
+  },
+  {
+    "seed": 2050,
+    "variant": "partial8-low2-manual_sav",
+    "kind": "sav",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-whole-sav/chat-byte-O4.sav",
+    "sha256": "cdced5431a3bc0c3e7406cd8fd0cfb7f93120663cb309b03038242251b4dd830"
+  },
+  {
+    "seed": 2050,
+    "variant": "partial8-low2-manual_sav",
+    "kind": "core",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-cache-hardware-001/partial8-low2-model/test/0035.chat_llm/chat_lm.v",
+    "sha256": "35f3a5739fe5c1bbc78d259761a0fee6b6a6935cc5e80b36d38a979f18506515"
+  },
+  {
+    "seed": 2050,
+    "variant": "partial8-low2-manual_sav",
+    "kind": "binary",
+    "original_path": "/workspace/build-embedded/share-zero-width-fixed/verilog2plsav",
+    "sha256": "887de0dde42b7a2c28afc13ce23b6b0e24d8d9f72edf561ee97f942fbff6daf5"
+  },
+  {
+    "seed": 2050,
+    "variant": "partial8-low2-manual_sav",
+    "kind": "equivalence_report",
+    "original_path": "/workspace/results/chat-gpu-training-20261014/distillation-16g-20261014/round3-restart-20261014-1521/model-equivalence/seed2050-partial8-low2.json",
+    "sha256": "18dab56cb49346b7f5d4591d0a08592ce479bddbff5ed8d3f99d28d130828502",
+    "copied_path": "hardware-gate/equivalence/seed2050-partial8-low2.json"
+  }
+]

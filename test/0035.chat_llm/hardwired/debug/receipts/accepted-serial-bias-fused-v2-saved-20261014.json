@@ -1,0 +1,738 @@
+{
+  "runner_sha256": "d2d1ac1df4d4aeb7b93fdd4b8d3576cdac8e874d319a7a2a4255934e04a0dfe1",
+  "oracle_sha256": "63e1f6c0a0892a9cb3e4de7b5d198fdff426f4aa04a1560c3f492aad9d6dfced",
+  "cgroup": "0::/system.slice/docker-4dd58ad4560fde2ab9b539e4ef9cab1fac531654e99ad554aff1fce8ae0eae37.scope",
+  "clock_input_only": true,
+  "behavioral_screen": {
+    "passed": true,
+    "compared_phases": 69309,
+    "reference_display_bit_checks": 2304,
+    "reference_snapshots": 9,
+    "terminal_characters": 67,
+    "neural_output_stream": "hellohello friendgoodbyehello"
+  },
+  "display_columns": 8,
+  "display_rows": 4,
+  "history_lines": 8,
+  "saved_hardware": [
+    {
+      "compared_phases": 69309,
+      "complete_sav_elements": 9250,
+      "control_trace_digest": 8364284320110592200,
+      "defined_control_bit_checks": 970312,
+      "display_snapshots": 9,
+      "neural_output_stream": "hellohello friendgoodbyehello",
+      "passed": true,
+      "physical_display_bit_checks": 2304,
+      "snapshots": [
+        {
+          "display_hex": "2020202020202020202020202020202020202020202020202020202020202075",
+          "phase": 624,
+          "stage": "initial",
+          "byte_rows": [
+            [
+              117,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ]
+          ],
+          "ascii_rows": [
+            "u       ",
+            "        ",
+            "        ",
+            "        "
+          ]
+        },
+        {
+          "display_hex": "20202020202020202020202020202075206f6c6c656820612020202069682075",
+          "phase": 13291,
+          "stage": "turn_0_hi",
+          "byte_rows": [
+            [
+              117,
+              32,
+              104,
+              105,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              97,
+              32,
+              104,
+              101,
+              108,
+              108,
+              111,
+              32
+            ],
+            [
+              117,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ]
+          ],
+          "ascii_rows": [
+            "u hi    ",
+            "a hello ",
+            "u       ",
+            "        "
+          ]
+        },
+        {
+          "display_hex": "20202020202020752020646e65697266206f6c6c65682061206f6c6c65682075",
+          "phase": 39694,
+          "stage": "turn_1_hello",
+          "byte_rows": [
+            [
+              117,
+              32,
+              104,
+              101,
+              108,
+              108,
+              111,
+              32
+            ],
+            [
+              97,
+              32,
+              104,
+              101,
+              108,
+              108,
+              111,
+              32
+            ],
+            [
+              102,
+              114,
+              105,
+              101,
+              110,
+              100,
+              32,
+              32
+            ],
+            [
+              117,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ]
+          ],
+          "ascii_rows": [
+            "u hello ",
+            "a hello ",
+            "friend  ",
+            "u       "
+          ]
+        },
+        {
+          "display_hex": "202020202020207520202020202020657962646f6f6720612020206579622075",
+          "phase": 56373,
+          "stage": "turn_2_bye",
+          "byte_rows": [
+            [
+              117,
+              32,
+              98,
+              121,
+              101,
+              32,
+              32,
+              32
+            ],
+            [
+              97,
+              32,
+              103,
+              111,
+              111,
+              100,
+              98,
+              121
+            ],
+            [
+              101,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              117,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ]
+          ],
+          "ascii_rows": [
+            "u bye   ",
+            "a goodby",
+            "e       ",
+            "u       "
+          ]
+        },
+        {
+          "display_hex": "2020202020202075206f6c6c6568206120202020696820752020202020202065",
+          "phase": 69040,
+          "stage": "turn_3_hi",
+          "byte_rows": [
+            [
+              101,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              117,
+              32,
+              104,
+              105,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              97,
+              32,
+              104,
+              101,
+              108,
+              108,
+              111,
+              32
+            ],
+            [
+              117,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ]
+          ],
+          "ascii_rows": [
+            "e       ",
+            "u hi    ",
+            "a hello ",
+            "u       "
+          ]
+        },
+        {
+          "display_hex": "206f6c6c65682061202020206968207520202020202020657962646f6f672061",
+          "phase": 69107,
+          "stage": "scroll_up_1",
+          "byte_rows": [
+            [
+              97,
+              32,
+              103,
+              111,
+              111,
+              100,
+              98,
+              121
+            ],
+            [
+              101,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              117,
+              32,
+              104,
+              105,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              97,
+              32,
+              104,
+              101,
+              108,
+              108,
+              111,
+              32
+            ]
+          ],
+          "ascii_rows": [
+            "a goodby",
+            "e       ",
+            "u hi    ",
+            "a hello "
+          ]
+        },
+        {
+          "display_hex": "202020206968207520202020202020657962646f6f6720612020206579622075",
+          "phase": 69174,
+          "stage": "scroll_up_2",
+          "byte_rows": [
+            [
+              117,
+              32,
+              98,
+              121,
+              101,
+              32,
+              32,
+              32
+            ],
+            [
+              97,
+              32,
+              103,
+              111,
+              111,
+              100,
+              98,
+              121
+            ],
+            [
+              101,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              117,
+              32,
+              104,
+              105,
+              32,
+              32,
+              32,
+              32
+            ]
+          ],
+          "ascii_rows": [
+            "u bye   ",
+            "a goodby",
+            "e       ",
+            "u hi    "
+          ]
+        },
+        {
+          "display_hex": "206f6c6c65682061202020206968207520202020202020657962646f6f672061",
+          "phase": 69241,
+          "stage": "held_scroll_down_once",
+          "byte_rows": [
+            [
+              97,
+              32,
+              103,
+              111,
+              111,
+              100,
+              98,
+              121
+            ],
+            [
+              101,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              117,
+              32,
+              104,
+              105,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              97,
+              32,
+              104,
+              101,
+              108,
+              108,
+              111,
+              32
+            ]
+          ],
+          "ascii_rows": [
+            "a goodby",
+            "e       ",
+            "u hi    ",
+            "a hello "
+          ]
+        },
+        {
+          "display_hex": "2020202020202075206f6c6c6568206120202020696820752020202020202065",
+          "phase": 69308,
+          "stage": "scroll_down_tail",
+          "byte_rows": [
+            [
+              101,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              117,
+              32,
+              104,
+              105,
+              32,
+              32,
+              32,
+              32
+            ],
+            [
+              97,
+              32,
+              104,
+              101,
+              108,
+              108,
+              111,
+              32
+            ],
+            [
+              117,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32,
+              32
+            ]
+          ],
+          "ascii_rows": [
+            "e       ",
+            "u hi    ",
+            "a hello ",
+            "u       "
+          ]
+        }
+      ],
+      "save": "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/accepted-serial-bias-fused-20261014-v2/whole-sav/chat-byte-O4.sav",
+      "save_sha256": "e31b2aeccf006c0cc1b184c4eb4af6866fc69b4ebb221ffc30c10c704f103523",
+      "seconds": 37.282
+    }
+  ],
+  "independent_rtl_summary": {
+    "passed": true,
+    "tests": [
+      {
+        "name": "byte_input",
+        "passed": true,
+        "seconds": 0.014,
+        "log_sha256": "6b904aa9107d89f049824ff46c411c3039af3f24ec7ecd7172acf9323be24279",
+        "vvp_sha256": "6e87df4918266667d54a8a5baf742f90692a1ed881814138d38fbf1a637cbfa7"
+      },
+      {
+        "name": "model",
+        "passed": true,
+        "seconds": 6.536,
+        "log_sha256": "dd0fc17300c9743f28365d8727d5cfbd9dacfec783e12182a1e41d33d27e6ae6",
+        "vvp_sha256": "f6ff642a1e8a80ac0d9c2512f323a21507293c0b019235695e30dacd7c8e0657"
+      },
+      {
+        "name": "terminal",
+        "passed": true,
+        "seconds": 0.031,
+        "log_sha256": "0da68265b730e57512b27b2c22c02c0611ae941bca7353c856ea32351c3a1253",
+        "vvp_sha256": "2f41de3d1641a3e18648fff48f5d776baad2d5c83eee485d4875294ac4056f41"
+      },
+      {
+        "name": "top",
+        "passed": true,
+        "seconds": 1.799,
+        "log_sha256": "7b334715c2240f5d175e44cae003ed887313faf45f4c2d17857f50935aa15131",
+        "vvp_sha256": "059fa5258fecb63c72a35b11de20c0ebcaeac30741da17c83cf5fd829168ed48"
+      }
+    ],
+    "learned_turns": [
+      {
+        "prompt": "hi",
+        "reply": "hello",
+        "tokens": [
+          7,
+          4,
+          11,
+          11,
+          14,
+          28
+        ]
+      },
+      {
+        "prompt": "hello",
+        "reply": "hello friend",
+        "tokens": [
+          7,
+          4,
+          11,
+          11,
+          14,
+          26,
+          5,
+          17,
+          8,
+          4,
+          13,
+          3,
+          28
+        ]
+      },
+      {
+        "prompt": "bye",
+        "reply": "goodbye",
+        "tokens": [
+          6,
+          14,
+          14,
+          3,
+          1,
+          24,
+          4,
+          28
+        ]
+      },
+      {
+        "prompt": "hi",
+        "reply": "hello",
+        "tokens": [
+          7,
+          4,
+          11,
+          11,
+          14,
+          28
+        ]
+      }
+    ],
+    "oracle_sha256": "63e1f6c0a0892a9cb3e4de7b5d198fdff426f4aa04a1560c3f492aad9d6dfced",
+    "oracle_phases": 69309,
+    "defined_control_bit_checks": 970312,
+    "terminal_bytes": 67,
+    "learned_reply_bytes": 29,
+    "ascii_display_snapshots": 9,
+    "independent_ascii_byte_checks": 288,
+    "defined_display_bit_checks": 2304,
+    "geometry": {
+      "columns": 8,
+      "visible_lines": 4,
+      "history_lines": 8,
+      "display_cells": 32
+    },
+    "snapshots": [
+      {
+        "stage": "initial",
+        "phase": 624,
+        "terminal_bytes": 2,
+        "history_lines": 1,
+        "view_offset": 0,
+        "total_lines_created": 1,
+        "display_sha256": "1f375a4beaa1bea8b8d503ce6b3dfed1bfcbd9cad299a9a143013b575e8cbc92",
+        "display_hex": "2020202020202020202020202020202020202020202020202020202020202075"
+      },
+      {
+        "stage": "turn_0_hi",
+        "phase": 13291,
+        "terminal_bytes": 15,
+        "history_lines": 3,
+        "view_offset": 0,
+        "total_lines_created": 3,
+        "display_sha256": "077d2d61220e02d44ecc6db57ae4c90632d7ff27ceb88b6e8335c25330589804",
+        "display_hex": "20202020202020202020202020202075206f6c6c656820612020202069682075"
+      },
+      {
+        "stage": "turn_1_hello",
+        "phase": 39694,
+        "terminal_bytes": 38,
+        "history_lines": 6,
+        "view_offset": 0,
+        "total_lines_created": 6,
+        "display_sha256": "afeca177f5bb3b5ae1169756ec26673f4524a7b72d9ea80483a1d7e54aea535f",
+        "display_hex": "20202020202020752020646e65697266206f6c6c65682061206f6c6c65682075"
+      },
+      {
+        "stage": "turn_2_bye",
+        "phase": 56373,
+        "terminal_bytes": 54,
+        "history_lines": 8,
+        "view_offset": 0,
+        "total_lines_created": 9,
+        "display_sha256": "6523b1bcae278a5a5581fabfb6e98eccc43ab5d04958052a8070dff6480e90a4",
+        "display_hex": "202020202020207520202020202020657962646f6f6720612020206579622075"
+      },
+      {
+        "stage": "turn_3_hi",
+        "phase": 69040,
+        "terminal_bytes": 67,
+        "history_lines": 8,
+        "view_offset": 0,
+        "total_lines_created": 11,
+        "display_sha256": "65a98295ca098cc797d2b1444887e60edd5e3c85ae7fbc06fc96d695b1d3cf50",
+        "display_hex": "2020202020202075206f6c6c6568206120202020696820752020202020202065"
+      },
+      {
+        "stage": "scroll_up_1",
+        "phase": 69107,
+        "terminal_bytes": 67,
+        "history_lines": 8,
+        "view_offset": 1,
+        "total_lines_created": 11,
+        "display_sha256": "1f566c579e5ee621298ce480dbba64bf1f3b49030fcdb73c840de1a09670d476",
+        "display_hex": "206f6c6c65682061202020206968207520202020202020657962646f6f672061"
+      },
+      {
+        "stage": "scroll_up_2",
+        "phase": 69174,
+        "terminal_bytes": 67,
+        "history_lines": 8,
+        "view_offset": 2,
+        "total_lines_created": 11,
+        "display_sha256": "fb0a3b8917f1a5ca5f3e0345bc616dbe575d0676b28439c6e0f93e2348166039",
+        "display_hex": "202020206968207520202020202020657962646f6f6720612020206579622075"
+      },
+      {
+        "stage": "held_scroll_down_once",
+        "phase": 69241,
+        "terminal_bytes": 67,
+        "history_lines": 8,
+        "view_offset": 1,
+        "total_lines_created": 11,
+        "display_sha256": "1f566c579e5ee621298ce480dbba64bf1f3b49030fcdb73c840de1a09670d476",
+        "display_hex": "206f6c6c65682061202020206968207520202020202020657962646f6f672061"
+      },
+      {
+        "stage": "scroll_down_tail",
+        "phase": 69308,
+        "terminal_bytes": 67,
+        "history_lines": 8,
+        "view_offset": 0,
+        "total_lines_created": 11,
+        "display_sha256": "65a98295ca098cc797d2b1444887e60edd5e3c85ae7fbc06fc96d695b1d3cf50",
+        "display_hex": "2020202020202075206f6c6c6568206120202020696820752020202020202065"
+      }
+    ],
+    "terminal_stream": "u hi\na hello\nu hello\na hello friend\nu bye\na goodbye\nu hi\na hello\nu ",
+    "neural_output_stream": "hellohello friendgoodbyehello",
+    "sources_sha256": {
+      "test/0035.chat_llm/byte_terminal_reference.py": "a9d237d42ba6af16e7e0a2d651711dad4c418b7f92b20f40e618aa305c827dca",
+      "test/0035.chat_llm/chat_byte_input.v": "bb4de76dd608ad1fd20271dc6e4a251e120ca32570f7ad01ca269fa5243a32eb",
+      "test/0035.chat_llm/chat_byte_input_tb.v": "36f3f0f9bafbf829d0cddb4f76614ef3670fe75ca8d6230c6152528e42a3fd52",
+      "test/0035.chat_llm/chat_byte_terminal.v": "3a5bbd88e5844ead8a157c344b6eb6c0c26094c55be3a39979bd99a225689d8d",
+      "test/0035.chat_llm/chat_byte_terminal_tb.v": "bbcbff9bf9464bf67948d4acf96cc2cae8b947f9e4474fb400a1895337d64851",
+      "test/0035.chat_llm/chat_lm.v": "ba514210550789bcdad4241a4766ed48537c5432a8c4649e24dc1547f4d6f617",
+      "test/0035.chat_llm/chat_lm_tb.v": "3f892308c8f6e7987b3932a9cd0eb09d2edea151110edb7552808063bf30066b",
+      "test/0035.chat_llm/chat_top.v": "8a836d7d338397734f3806c8b5787e4625ae96f16f018559dbad5c86c7515ced",
+      "test/0035.chat_llm/chat_top_tb.v": "3257183c7e19abbe3ba1718cdf267c37ff298a2b77209bd88396a51346d25de8",
+      "test/0035.chat_llm/model/corpus.tsv": "1b856cd3a69cf2c7ef22bd1f50488a4e66a92b6004a2d9aaa65c2bcd50095eaa",
+      "test/0035.chat_llm/model/metadata.json": "6118b1c8bd8be13b96409c4bb5ed7d83a5d1ae8cfc9f3b9f83df455c9df822ff",
+      "test/0035.chat_llm/model/test_vectors.json": "8a3e70c9614840cb7c7fa41d2d9ce169a61f17b7c1720fb7915d8c60fb63be3b",
+      "test/0035.chat_llm/model/test_vectors.vh": "a04f820497e5a83043ecb48fdae437e6d768121a0140f33b0a3dc474f7c24bb9",
+      "test/0035.chat_llm/model/weights.json": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+      "test/0035.chat_llm/model/weights.v": "e99367d85fd55a561c5e7f96171d85d756d9a560b8c6d355134577f7df95d27d",
+      "test/0035.chat_llm/run_rtl_tests.py": "72e0cbdbe0c46dc5df696f587d58a89070c4056eefb35e6903125f13a46268d9",
+      "test/0035.chat_llm/train_model.py": "2b9d8652108d9ae027e11b37c3b7b0ab18bf21a6e691f7acf3772f5e30e24487"
+    },
+    "cgroup": "0::/system.slice/docker-4dd58ad4560fde2ab9b539e4ef9cab1fac531654e99ad554aff1fce8ae0eae37.scope"
+  },
+  "independent_rtl_summary_sha256": "5b32ab3128a9771c915fbd2a30e4fdf7444e9acb0f30dd2cabb1fcc0b235b93f",
+  "frozen_artifacts": {
+    "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/saved_chat_sim": "d2d1ac1df4d4aeb7b93fdd4b8d3576cdac8e874d319a7a2a4255934e04a0dfe1",
+    "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/accepted-serial-bias-fused-20261014-v2/rtl/chat-oracle.jsonl": "63e1f6c0a0892a9cb3e4de7b5d198fdff426f4aa04a1560c3f492aad9d6dfced",
+    "/home/macromodel/Documents/phy-engine-plsav-20261013-fixed/build-embedded/accepted-serial-bias-fused-20261014-v2/whole-sav/chat-byte-O4.sav": "e31b2aeccf006c0cc1b184c4eb4af6866fc69b4ebb221ffc30c10c704f103523"
+  },
+  "passed": true
+}

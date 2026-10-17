@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-b6000ff02a710179",
+  "object": "chat.completion",
+  "created": 1791949234,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"prompt\": \"is music lovely\",\n      \"reply\": \"music is lovely\"\n    },\n    {\n      \"prompt\": \"does music sound lovely\",\n      \"reply\": \"music is lovely\"\n    },\n    {\n      \"prompt\": \"what do you think of music\",\n      \"reply\": \"music is lovely\"\n    },\n    {\n      \"prompt\": \"can music be lovely\",\n      \"reply\": \"music is lovely\"\n    },\n    {\n      \"prompt\": \"where is the moon\",\n      \"reply\": \"the moon is in the sky\"\n    },\n    {\n      \"prompt\": \"can you see the moon\",\n      \"reply\": \"the moon is in the sky\"\n    },\n    {\n      \"prompt\": \"what is above us at night\",\n      \"reply\": \"the moon is in the sky\"\n    },\n    {\n      \"prompt\": \"where did the moon go\",\n      \"reply\": \"the moon is in the sky\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 211,
+    "total_tokens": 457,
+    "completion_tokens": 246,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

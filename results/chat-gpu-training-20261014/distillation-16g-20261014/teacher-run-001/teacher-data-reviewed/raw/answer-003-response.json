@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-9f01cdb50b413ff0",
+  "object": "chat.completion",
+  "created": 1791949390,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"id\": 24,\n      \"reply\": \"yes i am happy to chat\"\n    },\n    {\n      \"id\": 25,\n      \"reply\": \"i would love to chat too\"\n    },\n    {\n      \"id\": 26,\n      \"reply\": \"sure let us have a chat\"\n    },\n    {\n      \"id\": 27,\n      \"reply\": \"yes i am ready to talk\"\n    },\n    {\n      \"id\": 28,\n      \"reply\": \"yes birds are animals\"\n    },\n    {\n      \"id\": 29,\n      \"reply\": \"a bird is a warm blooded animal\"\n    },\n    {\n      \"id\": 30,\n      \"reply\": \"birds are classified as animals\"\n    },\n    {\n      \"id\": 31,\n      \"reply\": \"birds belong to the animal kingdom\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 261,
+    "total_tokens": 497,
+    "completion_tokens": 236,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

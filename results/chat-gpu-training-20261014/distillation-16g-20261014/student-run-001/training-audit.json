@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "outcome": "Training budgets complete; both new models rejected for product promotion.",
+  "audit_utc": "2026-10-14T04:29:35.166089+00:00",
+  "all_optimizer_work_inside_kernel_verified_shared_16g_parent": true,
+  "training_cgroup_start": {
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f.scope",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory_peak": 4154114048,
+    "container_id": "b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f",
+    "shared_parent": {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+      "memory_max": 17179869184,
+      "memory_swap_max": 0,
+      "memory_events": "low 0\nhigh 0\nmax 4681\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory_peak": 17184137216
+    },
+    "framework": {
+      "torch": "2.10.0+cu128",
+      "cuda": "12.8",
+      "gpus": [
+        {
+          "index": 0,
+          "name": "Tesla V100-SXM2-16GB",
+          "uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287"
+        },
+        {
+          "index": 1,
+          "name": "Tesla V100-SXM2-16GB",
+          "uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c"
+        }
+      ]
+    }
+  },
+  "training_cgroup_final": {
+    "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice/libpod-b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f.scope",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+    "memory_peak": 4154114048,
+    "container_id": "b91c58646d5a231e4319907b8e3acf97ca87ebf1de7fe3c42c06506d3c3ef55f",
+    "shared_parent": {
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/phyengine.slice/phyengine-chat.slice/phyengine-chat-training16.slice/phyengine-chat-training16-20261014.slice",
+      "memory_max": 17179869184,
+      "memory_swap_max": 0,
+      "memory_events": "low 0\nhigh 0\nmax 4681\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory_peak": 17184137216
+    }
+  },
+  "postrun_actual_leaf_memory": {
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.swap.current": "0",
+    "memory.current": "1209376768",
+    "memory.peak": "4154114048",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "original_accepted_weights_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "accepted_model_preserved": true,
+  "source_before_sha256": "e67c7ccec7088f473d2f93d7aef012f336143901603e7729f98f7ee229a73a13",
+  "source_after_sha256": "e67c7ccec7088f473d2f93d7aef012f336143901603e7729f98f7ee229a73a13",
+  "source_maps_equal": true,
+  "source_maps_files": [
+    "source-before.sha256.json",
+    "source-after.sha256.json"
+  ],
+  "workers": [
+    {
+      "seed": 2045,
+      "gpu_uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287",
+      "actual_optimizer_seconds": 1800.0140423479986,
+      "optimizer_steps": 88604,
+      "start_utc": "2026-10-14T03:54:01.886622+00:00",
+      "end_training_utc": "2026-10-14T04:24:04.431226+00:00",
+      "weights_sha256": "da919df6c6ba62bfcf63464a7a689c8388a2421c15c0572d9a21bd06bfbcc292",
+      "memory_cgroup_start": {
+        "cgroup": "/sys/fs/cgroup",
+        "memory_max": 17179869184,
+        "memory_swap_max": 0,
+        "memory_current": 1776758784,
+        "memory_peak": 4154114048,
+        "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "memory_cgroup_final": {
+        "cgroup": "/sys/fs/cgroup",
+        "memory_max": 17179869184,
+        "memory_swap_max": 0,
+        "memory_current": 3053342720,
+        "memory_peak": 4154114048,
+        "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      }
+    },
+    {
+      "seed": 2046,
+      "gpu_uuid": "7b4e0d3c-dfbd-f789-1cc4-bdf0758ac37c",
+      "actual_optimizer_seconds": 1800.01366342796,
+      "optimizer_steps": 85487,
+      "start_utc": "2026-10-14T03:54:01.815644+00:00",
+      "end_training_utc": "2026-10-14T04:24:04.387651+00:00",
+      "weights_sha256": "280a22acca95a3c3044c896b7cf6cd2250e42152fcc61fa0edf22304befc82fe",
+      "memory_cgroup_start": {
+        "cgroup": "/sys/fs/cgroup",
+        "memory_max": 17179869184,
+        "memory_swap_max": 0,
+        "memory_current": 1696092160,
+        "memory_peak": 4154114048,
+        "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "memory_cgroup_final": {
+        "cgroup": "/sys/fs/cgroup",
+        "memory_max": 17179869184,
+        "memory_swap_max": 0,
+        "memory_current": 3052703744,
+        "memory_peak": 4154114048,
+        "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      }
+    }
+  ],
+  "selection_manifest_sha256": "42455a396ec2f7efdc5b8121e6f712e0bedcfe4d7fb2729de11300cad20ce8c9",
+  "selected_seed": 2046,
+  "selected_before_any_heldout": true,
+  "canonical_product_eligible": false,
+  "no_model_promotion": true,
+  "quality_report_sha256": "0c25d5e5605c4dbdc905510736ac41952278efb67a0d11107716ad6a6fc54b2c",
+  "cpu_integer_forward_proof_sha256": "7cd5a4a5c1837f388f890d0fa7903b0550321e268bfcde30885fee4a6621bab8",
+  "v100_integer_forward_proof_sha256": "938906c636397430e0de7b3ab05dab5aed1e47f1ee16f65ab389e9d173c42d68",
+  "teacher_data_reviewed_report_sha256": "9393cefda4ccd7699ec3a6a782131085f8442a4e58aafe73478b6ec9b0618113",
+  "postrun_actual_shared_parent_memory": {
+    "memory.max": "17179869184",
+    "memory.swap.max": "0",
+    "memory.swap.current": "0",
+    "memory.current": "10201399296",
+    "memory.peak": "17184137216",
+    "memory.events": "low 0\nhigh 0\nmax 4681\noom 0\noom_kill 0\noom_group_kill 0"
+  }
+}

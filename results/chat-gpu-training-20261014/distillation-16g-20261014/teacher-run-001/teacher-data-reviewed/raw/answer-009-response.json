@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-8fae2ea4eac63da0",
+  "object": "chat.completion",
+  "created": 1791949455,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"id\": 72,\n      \"reply\": \"eat something warm\"\n    },\n    {\n      \"id\": 73,\n      \"reply\": \"try a simple sandwich\"\n    },\n    {\n      \"id\": 74,\n      \"reply\": \"take a deep breath\"\n    },\n    {\n      \"id\": 75,\n      \"reply\": \"you are not alone\"\n    },\n    {\n      \"id\": 76,\n      \"reply\": \"listen to some music\"\n    },\n    {\n      \"id\": 77,\n      \"reply\": \"go for a short walk\"\n    },\n    {\n      \"id\": 78,\n      \"reply\": \"it is a yellow dwarf\"\n    },\n    {\n      \"id\": 79,\n      \"reply\": \"yes it is a star\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 254,
+    "total_tokens": 477,
+    "completion_tokens": 223,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

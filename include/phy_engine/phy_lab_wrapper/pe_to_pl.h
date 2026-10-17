@@ -2,6 +2,8 @@
 
 #include "physicslab.h"
 #include "pe_model_id.h"
+#include "async_reset.h"
+#include "ff_complement.h"
 
 #include <phy_engine/model/model_refs/base.h>
 #include <phy_engine/netlist/netlist.h>
@@ -10,6 +12,7 @@
 #include <cstdint>
 #include <algorithm>
 #include <functional>
+#include <memory>
 #include <optional>
 #include <string>
 #include <string_view>
@@ -60,6 +63,10 @@ struct options
     // If true, drop unconnected PE `INPUT` models (i.e. the input pin's node has no other pins).
     // Default is false to preserve a faithful PE->PL element mapping.
     bool drop_dangling_logic_inputs{false};
+
+    // Use a D/JK cell's existing ~Q output for directly driven NOT(Q).
+    // Control cones and ambiguous/mixed nets retain their original elements.
+    bool use_ff_complementary_outputs{false};
 
     struct placement_context
     {
@@ -224,7 +231,15 @@ inline pl_model_mapping map_pe_model_to_pl(::phy_engine::model::model_base const
     }
     if(name == "TFF") { return identity_mapping(std::string(pl_model_id::t_flipflop), 3); }
     if(name == "T_BAR_FF") { return identity_mapping(std::string(pl_model_id::real_t_flipflop), 3); }
-    if(name == "JKFF") { return identity_mapping(std::string(pl_model_id::jk_flipflop), 4); }
+    if(name == "JKFF")
+    {
+        pl_model_mapping m{};
+        m.model_id = std::string(pl_model_id::jk_flipflop);
+        m.is_big_element = true;
+        // PE: J,K,CLK,Q. PhysicsLab: Q,~Q,J,K,CLK.
+        m.pe_to_pl_pin = {{0, 2}, {1, 3}, {2, 4}, {3, 0}};
+        return m;
+    }
 
     // Macros / larger blocks
     if(opt.keep_pl_macros)
@@ -277,15 +292,8 @@ inline pl_model_mapping map_pe_model_to_pl(::phy_engine::model::model_base const
     }
     if(name == "DFF_ARSTN")
     {
-        warnings.push_back("pe_to_pl: degrading DFF_ARSTN -> D Flipflop (drops async reset pin)");
-        pl_model_mapping m{};
-        m.model_id = std::string(pl_model_id::d_flipflop);
-        m.is_big_element = true;
-        // PE(DFF_ARSTN): d, clk, arst_n, q  ->  PL(D Flipflop): o_up(Q), o_low(~Q), i_up(D), i_low(CLK)
-        m.pe_to_pl_pin.emplace(0, 2);  // d
-        m.pe_to_pl_pin.emplace(1, 3);  // clk
-        m.pe_to_pl_pin.emplace(3, 0);  // q
-        return m;
+        // convert() expands this model into a shared reset-storage bank.
+        throw std::runtime_error("pe_to_pl: DFF_ARSTN requires asynchronous-reset expansion");
     }
     if(name == "TICK_DELAY")
     {
@@ -338,6 +346,15 @@ inline void try_set_pl_properties_for_element(experiment& ex,
         ex.get_element(element_id).data()["Properties"]["开关"] = static_cast<double>(sw);
     }
 
+    if(name == "EIGHT_BIT_INPUT")
+    {
+        auto value = mb.ptr->get_attribute(0);
+        if(value.type == ::phy_engine::model::variant_type::ui8)
+        {
+            ex.get_element(element_id).data()["Properties"]["十进制"] = static_cast<double>(value.ui8);
+        }
+    }
+
     if(name == "Resistance")
     {
         auto v = mb.ptr->get_attribute(0);
@@ -361,6 +378,91 @@ inline void try_set_pl_properties_for_element(experiment& ex,
         ex.get_element(element_id).data()["Properties"]["锁定"] = 1.0;
     }
 }
+
+// Virtual nets keep the caller's PE node pointers intact. Only endpoint lists
+// are created: exporting never mutates or clones the source netlist.
+class pl_async_emitter
+{
+    result& out_;
+    options const& opt_;
+    std::string one_{};
+public:
+    using signal = std::vector<pl_endpoint>*;
+    signal one_net_{};
+    std::unordered_map<::phy_engine::model::node_t const*, std::vector<pl_endpoint>>& external;
+    std::vector<std::unique_ptr<std::vector<pl_endpoint>>> internal;
+    pl_async_emitter(result& out, options const& opt,
+                     std::unordered_map<::phy_engine::model::node_t const*, std::vector<pl_endpoint>>& nets)
+        : out_(out),opt_(opt),external(nets) {}
+    signal node()
+    {
+        internal.push_back(std::make_unique<std::vector<pl_endpoint>>());
+        return internal.back().get();
+    }
+    signal original(::phy_engine::model::node_t const* value)
+    {
+        if(!value) { throw std::runtime_error("pe_to_pl: asynchronous flipflop has an unconnected required pin"); }
+        return &external[value];
+    }
+    std::string element(std::string_view model_id, bool big=false)
+    {
+        auto pos=opt_.fixed_pos;
+        if(opt_.element_placer)
+        {
+            options::placement_context context{"ASYNC_RESET_BANK",{},model_id,big};
+            if(auto p=opt_.element_placer(context)) { pos=*p; }
+        }
+        return out_.ex.add_circuit_element(std::string(model_id),pos,opt_.element_xyz_coords,big);
+    }
+    void binary(std::string_view model_id,signal a,signal b,signal output)
+    {
+        auto id=element(model_id);
+        a->push_back({id,0}); b->push_back({id,1}); output->push_back({std::move(id),2});
+    }
+    void gate(async_reset::gate_kind kind,signal a,signal b,signal output)
+    {
+        if(kind==async_reset::gate_kind::not_gate)
+        {
+            auto id=element(pl_model_id::no_gate);
+            a->push_back({id,0}); output->push_back({std::move(id),1}); return;
+        }
+        std::string_view id;
+        switch(kind)
+        {
+            case async_reset::gate_kind::and_gate: id=pl_model_id::and_gate; break;
+            case async_reset::gate_kind::nimp_gate: id=pl_model_id::nimp_gate; break;
+            case async_reset::gate_kind::nor_gate: id=pl_model_id::nor_gate; break;
+            case async_reset::gate_kind::or_gate: id=pl_model_id::or_gate; break;
+            case async_reset::gate_kind::xor_gate: id=pl_model_id::xor_gate; break;
+            default: throw std::runtime_error("pe_to_pl: unsupported asynchronous-bank gate");
+        }
+        binary(id,a,b,output);
+    }
+    void toggle(signal clock,signal output)
+    {
+        if(one_.empty())
+        {
+            one_=element(pl_model_id::logic_input);
+            out_.ex.get_element(one_).data()["Properties"]["开关"]=1.0;
+            one_net_=node(); one_net_->push_back({one_,0});
+        }
+        auto id=element(pl_model_id::jk_flipflop,true);
+        // PhysicsLab JK: Q,~Q,J,K,CLK.
+        one_net_->push_back({id,2}); one_net_->push_back({id,3});
+        clock->push_back({id,4}); output->push_back({std::move(id),0});
+    }
+    void latch_high(signal clock,signal output)
+    {
+        if(one_.empty())
+        {
+            one_=element(pl_model_id::logic_input);
+            out_.ex.get_element(one_).data()["Properties"]["开关"]=1.0;
+            one_net_=node(); one_net_->push_back({one_,0});
+        }
+        auto id=element(pl_model_id::d_flipflop,true);
+        one_net_->push_back({id,2}); clock->push_back({id,3}); output->push_back({std::move(id),0});
+    }
+};
 }  // namespace detail
 
 inline result convert(::phy_engine::netlist::netlist const& nl, options const& opt = {})
@@ -370,6 +472,10 @@ inline result convert(::phy_engine::netlist::netlist const& nl, options const& o
 
     std::optional<std::string> ground_element_id{};
 
+    std::unordered_map<::phy_engine::model::node_t const*, std::vector<pl_endpoint>> node_eps{};
+    detail::pl_async_emitter async_emitter{out,opt,node_eps};
+    async_reset::bank_core<detail::pl_async_emitter::signal,detail::pl_async_emitter> async_banks{async_emitter};
+
     // PE model -> PL element id + per-pin mapping.
     struct mapped_element
     {
@@ -377,6 +483,9 @@ inline result convert(::phy_engine::netlist::netlist const& nl, options const& o
         std::unordered_map<std::size_t, int> pe_to_pl_pin{};
     };
     std::unordered_map<::phy_engine::model::model_base const*, mapped_element> model_map{};
+    auto const complementary=opt.use_ff_complementary_outputs
+        ? detail::complementary_ff_inverters(nl)
+        : decltype(detail::complementary_ff_inverters(nl)){};
 
     // 1) Create PL elements.
     for(auto const& mb: nl.models)
@@ -385,13 +494,18 @@ inline result convert(::phy_engine::netlist::netlist const& nl, options const& o
         {
             if(m->type != ::phy_engine::model::model_type::normal) { continue; }
             if(m->ptr == nullptr) { continue; }
+            if(complementary.contains(m)) { continue; }
             auto const dt = m->ptr->get_device_type();
             if(dt != ::phy_engine::model::model_device_type::digital)
             {
                 if(!(opt.include_linear && dt == ::phy_engine::model::model_device_type::linear)) { continue; }
             }
 
-            auto mapping = detail::map_pe_model_to_pl(*m, opt, out.warnings);
+            auto const native_name=detail::u8sv_to_string(m->ptr->get_model_name());
+            bool const asynchronous=native_name=="DFF_ARSTN";
+            auto mapping = asynchronous ? detail::pl_model_mapping{
+                std::string(pl_model_id::d_flipflop),true,{}}
+                : detail::map_pe_model_to_pl(*m, opt, out.warnings);
             if(mapping.model_id.empty())
             {
                 auto const name_u8 = m->ptr->get_model_name();
@@ -430,10 +544,40 @@ inline result convert(::phy_engine::netlist::netlist const& nl, options const& o
 
             auto id = out.ex.add_circuit_element(mapping.model_id, pos, opt.element_xyz_coords, mapping.is_big_element);
             out.element_by_pe_model.emplace(m, id);
+            if(asynchronous)
+            {
+                auto pins=m->ptr->generate_pin_view();
+                if(pins.size!=4) { throw std::runtime_error("pe_to_pl: invalid asynchronous flipflop pins"); }
+                auto reset=m->ptr->get_attribute(0),initial=m->ptr->get_attribute(1);
+                using logic=::phy_engine::model::digital_node_statement_t;
+                if(reset.type!=::phy_engine::model::variant_type::digital ||
+                   (reset.digital!=logic::false_state && reset.digital!=logic::true_state))
+                { throw std::runtime_error("pe_to_pl: PhysicsLab cannot represent an X/Z asynchronous reset value"); }
+                if(initial.type!=::phy_engine::model::variant_type::digital || initial.digital!=logic::false_state)
+                { out.warnings.push_back("pe_to_pl: DFF_ARSTN initial Q is not representable; initialize the circuit with reset before observing Q"); }
+                auto data=async_emitter.original(pins.pins[0].nodes);
+                auto clock=async_emitter.original(pins.pins[1].nodes);
+                auto reset_n=async_emitter.original(pins.pins[2].nodes);
+                auto output=async_emitter.original(pins.pins[3].nodes);
+                auto valid=async_banks.validity(clock,reset_n,false);
+                auto raw=async_emitter.node();
+                data->push_back({id,2}); clock->push_back({id,3}); raw->push_back({id,0});
+                async_emitter.binary(reset.digital==logic::true_state ? pl_model_id::imp_gate : pl_model_id::and_gate,valid,raw,output);
+                detail::try_set_pl_properties_for_element(out.ex,id,*m,out.warnings);
+                continue;
+            }
             model_map.emplace(m, mapped_element{std::move(id), std::move(mapping.pe_to_pl_pin)});
 
             detail::try_set_pl_properties_for_element(out.ex, model_map[m].element_id, *m, out.warnings);
         }
+    }
+
+    for(auto const& [inverter,ff]: complementary)
+    {
+        auto found=model_map.find(ff);
+        if(found==model_map.end()) { throw std::runtime_error("pe_to_pl: missing complementary-output flipflop"); }
+        auto* output=inverter->ptr->generate_pin_view().pins[1].nodes;
+        node_eps[output].push_back({found->second.element_id,1});
     }
 
     if(opt.include_ground)
@@ -442,8 +586,6 @@ inline result convert(::phy_engine::netlist::netlist const& nl, options const& o
     }
 
     // 2) Collect nets (PE node -> list of PL endpoints).
-    std::unordered_map<::phy_engine::model::node_t const*, std::vector<pl_endpoint>> node_eps{};
-
     for(auto const& mb: nl.models)
     {
         for(auto const* m = mb.begin; m != mb.curr; ++m)
@@ -478,11 +620,10 @@ inline result convert(::phy_engine::netlist::netlist const& nl, options const& o
         node_eps[__builtin_addressof(nl.ground_node)].push_back(pl_endpoint{*ground_element_id, 0});
     }
 
-    out.nets.reserve(node_eps.size());
-    for(auto& kv: node_eps)
+    out.nets.reserve(node_eps.size()+async_emitter.internal.size());
+    auto finish_net=[&](::phy_engine::model::node_t const* pe_node,std::vector<pl_endpoint>& eps)
     {
         // De-duplicate endpoints (same element/pin can appear multiple times if the PE side re-attaches).
-        auto& eps = kv.second;
         std::sort(eps.begin(), eps.end(), [](pl_endpoint const& a, pl_endpoint const& b) {
             if(a.element_identifier != b.element_identifier) { return a.element_identifier < b.element_identifier; }
             return a.pin < b.pin;
@@ -504,8 +645,10 @@ inline result convert(::phy_engine::netlist::netlist const& nl, options const& o
             }
         }
 
-        out.nets.push_back(net{kv.first, std::move(kv.second)});
-    }
+        out.nets.push_back(net{pe_node,std::move(eps)});
+    };
+    for(auto& kv: node_eps) { finish_net(kv.first,kv.second); }
+    for(auto& internal: async_emitter.internal) { finish_net(nullptr,*internal); }
     return out;
 }
 }  // namespace phy_engine::phy_lab_wrapper::pe_to_pl

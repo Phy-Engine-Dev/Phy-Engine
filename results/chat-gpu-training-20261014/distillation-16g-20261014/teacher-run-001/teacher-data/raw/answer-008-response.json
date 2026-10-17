@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-8e2bfd6167480b76",
+  "object": "chat.completion",
+  "created": 1791949444,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"id\": 64,\n      \"reply\": \"i am doing well\"\n    },\n    {\n      \"id\": 65,\n      \"reply\": \"i am ready to help\"\n    },\n    {\n      \"id\": 66,\n      \"reply\": \"i feel great\"\n    },\n    {\n      \"id\": 67,\n      \"reply\": \"two\"\n    },\n    {\n      \"id\": 68,\n      \"reply\": \"two\"\n    },\n    {\n      \"id\": 69,\n      \"reply\": \"two\"\n    },\n    {\n      \"id\": 70,\n      \"reply\": \"try a sandwich\"\n    },\n    {\n      \"id\": 71,\n      \"reply\": \"eat some fruit\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 243,
+    "total_tokens": 453,
+    "completion_tokens": 210,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

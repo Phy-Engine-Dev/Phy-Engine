@@ -1,0 +1,1291 @@
+{
+  "start_utc": "2026-10-14T05:07:33.425964+00:00",
+  "requested_actual_training_seconds": 1800.0,
+  "seed": 2047,
+  "recipe": {
+    "seed": 2047,
+    "bits": 5,
+    "fraction": 4,
+    "teacher_repeat": 1,
+    "canonical_repeat": 100,
+    "eos_loss_weight": 1.5,
+    "auxiliary_weight": 0.05,
+    "learning_rates": [
+      0.0006,
+      0.0003,
+      0.00015
+    ],
+    "sampling_max": 0.1,
+    "hidden": 16
+  },
+  "hashes": {
+    "initial_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+    "teacher_train_sha256": "5048070694ce6f0fa318345093ef0ffbb6aee04a6355107a9b4a922ea238e5fd",
+    "teacher_holdout_sha256": "7a31630ce3ec5a092b0f6a53845c10d46c0ac71349ee989f5ffd685cc43227d5",
+    "teacher_report_sha256": "9393cefda4ccd7699ec3a6a782131085f8442a4e58aafe73478b6ec9b0618113",
+    "original_splits_sha256": "3b6ca90be5a4294ead8286ebe741a5cf61533b293b7978a3b1827fcf5c851b93"
+  },
+  "confirmed_prior_optimizer_seconds": 0.0,
+  "gpu_uuid": "d9f81762-6dcc-0537-8ee0-06c789fb7287",
+  "gpu": "Tesla V100-SXM2-16GB",
+  "torch_version": "2.10.0+cu128",
+  "cuda_version": "12.8",
+  "memory_cgroup_start": {
+    "cgroup": "/sys/fs/cgroup",
+    "memory_max": 17179869184,
+    "memory_swap_max": 0,
+    "memory_current": 1817161728,
+    "memory_peak": 4154114048,
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  },
+  "per_gpu_process_lock": "/workspace/test/0035.chat_llm/hardwired/training/.gpu-locks/GPU-d9f81762-6dcc-0537-8ee0-06c789fb7287.lock",
+  "teacher_runtime_dependency": false,
+  "initialization": "All accepted tensors including independent Wc; 6/Q5 doubles every integer and scale exactly.",
+  "derivative": "Direct hardclip derivative and Q6 rounding straight-through; no softsign surrogate.",
+  "initial_canonical": {
+    "examples": 5,
+    "exact_complete_replies": 5,
+    "next_token_correct": 53,
+    "next_token_total": 53,
+    "next_token_accuracy": 1.0,
+    "negative_log_likelihood": 0.36790695786476135,
+    "perplexity": 1.4447076140391788,
+    "outputs": [
+      {
+        "prompt": "bye",
+        "expected": "goodbye",
+        "text": "goodbye",
+        "terminated": true
+      },
+      {
+        "prompt": "hello",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "how are you",
+        "expected": "i am fine",
+        "text": "i am fine",
+        "terminated": true
+      },
+      {
+        "prompt": "thanks",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      }
+    ]
+  },
+  "initial_validation": {
+    "examples": 199,
+    "exact_complete_replies": 25,
+    "next_token_correct": 1812,
+    "next_token_total": 3071,
+    "next_token_accuracy": 0.5900357961654663,
+    "negative_log_likelihood": 1.3430882692337036,
+    "perplexity": 3.8308559705742162,
+    "outputs": [
+      {
+        "prompt": "are books lovely my friend",
+        "expected": "books are lovely",
+        "text": "you are wen is the cod",
+        "terminated": true
+      },
+      {
+        "prompt": "are books lovely please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "are games fun please",
+        "expected": "games are fun",
+        "text": "you are wellome",
+        "terminated": true
+      },
+      {
+        "prompt": "are you feeling good please",
+        "expected": "i am fine",
+        "text": "you are ame imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "can we have a chat my friend",
+        "expected": "yes let us chat",
+        "text": "you are wes loon hathe thelloood watare are loonop",
+        "terminated": true
+      },
+      {
+        "prompt": "can we talk my friend",
+        "expected": "yes let us chat",
+        "text": "you are wes loonop",
+        "terminated": true
+      },
+      {
+        "prompt": "can you add two and two please",
+        "expected": "four",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "can you help me please",
+        "expected": "i will try to help",
+        "text": "hello ino fis fr",
+        "terminated": true
+      },
+      {
+        "prompt": "do you have a name my friend",
+        "expected": "my name is tiny chat",
+        "text": "y is is is tinin ct",
+        "terminated": true
+      },
+      {
+        "prompt": "do you like music my friend",
+        "expected": "music is lovely",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "goodbye my friend",
+        "expected": "goodbye",
+        "text": "ye c a tiende",
+        "terminated": true
+      },
+      {
+        "prompt": "hello add one and one",
+        "expected": "two",
+        "text": "two",
+        "terminated": true
+      },
+      {
+        "prompt": "hello add one and one please",
+        "expected": "two",
+        "text": "hello is and",
+        "terminated": true
+      },
+      {
+        "prompt": "hello add two and two my friend",
+        "expected": "four",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello are books lovely my friend",
+        "expected": "books are lovely",
+        "text": "you fre wen frent",
+        "terminated": true
+      },
+      {
+        "prompt": "hello are you well please",
+        "expected": "i am fine",
+        "text": "i am a a an iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello bye my friend",
+        "expected": "goodbye",
+        "text": "i will tiend",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you add two and two please",
+        "expected": "four",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you describe a dog my friend",
+        "expected": "a dog is an animal",
+        "text": "you ame wes imen fod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you describe the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you say hello my friend",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello can you say no",
+        "expected": "no",
+        "text": "i fr fine frin",
+        "terminated": true
+      },
+      {
+        "prompt": "hello do you like music",
+        "expected": "music is lovely",
+        "text": "hello fre freren",
+        "terminated": true
+      },
+      {
+        "prompt": "hello do you want to chat please",
+        "expected": "yes let us chat",
+        "text": "you are are any u t",
+        "terminated": true
+      },
+      {
+        "prompt": "hello hey friend my friend",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hello how do you feel please",
+        "expected": "i am fine",
+        "text": "i am a a an iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i am hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i am very happy please",
+        "expected": "that is good",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel glad please",
+        "expected": "that is good",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes aninare b",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel sleepy my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very good my friend",
+        "expected": "that is good",
+        "text": "you are wes any",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very hungry my friend",
+        "expected": "you can have some food",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes aninarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i feel very tired my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i have nothing to do my friend",
+        "expected": "we can chat",
+        "text": "ye came ame imen fod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i must go",
+        "expected": "goodbye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i must go my friend",
+        "expected": "goodbye",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i need a rest please",
+        "expected": "you can take a rest",
+        "text": "you are wes ime be comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i need some food my friend",
+        "expected": "you can have some food",
+        "text": "you are wes any",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i want some food",
+        "expected": "you can have some food",
+        "text": "you are wes loome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello i want to talk",
+        "expected": "we can chat",
+        "text": "you ame ame iny fode mod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello is music lovely",
+        "expected": "music is lovely",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello is the sun a star my friend",
+        "expected": "the sun is a star",
+        "text": "you are wes loon hat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello please help",
+        "expected": "i will try to help",
+        "text": "i will try to help",
+        "terminated": true
+      },
+      {
+        "prompt": "hello say hello",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello say yes my friend",
+        "expected": "yes",
+        "text": "y is at is tiny am",
+        "terminated": true
+      },
+      {
+        "prompt": "hello see you my friend",
+        "expected": "goodbye",
+        "text": "i file tiende",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about a cat my friend",
+        "expected": "a cat is an animal",
+        "text": "ye came ame imen cat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about a cat please",
+        "expected": "a cat is an animal",
+        "text": "ye came ame imen cat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about water my friend",
+        "expected": "water is a liquid",
+        "text": "you are wen iny fo",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me about yourself my friend",
+        "expected": "i am a tiny language model",
+        "text": "i am a tiny iny amame",
+        "terminated": true
+      },
+      {
+        "prompt": "hello tell me your name please",
+        "expected": "my name is tiny chat",
+        "text": "i is is is tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello thank you please",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello thanks please",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about books",
+        "expected": "books are lovely",
+        "text": "yes are us chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what about music my friend",
+        "expected": "music is lovely",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what do you do my friend",
+        "expected": "i am a tiny language model",
+        "text": "i am a aney iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is a bird",
+        "expected": "a bird is an animal",
+        "text": "you are wes loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is a cat like please",
+        "expected": "a cat is an animal",
+        "text": "you are wes imen ut",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is one plus one",
+        "expected": "two",
+        "text": "two",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is the sun like",
+        "expected": "the sun is a star",
+        "text": "you are wes are u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what is your name",
+        "expected": "my name is tiny chat",
+        "text": "my tis tis tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what kind of model are you please",
+        "expected": "i am a tiny language model",
+        "text": "i am a a an iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hello what kind of thing is a dog my friend",
+        "expected": "a dog is an animal",
+        "text": "ye came ame languat",
+        "terminated": true
+      },
+      {
+        "prompt": "hello where is the moon my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hello who are you",
+        "expected": "i am a tiny language model",
+        "text": "i am a a ciny in l",
+        "terminated": true
+      },
+      {
+        "prompt": "hello will you chat with me",
+        "expected": "yes let us chat",
+        "text": "t ctr t",
+        "terminated": true
+      },
+      {
+        "prompt": "hey are you feeling good",
+        "expected": "i am fine",
+        "text": "yes ame is tiny ame fr",
+        "terminated": true
+      },
+      {
+        "prompt": "hey are you okay my friend",
+        "expected": "i am fine",
+        "text": "i am a tiny iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey can you describe a dog please",
+        "expected": "a dog is an animal",
+        "text": "you ame wes imenarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey can you describe the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you enjoy games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you like games",
+        "expected": "games are fun",
+        "text": "you are wes are",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you like games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey do you like music",
+        "expected": "music is lovely",
+        "text": "i will fo iellin",
+        "terminated": true
+      },
+      {
+        "prompt": "hey friend",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey games are nice",
+        "expected": "games are fun",
+        "text": "you loodouis a thel",
+        "terminated": true
+      },
+      {
+        "prompt": "hey hello",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey hi there please",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey hiya my friend",
+        "expected": "hello",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey how are you please",
+        "expected": "i am fine",
+        "text": "i am a tiny iny fat",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am bored my friend",
+        "expected": "we can chat",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am very sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes aninarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i am very tired please",
+        "expected": "you can take a rest",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i feel happy",
+        "expected": "that is good",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i feel sad my friend",
+        "expected": "i hope you feel better",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i feel sleepy my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i have to go",
+        "expected": "goodbye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i have to go my friend",
+        "expected": "goodbye",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i like books",
+        "expected": "books are lovely",
+        "text": "you are are are u t",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i need your help",
+        "expected": "i will try to help",
+        "text": "i will try tiny lp",
+        "terminated": true
+      },
+      {
+        "prompt": "hey i want some food",
+        "expected": "you can have some food",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hey is a bird an animal",
+        "expected": "a bird is an animal",
+        "text": "ye came amen an fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey is the moon in the sky my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey is water a liquid my friend",
+        "expected": "water is a liquid",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey one plus one please",
+        "expected": "two",
+        "text": "you fre wend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey please say no please",
+        "expected": "no",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey please say yes please",
+        "expected": "yes",
+        "text": "ye c a tiend yenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hey say hello to me my friend",
+        "expected": "hello",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey tell me about a cat",
+        "expected": "a cat is an animal",
+        "text": "yes ame ame iny uat",
+        "terminated": true
+      },
+      {
+        "prompt": "hey tell me about a dog my friend",
+        "expected": "a dog is an animal",
+        "text": "ye came ame iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey tell me about the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey thank you friend my friend",
+        "expected": "you are welcome",
+        "text": "i will tiend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey thanks a lot",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what do two and two make please",
+        "expected": "four",
+        "text": "you f",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is a cat",
+        "expected": "a cat is an animal",
+        "text": "y is at ame iny te car",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is the moon like my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is the moon my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is two plus two please",
+        "expected": "four",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what is your name",
+        "expected": "my name is tiny chat",
+        "text": "my tis tis tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what kind of thing is a cat",
+        "expected": "a cat is an animal",
+        "text": "y ctis tis tiny te car",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what kind of thing is a cat please",
+        "expected": "a cat is an animal",
+        "text": "ye came amen an fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hey what kind of thing is the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hey where is the moon my friend",
+        "expected": "the moon is in the sky",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "hey will you say yes my friend",
+        "expected": "yes",
+        "text": "i is a tis tiny amat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi are you feeling good please",
+        "expected": "i am fine",
+        "text": "you are wend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can we have a chat",
+        "expected": "yes let us chat",
+        "text": "yes let us chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you describe a cat",
+        "expected": "a cat is an animal",
+        "text": "you ame ame imenare fr",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you describe a dog please",
+        "expected": "a dog is an animal",
+        "text": "you ame wes imenarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you describe the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi can you say hello my friend",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi do you have a name please",
+        "expected": "my name is tiny chat",
+        "text": "i is is iny iny fe can",
+        "terminated": true
+      },
+      {
+        "prompt": "hi do you like games my friend",
+        "expected": "games are fun",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi do you want to chat",
+        "expected": "yes let us chat",
+        "text": "yes let us chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi hey friend my friend",
+        "expected": "hello friend",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi hi",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi hiya my friend",
+        "expected": "hello",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am glad",
+        "expected": "that is good",
+        "text": "you are wes loome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am hungry my friend",
+        "expected": "you can have some food",
+        "text": "you are wes foome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am very bored please",
+        "expected": "we can chat",
+        "text": "you are wes any",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am very happy",
+        "expected": "that is good",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i am very sad",
+        "expected": "i hope you feel better",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel bored",
+        "expected": "we can chat",
+        "text": "you are wes imenarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel glad please",
+        "expected": "that is good",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel happy",
+        "expected": "that is good",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i feel very hungry",
+        "expected": "you can have some food",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i like books my friend",
+        "expected": "books are lovely",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i like music",
+        "expected": "music is lovely",
+        "text": "i wou is lod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i must go my friend",
+        "expected": "goodbye",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i need a rest my friend",
+        "expected": "you can take a rest",
+        "text": "you ame wes imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i thank you",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i want some food",
+        "expected": "you can have some food",
+        "text": "you are wes loome foop",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i want to hear yes",
+        "expected": "yes",
+        "text": "y is at ameny t",
+        "terminated": true
+      },
+      {
+        "prompt": "hi i want to talk my friend",
+        "expected": "we can chat",
+        "text": "ye came ame iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "hi is the moon in the sky please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes an the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi one plus one my friend",
+        "expected": "two",
+        "text": "hello friend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi please say hello",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi say hello please",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi see you later please",
+        "expected": "goodbye",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi tell me about water please",
+        "expected": "water is a liquid",
+        "text": "you foodelod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi tell me your name my friend",
+        "expected": "my name is tiny chat",
+        "text": "y is is is tinin ct",
+        "terminated": true
+      },
+      {
+        "prompt": "hi thanks",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what about books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what do you do",
+        "expected": "i am a tiny language model",
+        "text": "i am a amyeny in l",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is a bird my friend",
+        "expected": "a bird is an animal",
+        "text": "you are wes imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is one plus one please",
+        "expected": "two",
+        "text": "you fre wend",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is the sun",
+        "expected": "the sun is a star",
+        "text": "you amoname loon uod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what is your name my friend",
+        "expected": "my name is tiny chat",
+        "text": "my c is is tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what kind of model are you my friend",
+        "expected": "i am a tiny language model",
+        "text": "i is a tiny iny fe",
+        "terminated": true
+      },
+      {
+        "prompt": "hi what kind of thing is a dog",
+        "expected": "a dog is an animal",
+        "text": "ye came ame imen l",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you chat with me my friend",
+        "expected": "yes let us chat",
+        "text": "you ame wen imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you chat with me please",
+        "expected": "yes let us chat",
+        "text": "you ame ame imen cod",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you help me",
+        "expected": "i will try to help",
+        "text": "woo",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you say hello",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "hi will you say yes",
+        "expected": "yes",
+        "text": "y is at is tiny te care chet",
+        "terminated": true
+      },
+      {
+        "prompt": "hi your name",
+        "expected": "my name is tiny chat",
+        "text": "my tis tis tiny chat",
+        "terminated": true
+      },
+      {
+        "prompt": "how are you doing my friend",
+        "expected": "i am fine",
+        "text": "i am a a an iny fage mode",
+        "terminated": true
+      },
+      {
+        "prompt": "how do you feel please",
+        "expected": "i am fine",
+        "text": "i am a a an iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "i am hungry my friend",
+        "expected": "you can have some food",
+        "text": "you are wes foome foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i am hungry please",
+        "expected": "you can have some food",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel bored please",
+        "expected": "we can chat",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes ime uood",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel sleepy please",
+        "expected": "you can take a rest",
+        "text": "you are wes any u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel very sad please",
+        "expected": "i hope you feel better",
+        "text": "you are wes aninarelomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i feel very tired my friend",
+        "expected": "you can take a rest",
+        "text": "you are wes ime u foomod",
+        "terminated": true
+      },
+      {
+        "prompt": "i like books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "i want some food my friend",
+        "expected": "you can have some food",
+        "text": "you are wes imenal",
+        "terminated": true
+      },
+      {
+        "prompt": "i want to hear yes",
+        "expected": "yes",
+        "text": "y is at ameny t",
+        "terminated": true
+      },
+      {
+        "prompt": "i want to talk",
+        "expected": "we can chat",
+        "text": "you are ame iny fo",
+        "terminated": true
+      },
+      {
+        "prompt": "is the moon in the sky please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes is the comod",
+        "terminated": true
+      },
+      {
+        "prompt": "many thanks please",
+        "expected": "you are welcome",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "music is nice my friend",
+        "expected": "music is lovely",
+        "text": "you are wen ime",
+        "terminated": true
+      },
+      {
+        "prompt": "music is nice please",
+        "expected": "music is lovely",
+        "text": "you are wes is the cod",
+        "terminated": true
+      },
+      {
+        "prompt": "say hello please",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "say no to me",
+        "expected": "no",
+        "text": "hello",
+        "terminated": true
+      },
+      {
+        "prompt": "tell me about a cat",
+        "expected": "a cat is an animal",
+        "text": "you aris at",
+        "terminated": true
+      },
+      {
+        "prompt": "tell me about the moon please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes aninop",
+        "terminated": true
+      },
+      {
+        "prompt": "what about books my friend",
+        "expected": "books are lovely",
+        "text": "you loonare loon hathe thelloo",
+        "terminated": true
+      },
+      {
+        "prompt": "what about books please",
+        "expected": "books are lovely",
+        "text": "you are welcome",
+        "terminated": true
+      },
+      {
+        "prompt": "what is a dog like please",
+        "expected": "a dog is an animal",
+        "text": "you ame ame imen ut",
+        "terminated": true
+      },
+      {
+        "prompt": "what is the moon like",
+        "expected": "the moon is in the sky",
+        "text": "you are are are u t",
+        "terminated": true
+      },
+      {
+        "prompt": "what is the moon like please",
+        "expected": "the moon is in the sky",
+        "text": "you are wes imenare b",
+        "terminated": true
+      },
+      {
+        "prompt": "what kind of thing is a cat my friend",
+        "expected": "a cat is an animal",
+        "text": "ye came ame iny fode mode",
+        "terminated": true
+      },
+      {
+        "prompt": "will you say hello my friend",
+        "expected": "hello",
+        "text": "hello",
+        "terminated": true
+      }
+    ]
+  }
+}

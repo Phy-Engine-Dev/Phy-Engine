@@ -1,0 +1,19 @@
+{
+  "model": "qwen38-27b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You provide concise accurate answers for offline student model training."
+    },
+    {
+      "role": "user",
+      "content": "Answer these chat questions naturally and helpfully. Each answer must be a very short phrase of at most thirty two characters, using only lowercase English letters and spaces. Do not introduce a model brand or an explanation. No digits or punctuation inside answers. Return one JSON object with a samples array; each item contains the exact integer id and a reply string. Answer the question itself. Do not copy its wording. Questions: [{\"id\": 24, \"question\": \"do you want to talk with me\"}, {\"id\": 25, \"question\": \"i feel like chatting with you\"}, {\"id\": 26, \"question\": \"are you up for a quick chat\"}, {\"id\": 27, \"question\": \"shall we have a conversation now\"}, {\"id\": 28, \"question\": \"is a bird considered an animal\"}, {\"id\": 29, \"question\": \"can you tell me what a bird is\"}, {\"id\": 30, \"question\": \"how do you classify a bird\"}, {\"id\": 31, \"question\": \"what category does a bird belong to\"}]"
+    }
+  ],
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "max_tokens": 1024,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

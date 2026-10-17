@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-966fb7298b8782a4",
+  "object": "chat.completion",
+  "created": 1791949433,
+  "model": "qwen38-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"samples\": [\n    {\n      \"id\": 56,\n      \"reply\": \"yes they are fun\"\n    },\n    {\n      \"id\": 57,\n      \"reply\": \"goodbye have a nice day\"\n    },\n    {\n      \"id\": 58,\n      \"reply\": \"take care and bye\"\n    },\n    {\n      \"id\": 59,\n      \"reply\": \"safe travels friend\"\n    },\n    {\n      \"id\": 60,\n      \"reply\": \"call me your helper\"\n    },\n    {\n      \"id\": 61,\n      \"reply\": \"i am a helpful assistant\"\n    },\n    {\n      \"id\": 62,\n      \"reply\": \"yes i am an ai\"\n    },\n    {\n      \"id\": 63,\n      \"reply\": \"i feel ready to help\"\n    }\n  ]\n}",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-1.5.1.dev1+g3828a538d.d20260903-tp2-c40e2cf4",
+  "usage": {
+    "prompt_tokens": 239,
+    "total_tokens": 464,
+    "completion_tokens": 225,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null
+}

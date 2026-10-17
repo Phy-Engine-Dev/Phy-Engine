@@ -1,0 +1,42 @@
+{
+  "candidates": [
+    {
+      "seed": 2049,
+      "weights": "student-2049/weights.json",
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "training_report_sha256": "3a26e675a7f76c5ea551041859d53e8cbe7fbdca79177c55b0195fef00323254",
+      "canonical_exact": 5,
+      "validation_exact": 25,
+      "validation_negative_log_likelihood": 1.3430882692337036,
+      "actual_optimizer_seconds": 1800.0012942119654,
+      "selected_checkpoint_optimizer_seconds": 0.0,
+      "weight_bits": 6,
+      "weight_fraction_bits": 5
+    },
+    {
+      "seed": 2050,
+      "weights": "student-2050/weights.json",
+      "weights_sha256": "c3102ca84a7da288715c51740d1971e5e0dc629b8a4087acd2b53acf1e41ada4",
+      "training_report_sha256": "b4b3451ee7273cb71a5bbcf6c56da5e20747607698bef3d19047d3452872d654",
+      "canonical_exact": 5,
+      "validation_exact": 25,
+      "validation_negative_log_likelihood": 1.3430882692337036,
+      "actual_optimizer_seconds": 1800.0009531300109,
+      "selected_checkpoint_optimizer_seconds": 0.0,
+      "weight_bits": 6,
+      "weight_fraction_bits": 5
+    }
+  ],
+  "ranking_frozen_utc": "2026-10-14T08:00:19.751690+00:00",
+  "accepted_baseline_sha256": "081248478f06be0cc4377fcd8292e61a8f4aafe3fce319e9db10ecf17a3005dc",
+  "teacher_holdout_sha256": "7a31630ce3ec5a092b0f6a53845c10d46c0ac71349ee989f5ffd685cc43227d5",
+  "proof_receipt_sha256": "9e0ae1c45de3319c2fc7f206c5b20eb8ef3fa40e361563db56fa18c2d2caa9e8",
+  "source_maps_equal": true,
+  "gradient_receipt_sha256": "0b250d133e7d3a7b28911f7b5bfff077d76e496c539ba95438209be6a8fe6b1a",
+  "teacher_rows_used_for_optimization": 0,
+  "cpu_proof_receipt_sha256": "d5ce0cfe7a5c426dffe50cfe7edb18ad97c3ace759acf4fee458b60683ad643b",
+  "cpu_gradient_receipt_sha256": "4ccbb0c534501e9c2470698d302f5f2303dd2ad67abcca54ad9efc84b1d799b8",
+  "selection_uses_only_train_and_validation": true,
+  "heldout_evaluation_not_started": true,
+  "declared_area_rule": "Among candidates with five canonical TRAIN replies and actual equivalent whole SAV <=10000, select highest pre-frozen validation rank. Never switch on test results."
+}
